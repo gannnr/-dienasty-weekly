@@ -1,8 +1,10 @@
 {
   "season": 2026,
   "week": 12,
-  "generated_at": "December 01, 2026 at 09:38 AM CT",
+  "generated_at": "December 01, 2026 at 09:41 AM CT",
   "awards": 10,
+  "awardz_version": "awardz-2.0",
+  "award_blurbs_approved": 10,
   "team_stories": 10,
   "editorial_version": "writers-room-2.0",
   "editorial_approved": true,

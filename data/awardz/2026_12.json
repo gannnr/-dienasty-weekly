@@ -9,7 +9,41 @@
       "award": "Depth Merchant",
       "emoji": "\ud83e\udde0",
       "strength": 100.0,
-      "evidence": "56% of points came from outside the top three. Actual bench-industrial complex."
+      "evidence": "56% of points came from outside the top three. Actual bench-industrial complex.",
+      "blurb": "Depth Merchant rewards the share of scoring that comes from outside the three leading counted players. Connecticut Cheddarwurst got 61.35 points from that group, 55.9% of its 109.70. Emeka Egbuka led with 18.65, and the whole beautifully balanced operation still lost by 61.94. Connecticut built a human pyramid where everybody got to be the base. The judges are still waiting for somebody to climb.",
+      "receipts": [
+        {
+          "label": "Outside top three",
+          "value": "61.35"
+        },
+        {
+          "label": "Share of score",
+          "value": "55.9%"
+        },
+        {
+          "label": "Week points",
+          "value": "109.70"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "36fed630c85bbf3cbfed6a35a4397f97bf7dd659583eab9f24a1df1cd074a277",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 3,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (97/100). The blurb gets the criterion right: it\u2019s the share of production outside the top three, not the raw point total from that group. The human pyramid with nobody climbing is a sharp payoff for a lineup whose top scorer managed just 18.65.",
+          "total": 97
+        }
+      }
     },
     {
       "roster_id": 7,
@@ -18,7 +52,41 @@
       "award": "Fall From Grace",
       "emoji": "\ud83d\udcc9",
       "strength": 100.0,
-      "evidence": "Fell from #5 to #8. The wheels left the group chat."
+      "evidence": "Fell from #5 to #8. The wheels left the group chat.",
+      "blurb": "Fall From Grace is about the drop in weekly scoring rank, which makes Krispy Kremepie's slide from #5 to #8 more dramatic than the mere 1.39 points it shed. Chuba Hubbard put up 45.00 and Malachi Fields added 25.00, but Justin Herbert contributed exactly zero. Hubbard did enough kneading to open a bakery, and the cash register still printed a receipt for eighth place.",
+      "receipts": [
+        {
+          "label": "Previous rank",
+          "value": "#5"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#8"
+        },
+        {
+          "label": "Point change",
+          "value": "-1.39"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "97a9c8e93bc9b36a0fb3fa402b405c55a40675d7630846bee2000b03d9af8282",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 7,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 12,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The drop from #5 to #8 despite losing only 1.39 points is exactly the distinction this award needs. Hubbard's 45.00 and Herbert's zero give the bakery line a reason to exist. The receipt image overlaps with Schedule Merchant, but the eighth-place printout lands better because it's the punchline to the rank drop.",
+          "total": 94
+        }
+      }
     },
     {
       "roster_id": 6,
@@ -27,7 +95,41 @@
       "award": "Cursed by the Algorithm",
       "emoji": "\ud83d\udc80",
       "strength": 100.0,
-      "evidence": "Scored 171.18 and STILL lost. The universe is farming engagement."
+      "evidence": "Scored 171.18 and STILL lost. The universe is farming engagement.",
+      "blurb": "Cursed by the Algorithm goes to a high scorer who still loses head-to-head. Lamar hit it, Cam came put up 171.18, enough for a 5-4 all-play record, but lost by 14.99 because the actual draw was The fighting greeks at 186.17. Javonte Williams supplied 34.55 for a box score that deserved better. Frame it, hang it in the courthouse, and let the judge dismiss it for being filed against the wrong opponent.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "171.18"
+        },
+        {
+          "label": "All-play",
+          "value": "5-4"
+        },
+        {
+          "label": "Lost by",
+          "value": "14.99"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "2be29ce2cc499122b763626681bf75351f71c09050623a1bf83a034da3cfc135",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 6,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The 171.18, 5-4 all-play record and 14.99-point loss all check out. The blurb uses the actual opponent's 186.17 to explain why a good score wasn't enough. Getting the case dismissed for filing against the wrong opponent is a joke about the schedule, not just a courtroom image pasted onto a loss.",
+          "total": 95
+        }
+      }
     },
     {
       "roster_id": 1,
@@ -36,7 +138,41 @@
       "award": "Final Boss",
       "emoji": "\ud83d\udc51",
       "strength": 100.0,
-      "evidence": "2146.89 season points with a winning record. Final boss health bar detected."
+      "evidence": "2146.89 season points with a winning record. Final boss health bar detected.",
+      "blurb": "Final Boss rewards season scoring among teams with winning records. StinkyButt69 sits #1 with 2,146.89 points and has 8 actual wins. Week 12 added a 51.32-point win over Wes Mantooth, with Bucky Irving's 31.20 just ahead of Cam Ward's 30.92. The league's highest-scoring team is named StinkyButt69; go ahead and embroider that on a velvet robe, then make the commissioner carry the train.",
+      "receipts": [
+        {
+          "label": "Season points",
+          "value": "2,146.89"
+        },
+        {
+          "label": "Season rank",
+          "value": "#1"
+        },
+        {
+          "label": "Actual wins",
+          "value": "8"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "fbfda7abe4e2ef1501de25c7ac36c39cbffc4887619374b0325f8cefc7a4ce41",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 1,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The league-wide scoring claim is supported by the actual #1 season rank, not inferred from the award selection. The 2,146.89 points and eight wins establish the award before the Week 12 recap. StinkyButt69 embroidered on a velvet robe is funny on its own; making the commissioner carry the train sells the coronation.",
+          "total": 97
+        }
+      }
     },
     {
       "roster_id": 2,
@@ -45,7 +181,41 @@
       "award": "Spike Week Demon",
       "emoji": "\ud83c\udf86",
       "strength": 100.0,
-      "evidence": "6 counted players reached 20+ points. Slot-machine simulator activated."
+      "evidence": "6 counted players reached 20+ points. Slot-machine simulator activated.",
+      "blurb": "Spike Week Demon counts how many counted players hit 20 points, and The Chavenators had six. C.J. Stroud, Dak Prescott, and Blake Corum each cleared 30 or landed right on it, and there were still three more names on the 20-plus list. That added up to 203.68 and a 9-0 all-play sweep. The box score needs a deli-ticket dispenser just to organize the line of players waiting to take credit.",
+      "receipts": [
+        {
+          "label": "20+ scorers",
+          "value": "6"
+        },
+        {
+          "label": "Week points",
+          "value": "203.68"
+        },
+        {
+          "label": "All-play",
+          "value": "9-0"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "e1e28b021825e8241a79039bb4ef4bbcf397e2866f568bbe110923a772045530",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 2,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 12,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. Six counted players reached 20 or more, and the wording correctly includes Corum at exactly 30.00. The 203.68 and 9-0 sweep check out. The deli-ticket dispenser earns its place because six players are waiting to take credit. Keep this deli joke over the deli-scale gag in Public Execution.",
+          "total": 94
+        }
+      }
     },
     {
       "roster_id": 10,
@@ -54,7 +224,41 @@
       "award": "Back From the Dead",
       "emoji": "\ud83e\udddf",
       "strength": 100.0,
-      "evidence": "Jumped from #6 to #2 in scoring. Lazarus got the Wi-Fi password."
+      "evidence": "Jumped from #6 to #2 in scoring. Lazarus got the Wi-Fi password.",
+      "blurb": "Back From the Dead goes by improvement in weekly scoring rank, and The fighting greeks climbed from #6 to #2 with a gain of 43.93 points. Jahmyr Gibbs supplied 49.95, with Jalen Coker adding 28.70 and Jaxon Smith-Njigba another 26.80 in the win over Lamar hit it, Cam came. The funeral home can keep the deposit; Gibbs is using the casket as a squat rack.",
+      "receipts": [
+        {
+          "label": "Previous rank",
+          "value": "#6"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#2"
+        },
+        {
+          "label": "Point change",
+          "value": "+43.93"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "751e5a49d60f12d9c1432c3af86be7a19fe92080005a648efeea03e9b950e5c0",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 10,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 19,
+            "originality": 15,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (99/100). The #6-to-#2 climb is correctly presented as the reason for the award, with the 43.93-point gain as context. Gibbs turning the casket into a squat rack ties the comeback theme directly to his 49.95-point performance.",
+          "total": 99
+        }
+      }
     },
     {
       "roster_id": 9,
@@ -63,7 +267,41 @@
       "award": "Schedule Merchant",
       "emoji": "\ud83c\udfb0",
       "strength": 100.0,
-      "evidence": "Won despite ranking #6 in points. The schedule is their franchise QB."
+      "evidence": "Won despite ranking #6 in points. The schedule is their franchise QB.",
+      "blurb": "Schedule Merchant rewards a head-to-head win from a low spot in the weekly scoring ranks. bingbongtinydong put up 169.95, good for #6 and a 4-5 all-play record, but beat Krispy Kremepie by 24.95. Rhamondre Stevenson supplied 43.00 and still has to watch the Week 12 schedule accept the game ball. Put the printout in shoulder pads and make it sit for the team photo.",
+      "receipts": [
+        {
+          "label": "Weekly rank",
+          "value": "#6"
+        },
+        {
+          "label": "All-play",
+          "value": "4-5"
+        },
+        {
+          "label": "Week points",
+          "value": "169.95"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "ff12d6eece56e1a2c2cb6a87940b5f3924b9a69123d8872de760ea02c262adee",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 9,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 24,
+            "humor": 18,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (95/100). The 169.95 points, #6 rank, 4-5 all-play record, 24.95-point win over Krispy Kremepie, and Stevenson's 43.00 all check out. Sharpen the criterion by saying bingbongtinydong was the lowest-scoring of Week 12's five head-to-head winners. The schedule stealing the game ball from a 43-point scorer makes the team-photo punchline feel earned. The closing prop gag follows a pattern elsewhere in the set, but the schedule in shoulder pads is a distinct joke tied directly to this award.",
+          "total": 95
+        }
+      }
     },
     {
       "roster_id": 4,
@@ -72,7 +310,41 @@
       "award": "One-Man Carry Job",
       "emoji": "\ud83d\ude80",
       "strength": 83.023,
-      "evidence": "Top scorer contributed 28% of team points. Everybody else rode shotgun."
+      "evidence": "Top scorer contributed 28% of team points. Everybody else rode shotgun.",
+      "blurb": "One-Man Carry Job measures the share of a team's score supplied by its leading counted player. Jonathan Taylor put up 34.15, or 27.9% of Wes Mantooth's 122.49. Amon-Ra St. Brown and Omarion Hampton chipped in 21.85 and 21.40, respectively, while Josh Allen turned in 3.29 in a 51.32-point loss. Give Taylor a moving dolly and let him invoice the roster by the flight of stairs.",
+      "receipts": [
+        {
+          "label": "Jonathan Taylor",
+          "value": "34.15"
+        },
+        {
+          "label": "Share of score",
+          "value": "27.9%"
+        },
+        {
+          "label": "Week points",
+          "value": "122.49"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "a3f23937cf5862dde7951c003cccb44c3e16b6aabcbeea18a45731672a5f5fc2",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 4,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 24,
+            "humor": 17,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (94/100). Taylor\u2019s 27.9% share is correct, and the blurb doesn\u2019t claim it led the league: he ranked second by the criterion. Naming the other two 20-point scorers keeps the carry claim in proportion. The per-flight invoice is the funny detail that makes the moving-dolly setup more than a literal take on the award name.",
+          "total": 94
+        }
+      }
     },
     {
       "roster_id": 5,
@@ -81,7 +353,41 @@
       "award": "Public Execution",
       "emoji": "\ud83e\ude93",
       "strength": 75.0,
-      "evidence": "Won by 61.94. The opponent has been placed in witness protection."
+      "evidence": "Won by 61.94. The opponent has been placed in witness protection.",
+      "blurb": "Public Execution measures winning margin, not weekly scoring rank. DeVonta Smith put up 43.25 for 4whoresman, whose 171.64 ranked fourth but cleared Connecticut Cheddarwurst's 109.70 by a league-best 61.94. That's a blowout without even cracking the top three in scoring. Install an airport moving walkway between those totals so Connecticut doesn't have to hike all that way just to shake hands.",
+      "receipts": [
+        {
+          "label": "Won by",
+          "value": "61.94"
+        },
+        {
+          "label": "Winner points",
+          "value": "171.64"
+        },
+        {
+          "label": "Opponent points",
+          "value": "109.70"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "46e347ef8495b5a1374f53db3441281f50188aa695507f7f1dbff9197b911a82",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 5,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (95/100). The 61.94-point margin was league-best, and the fourth-place scoring rank makes the distinction between winning margin and weekly scoring clear. The moving walkway gives the gap a funny physical scale. It echoes the moving-equipment imagery in One-Man Carry Job, but here the joke is about distance, not workload.",
+          "total": 95
+        }
+      }
     },
     {
       "roster_id": 8,
@@ -90,7 +396,41 @@
       "award": "Brick Squad",
       "emoji": "\ud83e\uddf1",
       "strength": 70.272,
-      "evidence": "Top three produced 68.32 points. Stars on airplane mode."
+      "evidence": "Top three produced 68.32 points. Stars on airplane mode.",
+      "blurb": "Brick Squad goes by low combined production from a team\u2019s three highest counted scorers. Bijan Robinson, Baker Mayfield, and Emmett Johnson combined for 68.32, while the rest of docjoff\u2019s lineup chipped in 79.95. That got docjoff to 148.27 and #7 for the week. Put the supporting cast on the movie poster and make the headliners stand outside in foam brick costumes handing out flyers.",
+      "receipts": [
+        {
+          "label": "Top three",
+          "value": "68.32"
+        },
+        {
+          "label": "Week points",
+          "value": "148.27"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#7"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "17cde8f0523e29bc83a41d0927ae26414de13a51154fc0ac3360ed72945935bb",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 8,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (94/100). The blurb correctly focuses on the top three\u2019s combined 68.32 rather than claiming docjoff had the league\u2019s lowest top-three total. Promoting the supporting cast to the poster pays off the 79.95 points from the rest of the lineup. The foam costumes are funny enough, though the billing reversal is the sharper joke.",
+          "total": 94
+        }
+      }
     }
   ]
 }
