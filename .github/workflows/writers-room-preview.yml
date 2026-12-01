@@ -10,6 +10,7 @@ on:
       - '.github/workflows/writers-room-preview.yml'
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: gbsn-editorial-preview
   cancel-in-progress: false
@@ -25,6 +26,14 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - name: Compile new editorial engine
         run: python -m py_compile writers_room.py preview_writers_room.py
+      - name: Recover prior Week 12 editorial checkpoint
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: gbsn-writers-room-preview
+          run-id: 46674358476
+          github-token: ${{ github.token }}
+          path: editorial_resume
       - name: Generate and independently review preview
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

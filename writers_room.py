@@ -75,6 +75,8 @@ def enrich(facts,week):
             "points_above_league_median":round(points-statistics.median(all_scores),2),
             "three_week_mean":round(statistics.mean(scores),2),
             "change_from_previous_week":round(scores[-1]-scores[-2],2) if len(scores)>1 else None,
+            "points_excluding_named_contributor":{p["name"]:round(points-p["points"],2) for p in f["counted_best_ball"]["top_five"]},
+            "points_outside_position":{k:round(points-v,2) for k,v in pos.items()},
             "position_share_pct":{k:round(100*v/points,1) for k,v in pos.items()} if points else {},
             "position_weekly_rank":{k:1+sum(g["counted_best_ball"]["position_points"].get(k,0)>v for g in facts) for k,v in pos.items()},
             "opponent_position_points":op_pos,
@@ -178,34 +180,66 @@ def generate(week,facts):
         if p.exists():
             old=json.loads(p.read_text())
             history.extend({"roster_id":s["roster_id"],"headline":s["headline"],"ending":s.get("next_episode","")} for s in old.get("managers",[]))
-    plans=index(api("analyst",BIBLE+"\nYou are the research editor, not the writer. Identify the single most interesting, defensible angle for every manager. All ten must be distinct. No invented facts. Output {plans:[{roster_id,angle,evidence:[strings],what_not_to_claim,comic_premise}]} only.",{"week":week,"facts":facts,"previous_headlines":history},6500),"plans",ids)
+    resume=Path("editorial_resume/editorial_preview")
+    previous=None
+    # Resume only when the old fact sheet is identical to the current one, except for the new derived metrics.
+    try:
+        previous_facts=json.loads((resume/"facts.json").read_text())
+        def comparable(rows):
+            copy=json.loads(json.dumps(rows))
+            for f in copy:
+                for key in ("points_excluding_named_contributor","points_outside_position"):
+                    f["research"].pop(key,None)
+            return sorted(copy,key=lambda f:f["roster_id"])
+        candidate=json.loads((resume/"candidate.json").read_text())
+        if candidate.get("week")==week and candidate.get("season")==2026 and candidate.get("model")==MODEL and comparable(previous_facts)==comparable(facts):
+            previous=candidate
+            print("Resuming previous editorial candidate with unchanged source facts",flush=True)
+        else:
+            print("Resume not applicable; week, model or source facts changed",flush=True)
+    except (OSError,ValueError,KeyError,TypeError) as e:
+        print("No usable prior editorial checkpoint",str(e)[:160],flush=True)
+    if previous:
+        plans=index({"plans":json.loads((resume/"plans.json").read_text())},"plans",ids)
+    else:
+        plans=index(api("analyst",BIBLE+"\nYou are the research editor, not the writer. Identify the single most interesting, defensible angle for every manager. All ten must be distinct. No invented facts. Output {plans:[{roster_id,angle,evidence:[strings],what_not_to_claim,comic_premise}]} only.",{"week":week,"facts":facts,"previous_headlines":history},6500),"plans",ids)
     save("plans.json",list(plans.values()))
     def write(group,feedback=None):
-        return index(api("rewrite" if feedback else "writer",BIBLE+"\nWrite finished sports columns, not a checklist. Use your individual story plan; feel free to improve its comedic premise. Keep all factual statements grounded in that manager's facts. Return only {managers:[{roster_id,headline,film_room,bigger_conspiracy,next_episode}]}.",{"facts":[by_id[i] for i in group],"plans":[plans[i] for i in group],"previous_headlines":history,"editor_feedback":feedback or []},9500),"managers",group)
-    groups=[ids[:5],ids[5:]]
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        batches=list(pool.map(write,groups))
-    drafts={i:s for b in batches for i,s in b.items()}
+        return index(api("rewrite" if feedback else "writer",BIBLE+"\nWrite finished sports columns, not a checklist. Use your individual story plan; feel free to improve its comedic premise. Keep all factual statements grounded in that manager's facts. Use only explicit numerical values in the fact sheet, including precomputed differences and complements. Do not infer frequency from aggregate schedule luck. Return only {managers:[{roster_id,headline,film_room,bigger_conspiracy,next_episode}]}.",{"facts":[by_id[i] for i in group],"plans":[plans[i] for i in group],"previous_headlines":history,"editor_feedback":feedback or []},9500),"managers",group)
+    if previous:
+        drafts=index(previous,"managers",ids)
+    else:
+        groups=[ids[:5],ids[5:]]
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            batches=list(pool.map(write,groups))
+        drafts={i:s for b in batches for i,s in b.items()}
     save("drafts.json",{"managers":list(drafts.values())})
-    def review(stories,stage):
-        return grade(api(stage,BIBLE+"\nYou are the independent, skeptical editor-in-chief. Assess all supplied articles collectively for repetition and individually for facts. Verify every factual claim against the matching fact sheet, including opponent, player/position, point attribution, all-play, schedule luck and distinctions between fantasy and NFL data. Penalize unsupported causal claims and generic jokes. Do not give high scores just because prose is complete. Rubric: accuracy 0–25, analysis 0–25, humor 0–20, originality 0–15, specificity 0–15. Return {reviews:[{roster_id,scores:{accuracy,analysis,humor,originality,specificity},factual_errors:[strings],feedback:string}]}.",{"facts":facts,"articles":[stories[i] for i in ids]},7000),ids)
+    def review(stories,stage,targets=None):
+        targets=ids if targets is None else targets
+        return grade(api(stage,BIBLE+"\nYou are the independent, skeptical editor-in-chief. Assess all supplied articles collectively for repetition and individually for facts. Verify every factual claim against the matching fact sheet, including opponent, player/position, point attribution, all-play, schedule luck and distinctions between fantasy and NFL data. Penalize unsupported causal claims and generic jokes. Do not give high scores just because prose is complete. Rubric: accuracy 0–25, analysis 0–25, humor 0–20, originality 0–15, specificity 0–15. Return {reviews:[{roster_id,scores:{accuracy,analysis,humor,originality,specificity},factual_errors:[strings],feedback:string}]}. Review and score only target_roster_ids; the other articles are context for originality and consistency.",{"facts":facts,"articles":[stories[i] for i in ids],"target_roster_ids":targets},7000),targets)
     # Baseline assessment is separate from the candidate, using the same rubric.
-    if len(baseline.get("managers",[]))==len(ids):
+    if previous and (resume/"baseline_review.json").is_file():
+        save("baseline_review.json",json.loads((resume/"baseline_review.json").read_text()))
+    elif len(baseline.get("managers",[]))==len(ids):
         old=index(baseline,"managers",ids)
         old_review=review(old,"baseline_editor")
         save("baseline_review.json",list(old_review.values()))
-    reviews=review(drafts,"editor")
+    reviews=grade(previous,ids) if previous else review(drafts,"editor")
     save("first_review.json",list(reviews.values()))
     def rejects():
         return [i for i in ids if mechanical(drafts[i],by_id[i]) or reviews[i]["factual_errors"] or reviews[i]["total"]<85]
-    bad=rejects()
-    if bad:
+    for revision in range(3):
+        bad=rejects()
+        print("Editorial revision",revision,"accepted",len(ids)-len(bad),"of",len(ids),flush=True)
+        if not bad:
+            break
         feedback=[{"roster_id":i,"review":reviews[i],"mechanical_issues":mechanical(drafts[i],by_id[i]),"draft":drafts[i]} for i in bad]
         print("Targeted rewrites required for",bad,flush=True)
         for start in range(0,len(bad),5):
             group=bad[start:start+5]
             drafts.update(write(group,[x for x in feedback if x["roster_id"] in group]))
-        reviews=review(drafts,"final_editor")
+        reviews.update(review(drafts,"targeted_editor",bad))
+        save("revision_"+str(revision+1)+".json",{"managers":list(drafts.values()),"reviews":list(reviews.values())})
     errors={str(i):mechanical(drafts[i],by_id[i])+reviews[i]["factual_errors"] for i in ids}
     failures=rejects()
     result={"version":VERSION,"model":MODEL,"reasoning":EFFORT,"season":2026,"week":week,
@@ -213,6 +247,8 @@ def generate(week,facts):
             "reviews":[reviews[i] for i in ids],"mechanical_and_fact_issues":errors,
             "rejected_roster_ids":failures,"usage":USAGE,
             "estimated_standard_usd":round(sum((u["input_tokens"]*2+u["output_tokens"]*10)/1000000 for u in USAGE),4) if MODEL=="gpt-6.2-sol" else None}
+    if previous:
+        result["prior_preview_estimated_usd"]=previous.get("estimated_standard_usd")
     save("candidate.json",result)
     print("GBSN EDITORIAL RESULT",json.dumps({"approved":result["approved"],"scores":{i:reviews[i]["total"] for i in ids},"rejected":failures,"estimated_standard_usd":result["estimated_standard_usd"]}),flush=True)
     for i in ids:
