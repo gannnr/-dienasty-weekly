@@ -166,6 +166,7 @@ def grade(reviews,ids):
     return result
 
 def generate(week,facts):
+    USAGE.clear()
     OUT.mkdir(exist_ok=True,parents=True)
     facts=add_nfl_usage(enrich(facts,week),week)
     ids=[f["roster_id"] for f in facts]
@@ -174,6 +175,23 @@ def generate(week,facts):
     archive=Path("data/narratives")/f"2026_{week}.json"
     baseline=json.loads(archive.read_text()) if archive.exists() else {"managers":[]}
     save("baseline.json",baseline)
+    fingerprint=hashlib.sha256(json.dumps(sorted(facts,key=lambda f:f["roster_id"]),sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    def approved_archive(stories,reviews):
+        return {"managers":[stories[i] for i in ids],
+                "editorial":{"version":VERSION,"model":MODEL,"reasoning":EFFORT,"season":2026,"week":week,
+                             "fact_hash":fingerprint,"approved":True,
+                             "reviews":[reviews[i] for i in ids]}}
+    if os.getenv("GBSN_PUBLISH")=="1":
+        try:
+            meta=baseline.get("editorial",{})
+            if meta.get("approved") is True and meta.get("version")==VERSION and meta.get("model")==MODEL and meta.get("reasoning")==EFFORT and meta.get("season")==2026 and meta.get("week")==week and meta.get("fact_hash")==fingerprint:
+                cached=index(baseline,"managers",ids)
+                approved_reviews=grade(meta,ids)
+                if all(not mechanical(cached[i],by_id[i]) and not approved_reviews[i]["factual_errors"] and approved_reviews[i]["total"]>=85 for i in ids):
+                    print("GBSN approved archive reused; unchanged facts, zero new API calls",flush=True)
+                    return approved_archive(cached,approved_reviews)
+        except (ValueError,KeyError,TypeError,AttributeError) as e:
+            print("Approved archive could not be reused",str(e)[:180],flush=True)
     history=[]
     for w in range(max(1,week-3),week):
         p=Path("data/narratives")/f"2026_{w}.json"
@@ -192,7 +210,7 @@ def generate(week,facts):
                     f["research"].pop(key,None)
             return sorted(copy,key=lambda f:f["roster_id"])
         candidate=json.loads((resume/"candidate.json").read_text())
-        if candidate.get("week")==week and candidate.get("season")==2026 and candidate.get("model")==MODEL and comparable(previous_facts)==comparable(facts):
+        if candidate.get("week")==week and candidate.get("season")==2026 and candidate.get("model")==MODEL and candidate.get("version")==VERSION and candidate.get("reasoning")==EFFORT and comparable(previous_facts)==comparable(facts):
             previous=candidate
             print("Resuming previous editorial candidate with unchanged source facts",flush=True)
         else:
@@ -220,7 +238,7 @@ def generate(week,facts):
     # Baseline assessment is separate from the candidate, using the same rubric.
     if previous and (resume/"baseline_review.json").is_file():
         save("baseline_review.json",json.loads((resume/"baseline_review.json").read_text()))
-    elif len(baseline.get("managers",[]))==len(ids):
+    elif os.getenv("GBSN_PUBLISH")!="1" and len(baseline.get("managers",[]))==len(ids):
         old=index(baseline,"managers",ids)
         old_review=review(old,"baseline_editor")
         save("baseline_review.json",list(old_review.values()))
@@ -254,5 +272,4 @@ def generate(week,facts):
     for i in ids:
         print("GBSN STORY",json.dumps({"article":drafts[i],"review":reviews[i],"issues":errors[str(i)]},ensure_ascii=False),flush=True)
     if failures: raise RuntimeError("Editorial quality gate rejected manager IDs "+str(failures))
-    # Only modifies the checkout used for preview. CI uploads artifacts, never pushes.
-    return {"managers":result["managers"]}
+    return approved_archive(drafts,reviews)

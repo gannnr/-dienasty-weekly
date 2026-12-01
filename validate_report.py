@@ -1,6 +1,8 @@
 """Validate DieNasty's generated report before GitHub Pages publication."""
 from pathlib import Path
 import json
+import html
+import math
 import re
 import sys
 
@@ -38,13 +40,25 @@ if match:
         checks["three verified NFL player cards"] = False
     week=int(match.group(1))
     awards=json.loads((Path("data/awardz")/f"2026_{week}.json").read_text(encoding="utf-8"))
-    stories=json.loads((Path("data/narratives")/f"2026_{week}.json").read_text(encoding="utf-8")).get("managers",[])
+    narrative=json.loads((Path("data/narratives")/f"2026_{week}.json").read_text(encoding="utf-8"))
+    stories=narrative.get("managers",[])
     status=json.loads(Path("data/report_status.json").read_text(encoding="utf-8"))
     award_ids={str(a["roster_id"]) for a in awards["awards"]}
     story_ids={str(a["roster_id"]) for a in stories}
     page_ids=set(re.findall(r'data-manager-id="([^"]+)"',page))
     checks["week-matched award archive"]=awards.get("season")==2026 and awards.get("week")==week and len(awards["awards"])==10 and len({a["award_id"] for a in awards["awards"]})==10 and award_ids==page_ids
     checks["ten complete AI team stories"]=len(stories)==10 and story_ids==page_ids and page.count('class="story-headline"')==10
+    editorial=narrative.get("editorial",{})
+    reviews=editorial.get("reviews",[])
+    weights={"accuracy":25,"analysis":25,"humor":20,"originality":15,"specificity":15}
+    def valid_review(r):
+        scores=r.get("scores",{})
+        if set(scores)!=set(weights) or not all(type(scores[k]) in (int,float) and math.isfinite(scores[k]) and 0<=scores[k]<=weights[k] for k in weights):
+            return False
+        return r.get("factual_errors")==[] and sum(scores.values())>=85 and abs(r.get("total",-1)-sum(scores.values()))<0.01
+    checks["Writers Room approval"]=editorial.get("approved") is True and editorial.get("version")=="writers-room-2.0" and editorial.get("season")==2026 and editorial.get("week")==week and len(reviews)==10 and {str(r.get("roster_id")) for r in reviews}==page_ids and all(valid_review(r) for r in reviews) and bool(re.fullmatch(r"[0-9a-f]{64}",editorial.get("fact_hash","")))
+    checks["published stories match approved archive"]=len(stories)==10 and all(all(html.escape(s.get(k,""),quote=True) in page for k in ("headline","film_room","bigger_conspiracy","next_episode")) for s in stories)
+    checks["editorial freshness metadata"]=status.get("editorial_version")=="writers-room-2.0" and status.get("editorial_approved") is True
     checks["freshness manifest"]=status.get("season")==2026 and status.get("week")==week and status.get("awards")==10 and status.get("team_stories")==10 and status.get("nfl_cards")==3 and {str(i) for i in status.get("manager_ids",[])}==page_ids and status.get("completed_weeks")==list(range(1,week+1)) and 'id="report-freshness"' in page
 else:
     checks["NFL Reality Check snapshot present"] = False

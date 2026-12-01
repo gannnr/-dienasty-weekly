@@ -9,6 +9,9 @@ on:
       - 'validate_report.py'
       - 'build_nfl_reality.py'
       - 'ai_narratives.py'
+      - 'writers_room.py'
+      - 'production_writers_room.py'
+      - 'GBSN_EDITORIAL_BIBLE.md'
       - 'weekly_awardz.py'
       - 'supabase_nfl_fallback.py'
       - 'requirements.txt'
@@ -26,6 +29,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: dienasty-weekly-publish
@@ -34,7 +38,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 22
+    timeout-minutes: 28
     steps:
       - name: Check local scheduled hour
         id: schedule_gate
@@ -63,24 +67,49 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Validate generator syntax
         if: steps.schedule_gate.outputs.run == 'true'
-        run: python -m py_compile generate_weekly.py ai_narratives.py build_nfl_reality.py supabase_nfl_fallback.py
+        run: python -m py_compile generate_weekly.py writers_room.py production_writers_room.py build_nfl_reality.py supabase_nfl_fallback.py
+      - name: Restore approved Week 12 preview
+        if: steps.schedule_gate.outputs.run == 'true'
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: gbsn-writers-room-preview
+          run-id: 46676081758
+          github-token: ${{ github.token }}
+          path: editorial_resume
       - name: Generate report from finalized Sleeper scores
         if: steps.schedule_gate.outputs.run == 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          DIENASTY_AI_MODEL: gpt-5-mini
+          GBSN_WRITER_MODEL: gpt-6.2-sol
+          GBSN_REASONING_EFFORT: medium
+          GBSN_PUBLISH: '1'
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: |
           for attempt in 1 2; do
             if python -u generate_weekly.py; then exit 0; fi
             echo "::warning::Incomplete recap on attempt $attempt; never publish partial content."
-            if [[ "$attempt" == "1" ]]; then sleep 20; fi
+            if [[ "$attempt" == "1" ]]; then
+              if [[ -f editorial_preview/candidate.json && -f editorial_preview/facts.json && -f editorial_preview/plans.json ]]; then
+                mkdir -p editorial_resume/editorial_preview
+                cp editorial_preview/*.json editorial_resume/editorial_preview/
+              fi
+              sleep 20
+            fi
           done
           exit 1
       - name: Validate generated report quality
         if: steps.schedule_gate.outputs.run == 'true'
         run: python validate_report.py
+      - name: Archive editorial evidence
+        if: always() && steps.schedule_gate.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: gbsn-production-editorial
+          path: editorial_preview/
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Publish updated website if content changed
         if: steps.schedule_gate.outputs.run == 'true'
         run: |

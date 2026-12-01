@@ -4,7 +4,7 @@ import html
 import json
 from pathlib import Path
 from weekly_awardz import assign as assign_awardz, render as render_awardz
-from ai_narratives import generate as generate_ai_narratives
+from production_writers_room import generate as generate_ai_narratives
 import os
 import sys
 import urllib.request
@@ -203,6 +203,9 @@ footer{color:var(--muted);font-size:12px;margin-top:36px}\n.manager-avatar{width
             "schedule_luck_wins":round(wins[fid]-expected_wins[fid],2),
             "weekly_matchup_margin":round(own_score-foe_score,2)
         })
+    award_archive=Path("data/awardz")/f"2026_{latest}.json"
+    award_archive.parent.mkdir(parents=True,exist_ok=True)
+    award_archive.write_text(json.dumps({"season":2026,"week":latest,"awards":awardz},indent=2)+"\n",encoding="utf-8")
     ai_narratives=generate_ai_narratives(latest,facts)
     ai_by_id={item["roster_id"]:item for item in ai_narratives["managers"]} if ai_narratives else {}
     if set(ai_by_id)!=expected:
@@ -314,7 +317,7 @@ footer{color:var(--muted);font-size:12px;margin-top:36px}\n.manager-avatar{width
     archive = Path('data')/'awardz'/f'2026_{latest}.json'
     archive.parent.mkdir(parents=True,exist_ok=True)
     archive.write_text(json.dumps({'season':2026,'week':latest,'awards':awardz},indent=2)+'\n',encoding='utf-8')
-    Path("data/report_status.json").write_text(json.dumps({"season":2026,"week":latest,"generated_at":now,"awards":len(awardz),"team_stories":len(ai_by_id),"nfl_cards":len(entries),"nfl_source":snapshot.get("source"),"manager_ids":sorted(expected),"completed_weeks":completed},indent=2)+"\n",encoding="utf-8")
+    Path("data/report_status.json").write_text(json.dumps({"season":2026,"week":latest,"generated_at":now,"awards":len(awardz),"team_stories":len(ai_by_id),"editorial_version":ai_narratives.get("editorial",{}).get("version"),"editorial_approved":ai_narratives.get("editorial",{}).get("approved") is True,"nfl_cards":len(entries),"nfl_source":snapshot.get("source"),"manager_ids":sorted(expected),"completed_weeks":completed},indent=2)+"\n",encoding="utf-8")
     print(f"Successfully generated DieNasty Week {latest}, {len(expected)} managers")
 
 if __name__=="__main__":
