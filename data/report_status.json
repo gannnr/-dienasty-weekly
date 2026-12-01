@@ -1,0 +1,35 @@
+{
+  "season": 2026,
+  "week": 12,
+  "generated_at": "December 01, 2026 at 08:49 AM CT",
+  "awards": 10,
+  "team_stories": 10,
+  "nfl_cards": 3,
+  "nfl_source": "Sleeper Fantasy Data Hub Supabase nfl_player_game joined to nfl_players",
+  "manager_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "completed_weeks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ]
+}
