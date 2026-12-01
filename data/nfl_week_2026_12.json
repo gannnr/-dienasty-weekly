@@ -1,0 +1,88 @@
+{
+  "season": 2026,
+  "week": 12,
+  "source": "Sleeper Fantasy Data Hub Supabase nfl_player_game joined to nfl_players",
+  "players": [
+    {
+      "name": "DeVonta Smith",
+      "team": "PHI",
+      "opponent": "DAL",
+      "espn_id": "4241478",
+      "kind": "receiving",
+      "label": "TARGET VACUUM",
+      "metrics": [
+        [
+          "TARGETS",
+          14
+        ],
+        [
+          "RECEPTIONS",
+          11
+        ],
+        [
+          "REC YARDS",
+          200
+        ],
+        [
+          "REC TD",
+          2
+        ]
+      ],
+      "story": "14 targets, 11 catches and 200 receiving yards with 2 receiving TDs. The coverage department is officially out of office."
+    },
+    {
+      "name": "Jahmyr Gibbs",
+      "team": "DET",
+      "opponent": "CHI",
+      "espn_id": "4429795",
+      "kind": "rushing",
+      "label": "WORKLOAD LANDLORD",
+      "metrics": [
+        [
+          "CARRIES",
+          21
+        ],
+        [
+          "TARGETS",
+          5
+        ],
+        [
+          "RUSH YARDS",
+          205
+        ],
+        [
+          "RUSH TD",
+          3
+        ]
+      ],
+      "story": "21 carries, 205 rushing yards and 3 rushing TDs, plus 5 catches for 47 yards. The workload department just filed for overtime."
+    },
+    {
+      "name": "Joe Milton III",
+      "team": "PHI",
+      "opponent": "DAL",
+      "espn_id": "4360698",
+      "kind": "passing",
+      "label": "AIR RAID COMMANDER",
+      "metrics": [
+        [
+          "ATTEMPTS",
+          31
+        ],
+        [
+          "COMPLETIONS",
+          21
+        ],
+        [
+          "PASS YARDS",
+          331
+        ],
+        [
+          "PASS TD",
+          3
+        ]
+      ],
+      "story": "21 completions on 31 attempts for 331 yards and 3 passing TDs. The opposing secondary has entered its recovery arc."
+    }
+  ]
+}

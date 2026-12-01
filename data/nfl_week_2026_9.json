@@ -1,0 +1,88 @@
+{
+  "season": 2026,
+  "week": 9,
+  "source": "Sleeper Fantasy Data Hub Supabase nfl_player_game joined to nfl_players",
+  "players": [
+    {
+      "name": "CeeDee Lamb",
+      "team": "DAL",
+      "opponent": "IND",
+      "espn_id": "4241389",
+      "kind": "receiving",
+      "label": "TARGET VACUUM",
+      "metrics": [
+        [
+          "TARGETS",
+          16
+        ],
+        [
+          "RECEPTIONS",
+          10
+        ],
+        [
+          "REC YARDS",
+          195
+        ],
+        [
+          "REC TD",
+          1
+        ]
+      ],
+      "story": "16 targets, 10 catches and 195 receiving yards with 1 receiving TDs. The coverage department is officially out of office."
+    },
+    {
+      "name": "Kenneth Walker III",
+      "team": "KC",
+      "opponent": "NYJ",
+      "espn_id": "4567048",
+      "kind": "rushing",
+      "label": "WORKLOAD LANDLORD",
+      "metrics": [
+        [
+          "CARRIES",
+          18
+        ],
+        [
+          "TARGETS",
+          4
+        ],
+        [
+          "RUSH YARDS",
+          102
+        ],
+        [
+          "RUSH TD",
+          1
+        ]
+      ],
+      "story": "18 carries, 102 rushing yards and 1 rushing TDs, plus 4 catches for 41 yards. The workload department just filed for overtime."
+    },
+    {
+      "name": "C.J. Stroud",
+      "team": "HOU",
+      "opponent": "LAC",
+      "espn_id": "4432577",
+      "kind": "passing",
+      "label": "AIR RAID COMMANDER",
+      "metrics": [
+        [
+          "ATTEMPTS",
+          35
+        ],
+        [
+          "COMPLETIONS",
+          21
+        ],
+        [
+          "PASS YARDS",
+          384
+        ],
+        [
+          "PASS TD",
+          5
+        ]
+      ],
+      "story": "21 completions on 35 attempts for 384 yards and 5 passing TDs. The opposing secondary has entered its recovery arc."
+    }
+  ]
+}

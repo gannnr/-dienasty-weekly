@@ -1,0 +1,88 @@
+{
+  "season": 2026,
+  "week": 10,
+  "source": "Sleeper Fantasy Data Hub Supabase nfl_player_game joined to nfl_players",
+  "players": [
+    {
+      "name": "George Pickens",
+      "team": "DAL",
+      "opponent": "SF",
+      "espn_id": "4426354",
+      "kind": "receiving",
+      "label": "TARGET VACUUM",
+      "metrics": [
+        [
+          "TARGETS",
+          18
+        ],
+        [
+          "RECEPTIONS",
+          11
+        ],
+        [
+          "REC YARDS",
+          145
+        ],
+        [
+          "REC TD",
+          3
+        ]
+      ],
+      "story": "18 targets, 11 catches and 145 receiving yards with 3 receiving TDs. The coverage department is officially out of office."
+    },
+    {
+      "name": "Christian McCaffrey",
+      "team": "SF",
+      "opponent": "DAL",
+      "espn_id": "3117251",
+      "kind": "rushing",
+      "label": "WORKLOAD LANDLORD",
+      "metrics": [
+        [
+          "CARRIES",
+          13
+        ],
+        [
+          "TARGETS",
+          4
+        ],
+        [
+          "RUSH YARDS",
+          62
+        ],
+        [
+          "RUSH TD",
+          1
+        ]
+      ],
+      "story": "13 carries, 62 rushing yards and 1 rushing TDs, plus 4 catches for 161 yards. The workload department just filed for overtime."
+    },
+    {
+      "name": "Patrick Mahomes",
+      "team": "KC",
+      "opponent": "ATL",
+      "espn_id": "3139477",
+      "kind": "passing",
+      "label": "AIR RAID COMMANDER",
+      "metrics": [
+        [
+          "ATTEMPTS",
+          35
+        ],
+        [
+          "COMPLETIONS",
+          22
+        ],
+        [
+          "PASS YARDS",
+          348
+        ],
+        [
+          "PASS TD",
+          5
+        ]
+      ],
+      "story": "22 completions on 35 attempts for 348 yards and 5 passing TDs. The opposing secondary has entered its recovery arc."
+    }
+  ]
+}

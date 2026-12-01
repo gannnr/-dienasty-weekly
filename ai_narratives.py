@@ -53,9 +53,9 @@ def fit_length(item, fact=None):
             if clean:
                 item[key]=" ".join(clean)
     # Retain complete sentences only; never manufacture a period after a cut-off clause.
-    for key,maximum in (("film_room",82),("bigger_conspiracy",72),("next_episode",42)):
+    for key,maximum in (("film_room",95),("bigger_conspiracy",85),("next_episode",50)):
         value=str(item.get(key,"")).strip()
-        if _words(value)>maximum:
+        if total()>WORD_MAX and _words(value)>maximum:
             sentences=re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])",value)
             kept=[]
             for sentence in sentences:
@@ -177,7 +177,7 @@ def generate(week, facts):
                 for raw_item in batch:
                     fact=next((f for f in group if f["roster_id"]==raw_item.get("roster_id")),None)
                     item=fit_length(raw_item,fact)
-                    if fact and validate({"managers":[item]},[fact]):
+                    if fact and validate({"managers":[item]},[fact]) and not editorial_issues(item,fact):
                         accepted[item["roster_id"]]=item
                     else:
                         print("Rejected AI manager",item.get("roster_id"),"editorial issues:",editorial_issues(item,fact) if fact else ["missing facts"],

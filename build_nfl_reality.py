@@ -52,7 +52,7 @@ def build(week,season=2026):
     rb=by_position["RB"][1];qb=by_position["QB"][1]
     def base(r,kind,label,metrics,story):
         return {"name":r["player_display_name"],"team":r["recent_team"],
-                "opponent":r.get("opponent_team",""),"kind":kind,"label":label,
+                "opponent":r.get("opponent_team",""),"espn_id":r.get("espn_id"),"kind":kind,"label":label,
                 "metrics":metrics,"story":story}
     result=[
         base(receiver,"receiving","TARGET VACUUM",
