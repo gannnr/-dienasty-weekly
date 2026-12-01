@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
 """Build a week-matched NFL Reality Check from nflverse's public player-game data."""
-import csv
-import io
 import json
 import sys
-import urllib.request
 from pathlib import Path
 
-URL="https://github.com/nflverse/nflverse-data/releases/download/player_stats/player_stats.csv"
 def num(v):
     try: return float(v or 0)
     except (ValueError, TypeError): return 0.0
@@ -16,18 +12,29 @@ def build(week,season=2026):
     path=Path("data")/f"nfl_week_{season}_{week}.json"
     if path.exists():
         old=json.loads(path.read_text())
-        if old.get("week")==week and old.get("season")==season and len(old.get("players",[]))==3:
+        if old.get("week")==week and old.get("season")==season and len(old.get("players",[]))==3 and {p.get("kind") for p in old["players"]}=={"receiving","rushing","passing"}:
             print("Verified NFL snapshot already present:",path)
             return
     rows=[]
     try:
-        request=urllib.request.Request(URL,headers={"User-Agent":"DieNasty-Weekly/1.0"})
-        with urllib.request.urlopen(request,timeout=40) as response:
-            reader=csv.DictReader(io.TextIOWrapper(response,encoding="utf-8-sig"))
-            rows=[r for r in reader if r.get("season")==str(season) and r.get("week")==str(week) and r.get("season_type","REG")=="REG"]
-        if len(rows)<100:
-            raise ValueError(f"Only {len(rows)} nflverse records for week {week}")
-        source="nflverse public player_stats weekly game data"
+        import nflreadpy as nfl
+        import polars as pl
+        games=nfl.load_schedules([season]).filter((pl.col("week")==week)&(pl.col("game_type")=="REG")).to_dicts()
+        if not games or any(g.get("home_score") is None or g.get("away_score") is None for g in games):
+            raise ValueError("NFL schedule is not finalized for this week")
+        expected={(str(g["game_id"]),g[t]) for g in games for t in ("home_team","away_team")}
+        stats=nfl.load_player_stats([season],summary_level="week").filter(
+            (pl.col("week")==week)&(pl.col("season_type")=="REG")&pl.col("position").is_in(["QB","RB","WR","TE"])
+        ).to_dicts()
+        if len(stats)<100 or not expected.issubset({(str(r["game_id"]),r.get("team")) for r in stats}):
+            raise ValueError("Incomplete NFL player-game coverage for week "+str(week))
+        people={str(p["gsis_id"]):p for p in nfl.load_players().to_dicts() if p.get("gsis_id")}
+        rows=[]
+        for r in stats:
+            p=people.get(str(r.get("player_id")),{})
+            rows.append({**r,"player_display_name":p.get("display_name") or r.get("player_display_name") or r.get("player_name"),
+                         "recent_team":r.get("team"),"espn_id":str(p["espn_id"]) if p.get("espn_id") is not None else None})
+        source="nflverse current-season weekly player stats via nflreadpy"
     except Exception as exc:
         print("nflverse week unavailable; trying authenticated Supabase:",str(exc)[:180])
         from supabase_nfl_fallback import week_rows

@@ -3,6 +3,7 @@
 Never exposes the API key in HTML. If not configured, returns no narratives.
 """
 import json
+import hashlib
 import os
 import re
 import urllib.request
@@ -93,9 +94,12 @@ def editorial_issues(item,fact):
 
 def generate(week, facts):
     saved=Path("data/narratives")/f"2026_{week}.json"
+    fingerprints={str(f["roster_id"]):hashlib.sha256(json.dumps(f,sort_keys=True,ensure_ascii=False).encode()).hexdigest() for f in facts}
     if saved.exists() and os.environ.get("REGENERATE_AI")!="1":
         cached=json.loads(saved.read_text(encoding="utf-8"))
-        if validate(cached,facts):
+        if validate(cached,facts) and all(not editorial_issues(item,next(f for f in facts if f["roster_id"]==item["roster_id"])) for item in cached["managers"]) and cached.get("fact_hashes",fingerprints)==fingerprints:
+            cached["fact_hashes"]=fingerprints
+            saved.write_text(json.dumps(cached,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
             return cached
     token=os.environ.get("OPENAI_API_KEY")
     if not token:
@@ -141,7 +145,7 @@ def generate(week, facts):
             old=json.loads(saved.read_text(encoding="utf-8"))
             for item in old.get("managers",[]):
                 fact=next((f for f in facts if f["roster_id"]==item.get("roster_id")),None)
-                if fact and validate({"managers":[item]},[fact]) and not editorial_issues(item,fact):
+                if fact and old.get("fact_hashes",fingerprints).get(str(item["roster_id"]))==fingerprints[str(item["roster_id"])] and validate({"managers":[item]},[fact]) and not editorial_issues(item,fact):
                     completed[item["roster_id"]]=item
         except (OSError,ValueError,AttributeError,TypeError):
             pass
@@ -203,7 +207,7 @@ def generate(week, facts):
         for future in as_completed(futures):
             completed.update(future.result())
             saved.parent.mkdir(parents=True,exist_ok=True)
-            saved.write_text(json.dumps({"managers":list(completed.values())},indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+            saved.write_text(json.dumps({"managers":list(completed.values()),"fact_hashes":fingerprints},indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     print("AI editor accepted",len(completed),"of",len(facts),"manager stories")
     return {"managers":list(completed.values())} if completed else None
 

@@ -69,6 +69,9 @@ def build():
     if not completed:
         raise ValueError("No safely completed week found; preserving existing site")
     latest = max(completed)
+    required_week = min(18, int(state.get("week", 1))-1)
+    if latest < required_week or any(w not in completed for w in range(1, latest+1)):
+        raise ValueError(f"Finalized Sleeper weeks incomplete: latest={latest}, required={required_week}, completed={completed}")
     totals = defaultdict(float)
     expected_wins = defaultdict(float)
     wins = defaultdict(int)
@@ -103,6 +106,10 @@ def build():
     except Exception as error:
         print("Player-name lookup unavailable:", error)
     player_meta = raw_players if isinstance(locals().get("raw_players"),dict) else {}
+    for game in score_by_week[latest]:
+        counted=[pid for pid in (game.get("starters") or []) if pid and pid!="0"]
+        if not counted or any(not names_by_player.get(pid) or pid not in (game.get("players_points") or {}) for pid in counted):
+            raise ValueError("Incomplete counted player names or scores for roster "+str(game["roster_id"]))
     def detailed_best_ball(rid):
         game=next(g for g in score_by_week[latest] if int(g["roster_id"])==rid)
         points=game.get("players_points") or {}
@@ -198,6 +205,8 @@ footer{color:var(--muted);font-size:12px;margin-top:36px}\n.manager-avatar{width
         })
     ai_narratives=generate_ai_narratives(latest,facts)
     ai_by_id={item["roster_id"]:item for item in ai_narratives["managers"]} if ai_narratives else {}
+    if set(ai_by_id)!=expected:
+        raise ValueError(f"Incomplete AI team commentary: {len(ai_by_id)}/{len(expected)}")
     for rid in ordered:
         opponent, own, opp = weekly_wins[rid]
         result = "WIN" if own>opp else ("LOSS" if own<opp else "TIE")
@@ -268,11 +277,8 @@ footer{color:var(--muted);font-size:12px;margin-top:36px}\n.manager-avatar{width
     # A snapshot must explicitly match the completed report week; never show stale NFL stats.
     snapshot_path = Path('data') / f'nfl_week_2026_{latest}.json'
     if not snapshot_path.is_file():
-        try:
-            from build_nfl_reality import build as build_nfl_snapshot
-            build_nfl_snapshot(latest)
-        except Exception as error:
-            print("NFL Reality Check data unavailable for week",latest,":",str(error)[:240])
+        from build_nfl_reality import build as build_nfl_snapshot
+        build_nfl_snapshot(latest)
     if snapshot_path.is_file():
         snapshot = json.loads(snapshot_path.read_text(encoding='utf-8'))
         if snapshot.get('season') != 2026 or snapshot.get('week') != latest:
@@ -290,6 +296,7 @@ footer{color:var(--muted);font-size:12px;margin-top:36px}\n.manager-avatar{width
             parts.append(f'<div class="card"><span class="label">{safe(entry.get("label","NFL REALITY"))}</span><div class="nfl-player-header"><img class="nfl-headshot" src="{headshot}" alt="{safe(entry["name"])} headshot" onerror="this.onerror=null;this.src=\'assets/nfl-headshots/default.svg\'"><div><h3>{safe(entry["name"])}</h3><p class="small">{safe(entry.get("team",""))} vs {safe(entry.get("opponent",""))}</p></div></div><div class="facts">{metrics_html}</div><p>{safe(entry["story"])}</p></div>')
     else:
         parts += ['<h2>NFL reality check</h2><div class="card"><p>Advanced NFL player-game stats are awaiting verification for this week. We do not recycle last week\'s numbers.</p></div>']
+    parts += [f'<p class="small" id="report-freshness">Week {latest} verified: {len(awardz)}/10 awards · {len(ai_by_id)}/10 team stories · {len(entries)}/3 NFL player cards. All sections match the completed report week.</p>']
     parts += ['<h2>Next week\'s propaganda</h2>',
         card("The receipts do not expire",f'{esc(most)} has the weekly crown, {esc(least)} needs a bounce-back, and the remaining managers have seven days to manufacture excuses.','LOOKING AHEAD'),
         f'<footer>Updated {safe(now)} · Sleeper league {LEAGUE_ID} · Completed Week {latest}. Scores, standings and all-play computed from actual Sleeper matchups. NFL player opportunity data is omitted unless independently verified — no fake carries, targets or projections.</footer></main></body></html>']
@@ -307,6 +314,7 @@ footer{color:var(--muted);font-size:12px;margin-top:36px}\n.manager-avatar{width
     archive = Path('data')/'awardz'/f'2026_{latest}.json'
     archive.parent.mkdir(parents=True,exist_ok=True)
     archive.write_text(json.dumps({'season':2026,'week':latest,'awards':awardz},indent=2)+'\n',encoding='utf-8')
+    Path("data/report_status.json").write_text(json.dumps({"season":2026,"week":latest,"generated_at":now,"awards":len(awardz),"team_stories":len(ai_by_id),"nfl_cards":len(entries),"nfl_source":snapshot.get("source"),"manager_ids":sorted(expected),"completed_weeks":completed},indent=2)+"\n",encoding="utf-8")
     print(f"Successfully generated DieNasty Week {latest}, {len(expected)} managers")
 
 if __name__=="__main__":
