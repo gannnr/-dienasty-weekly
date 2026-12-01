@@ -1,0 +1,43 @@
+name: Verify uncached NFL Reality source
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'build_nfl_reality.py'
+      - 'requirements.txt'
+      - '.github/workflows/verify-nfl-source.yml'
+permissions:
+  contents: read
+jobs:
+  source-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Rebuild most recent verified week without caches or secrets
+        run: |
+          python - <<'PY'
+          import json, os, sys, tempfile
+          from pathlib import Path
+          root=Path.cwd()
+          sys.path.insert(0,str(root))
+          from build_nfl_reality import build
+          status=json.loads((root/"data/report_status.json").read_text())
+          week=status["week"]
+          with tempfile.TemporaryDirectory() as tmp:
+              os.chdir(tmp)
+              build(week,status["season"])
+              snapshot=json.loads(Path(f"data/nfl_week_{status['season']}_{week}.json").read_text())
+              assert snapshot["source"].startswith("nflverse current-season")
+              assert snapshot["week"]==week
+              assert len(snapshot["players"])==3
+              assert {p["kind"] for p in snapshot["players"]}=={"receiving","rushing","passing"}
+              assert all(len(p["metrics"])==4 and p["name"] for p in snapshot["players"])
+              print("PASS: live current-season source built all three player cards without database credentials")
+              print(json.dumps(snapshot,indent=2))
+          PY
