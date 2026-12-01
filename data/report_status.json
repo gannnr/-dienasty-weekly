@@ -1,9 +1,11 @@
 {
   "season": 2026,
   "week": 12,
-  "generated_at": "December 01, 2026 at 08:49 AM CT",
+  "generated_at": "December 01, 2026 at 09:13 AM CT",
   "awards": 10,
   "team_stories": 10,
+  "editorial_version": "writers-room-2.0",
+  "editorial_approved": true,
   "nfl_cards": 3,
   "nfl_source": "Sleeper Fantasy Data Hub Supabase nfl_player_game joined to nfl_players",
   "manager_ids": [

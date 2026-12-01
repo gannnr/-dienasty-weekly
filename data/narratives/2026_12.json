@@ -2,85 +2,214 @@
   "managers": [
     {
       "roster_id": 6,
-      "headline": "Two-TE Arbitrage Goes to the Tape: Lamar Hit It, Cam Came and the Tight-End Bank Cleared Out the Vault",
-      "film_room": "Film room: Lamar hit it, Cam came posted 171.18 in a loss to The fighting greeks, with Javonte Williams (34.55) and Bryce Young (29.91) leading the counted five while Geno Smith (22.02), Chris Rodriguez Jr. (21.8) and Kyren Williams (15.5) filled out a RB/QB heavy sheet.",
-      "bigger_conspiracy": "Conspiracy ledger: meaningful advanced insight — with RBs contributing 84.8 counted points, the auto-lineup’s best-ball engine leaned on multi-RB correlation rather than WR or TE spikes. Explanation: when multiple RBs populate the counted five (Javonte 34.55, Chris Rodriguez Jr. 21.8, Kyren 15.5), the lineup reduces single-player variance but becomes vulnerable to an opponent who stacks across QB and WR.",
-      "next_episode": "Next episode: expect this fund to keep buying RB depth and dual-QB upside (Bryce + Geno) because the three-week arc proves the strategy prints points; the savage closer: you ran a tight-end arbitrage that deposited yards and still bounced the check at the cashier — rip up the receipt, the bank keeps your touchdowns."
-    },
-    {
-      "roster_id": 5,
-      "headline": "4whoresman’s Buffet of Domination: DeVonta’s Feast and Goff’s Table Manners",
-      "film_room": "Film room: 4whoresman’s auto-lineup detonated for 171.64 points in a WIN over Connecticut Cheddarwurst. DeVonta Smith led the charge with 43.25 and Jared Goff supplied 22.32 while James Cook III added 21.25; those three combined for a 50.6% top-three share inside the counted five. Counted positional output shows WRs 70.5, RBs 52.3, QBs 38.04 and TE 10.8 — an unusual WR-heavy week propped by substantial RB depth.",
-      "bigger_conspiracy": "Bigger_conspiracy: meaningful advanced insight — WRs supplied 70.5 points, the largest single positional haul, but RBs still delivered 52.3, which explains why this wasn’t a pure boom-or-bust spike. All-play 6–3 and schedule_luck 0.22 confirm the performance converted to wins: the two‑QB idea (Goff + Tyler Shough combined for 38.04 QB points) functioned as insurance while multi‑positional scoring reduced correlation fragility.",
-      "next_episode": "Next episode: expect more polished banquets — DeVonta remains the headliner and the RB depth smooths volatility, producing consistent top-tier outputs. Savage closer: 4whoresman served a tasting menu and the league left licking the plate — bring napkins for the crumbs."
-    },
-    {
-      "roster_id": 9,
-      "headline": "Two-QB Tango with a Steak Knife: Bingbongtinydong Out-Knifed Krispy Kremepie",
-      "film_room": "Film room: bingbongtinydong’s auto-lineup finished Week 12 with 169.95 points in a win over Krispy Kremepie, led by Rhamondre Stevenson (43.00) and Caleb Williams (36.30) while Deshaun Watson added 21.15. The counted five produced RB 51.15, QB 57.45, WR 51.95 and TE 9.4; top-three share 59.1% means three players supplied most of the damage.",
-      "bigger_conspiracy": "Conspiracy board: meaningful advanced insight — QB output (57.45) nearly matched RB (51.15) and WR (51.95), so lineup correlation came from multi-signal production rather than single‑player reliance. Explanation: counting two QBs (Caleb Williams + Deshaun Watson) smoothed single-QB swoons and Rhamondre’s 43 points bought the floor; all-play 4–5 and schedule luck −1.89 prove the week was won by correlation, not friendly matchups.",
-      "next_episode": "Next episode: expect bingbongtinydong to keep auto-collecting QB+RB co-booms; with top-three share 59.1% and positional balance across QB/RB/WR, the team will keep scissoring opponents — savage closer: they didn’t just stab the scoreboard, they filleted it and sent the other team the bill."
-    },
-    {
-      "roster_id": 10,
-      "headline": "The fighting greeks: QB Pyro & Jahmyr’s Roman Holiday — A Best‑Ball Squeaker That Read Like Financial Fraud (But Legal)",
-      "film_room": "Film room: The fighting greeks auto-lineup erupted for 186.17 points in a WIN over Lamar hit it, Cam came, paced by Jahmyr Gibbs (49.95) and Jalen Coker (28.70) with Jaxon Smith‑Njigba adding 26.80 — those three combined for a 56.6% top‑three share and the counted positional haul read RB 59.2, WR 88.95, TE 17.05, QB 20.97.",
-      "bigger_conspiracy": "Bigger_conspiracy: meaningful advanced insight — WRs supplied 88.95 points, dwarfing QB output (20.97), so the roster’s upside was powered by receiver concentration and a hyper‑productive RB1. Explanation: top‑three share 56.6% means more than half the week’s value lived in Gibbs/Coker/JSN; that correlation risk paid off because Jahmyr’s 49.95 created a floor so high the auto‑lineup could afford volatile WR scoring.",
-      "next_episode": "Next_episode: expect more Jahmyr boom nights and high‑variance WR carryouts — the counted five already tilt WR/RB heavy, so future weeks will be cinematic OR catastrophically opera."
-    },
-    {
-      "roster_id": 4,
-      "headline": "Wes Mantooth’s WR-Fueled Trainwreck: When Best‑Ball Auto-Lineups Ride a Unicycle Through a Minefield",
-      "film_room": "Film room: Wes Mantooth’s auto-lineup posted 122.49 points in a LOSS to StinkyButt69’s 173.81 — Jonathan Taylor (34.15) and Amon‑Ra St. Brown (21.85) and Omarion Hampton (21.40) were the top three counted contributors, combining for 63.2% of the counted value. Positional counted output skewed heavily to RBs (78.25) versus WRs (33.7) and TE (7.25); QB was essentially a rounding error at 3.29.",
-      "bigger_conspiracy": "In the locker-room mock press, the meaningful advanced insight is obvious: the counted RB haul (78.25) and top‑three share (63.2%) created both upside and a monoculture risk. Explanation: with nearly two‑thirds of scoring living in three players (Taylor, St. Brown, Hampton) and QBs contributing 3.29, Mantooth’s auto-lineup became a single-ecosystem farm — when the opponent produced across more positions, Mantooth’s correlated RB/WR spike couldn’t cover.",
-      "next_episode": "Next episode: expect more headline-grabbing RB weeks and tiny QB whispers; with season total 1,737.35 and schedule_luck 0.56, this roster will keep blowing up and then imploding like a reality show camera."
-    },
-    {
-      "roster_id": 3,
-      "headline": "Cheddarwurst’s Windmill of Woe: WR Bonfire Burns Bright as Best Ball Goes Bankrupt",
-      "film_room": "Film room smoke alarm: Connecticut Cheddarwurst auto-lineup posted 109.70 in a LOSS to 4whoresman’s 171.64 — Emeka Egbuka led with 18.65 and Trey McBride added 17.20 while Jameson Williams supplied 12.50. The counted five produced WR = 54.45, TE = 28.05, RB = 18.75, QB = 8.45 and the top-three share was 44.1%. Over the past three weeks the arc reads 125.19 → 97.15 → 109.70, a yo-yo that never learned to be steady.",
-      "bigger_conspiracy": "Conspiracy board: all-play 0–9 and a −61.94 weekly matchup margin are statistical tombstones, but the meaningful advanced insight is positional fragility. With WRs supplying 54.45 of the counted total and RBs only 18.75, Cheddarwurst’s counted output was top-heavy by design rather than accident.",
-      "next_episode": "Next episode: expect more WR/TE auteurism and continued QB anarchy — the roster’s counted makeup turned three-week variance into a recurring dark comedy. Savage closer: they lit the cheese on fire and then tried to sell the smoke as artisanal seasoning."
-    },
-    {
-      "roster_id": 8,
-      "headline": "docjoff’s Counting House Collapse: Bijan’s Mini‑Opera and the QB Duet That Sang to an Empty Theater",
-      "film_room": "Film room: docjoff auto‑lined up 148.27 points and somehow still watched The Chavenators score 203.68 — Bijan Robinson led with 27.80 and Baker Mayfield added 21.92 while Emmett Johnson (18.60) and Tyler Allgeier (16.35) filled out a counted five where RBs totaled 62.75 and QBs 21.92. The three‑week arc (150.92 → 138.69 → 148.27) is oddly steady but deceptive: steady midrange production masked a lack of ceiling outside the RB base.",
-      "bigger_conspiracy": "Bigger conspiracy: meaningful advanced insight — top‑three share is 46.1% with RBs delivering 62.75 while WRs contributed 50.2 and TE only 13.4. Explanation: this roster’s counted score leaned RB‑heavy, meaning correlation came from running‑back depth rather than explosive QB/WR spikes; when the opponent out‑distributed points across QBs and WRs, docjoff’s RB concentration lost the synchronization battle.",
-      "next_episode": "Next episode: the script stays best‑ball tragicomic — the counted RB engine keeps buying baseline floors but the roster’s modest QB output (21.92) and TE floor (13.4) leave it vulnerable to multi‑positional blowouts."
+      "headline": "Lamar Hit 171.18. The Greeks Had the Upstairs Neighbor Score.",
+      "film_room": "Lamar hit it, Cam came climbed from 134.02 in Week 10 to 153.62 in Week 11 to 171.18 in Week 12. Nice staircase. The fighting greeks took the elevator to 186.17 and got there first. Javonte Williams put up 34.55 and Bryce Young added 29.91, which got Lamar to fifth for the week and absolutely nowhere in the matchup.",
+      "bigger_conspiracy": "The 5–4 all-play record tells you exactly how much sympathy to send: a card, not flowers. Lamar finished just 0.62 above the league median and drew the second-highest scorer. The receivers were the real problem in this particular draw. Lamar won the running back and quarterback battles, but the Greeks put up 88.95 at receiver against 21.45. That's a lot of ground to give away at one position.",
+      "next_episode": "At 10–2 against 7.00 scoring-deserved wins, Lamar is still three wins ahead of what its scoring would suggest. This was a bad draw, not a season-long grievance. The schedule finally delivered the bill, and everybody at the table suddenly needed to use the bathroom."
     },
     {
       "roster_id": 2,
-      "headline": "The Chavenators: Broadway Blitz — Dual QBs and a RB Curtain Call Turn Best Ball into a Standing Ovation",
-      "film_room": "Film room: The Chavenators’ BEST BALL auto-lineup detonated for 203.68 points, led by C.J. Stroud (31.04) and Dak Prescott (30.04) combining for a counted QB haul of 61.08, while Blake Corum (30.00) and D’Andre Swift (27.45) powered RBs to 57.45 and Rome Odunze pushed WRs to 80.55. The top-three share sits at 44.7% and the three-week arc (187.06 → 173.66 → 203.68) shows a team heating into its ceiling; all-play 9–0 confirms the box score wasn’t a fluke.",
-      "bigger_conspiracy": "Bigger_conspiracy: schedule luck only 0.33 yet The Chavenators posted a +55.41 weekly margin — the structural trick is allocation, not fortune. Advanced insight explained: QB pairings often raise variance, but here the QB duo’s combined 61.08 points lowered single-QB dependency by spreading passing scoring across two counted spots; with WRs supplying 80.55 the auto-lineup achieved multi-positional correlation rather than brittle concentration. All-play perfection (9–0) proves the composition crushed matchups that week rather than squeaking by on matchup happenstance.",
-      "next_episode": "Next episode: expect more dual-QB spectacles and RB finishing runs — the counted core (Stroud/Dak/Corum/Swift/Odunze) already produced the bulk of scoring, and in best-ball theater that cast buys consistent standing-room-only nights."
+      "headline": "The Chavenators Could Leave Stroud’s Slice in the Fridge",
+      "film_room": "Take C.J. Stroud’s 31.04 off the top and The Chavenators still have 172.64, enough to clear the 170.56 league median. That’s subtraction, not a best-ball rerun, and it wouldn’t preserve the all-play sweep. The actual score was 203.68, good for a 9–0 all-play week and a 55.41-point win over docjoff. Imagine bringing a fork to this matchup and finding out the other team brought a sheet cake.",
+      "bigger_conspiracy": "Stroud led the team, but Dak Prescott counted for 30.04 and Blake Corum for 30.00. Nobody at the top of that box score gets to call the other two backup singers. And while the three of them were nearly tied for the team lead, the receivers put up 80.55 as a group, with Rome Odunze supplying 25.20. That’s how tight end can chip in 4.60 without anyone having to pretend it was a valuable contribution.",
+      "next_episode": "The Chavenators are 9–3 and second in season points. The rude part for docjoff is that the piece with Stroud’s name on it could’ve stayed in the fridge."
     },
     {
       "roster_id": 1,
-      "headline": "StinkyButt69’s Best-Ball Conflagration: Irving, Ward & Darnold Cook a 173.81 Inferno",
-      "film_room": "Film room: StinkyButt69’s auto-lineup scorched the board for 173.81 points in a WIN over Wes Mantooth. Bucky Irving led with 31.20, Cam Ward added 30.92 and Sam Darnold chipped 25.79 — those three supplied a monstrous 50.6% top-three share inside a counted five that delivered RB = 39.0, QB = 56.71, WR = 68.55 and TE = 9.55. The three‑week arc (183.99 → 172.22 → 173.81) shows elite sustained output, not a fluke; counted QBs and WRs combined to create multi-positional pressure that turned variance into repeatable ceiling punches.",
-      "bigger_conspiracy": "Bigger_conspiracy: meaningful advanced insight — with QBs at 56.71 and WRs at 68.55, the auto-lineup hit a structural sweet spot: multi-QB depth plus a broad WR base minimized single-player drag. All-play 7–2 and a weekly matchup margin of +51.32 confirm correlation paid off, while schedule luck −1.22 says this wasn’t gift-wrapped. The punchline: when two QBs and three different pass-catchers synchronize, the opponent’s scoring ledger spontaneously combusts — and StinkyButt69 supplied the accelerant.",
-      "next_episode": "Next episode: expect continued multi-positional pyrotechnics as Irving/Ward/Darnold keep feeding WR depth; top-five share 50.6% means concentrated firepower, and the savage closer: this team doesn’t just light the scoreboard — it invoices the league for smoke damage."
+      "headline": "Wes Mantooth Won the Ground Game. StinkyButt69 Went Over It.",
+      "film_room": "Wes Mantooth put up 78.25 at running back and held StinkyButt69 to 39.00 there. That's the kind of positional win you want framed, preferably with a mat wide enough to cover the final score. StinkyButt69 won 173.81–122.49, and the funny part is that a running back, Bucky Irving, still led the winning team with 31.20.",
+      "bigger_conspiracy": "Cam Ward counted for 30.92 and Sam Darnold for 25.79. Wes got 3.29 from the entire quarterback position. That made the QB gap 53.42, larger than the final margin, and the receivers chipped in another 34.85 of separation. Wes had one big number to point at; Stinky had two positions that could point right back. That's how the ninth-ranked running back group of the week wound up on the comfortable side of the scoreboard.",
+      "next_episode": "StinkyButt69 is 8–4 and leads the league with 2,146.89 season points. Week 12 was a reminder that beating this roster badly at one position is not the same as beating it. Keep the frame, Wes. Lose the wide-angle lens."
+    },
+    {
+      "roster_id": 5,
+      "headline": "4whoresman Found the Week’s Biggest Blowout Just Above the Median",
+      "film_room": "The week's largest margin came from its fourth-highest score. That's what happens when 4whoresman posts 171.64, barely above the league median, and Connecticut Cheddarwurst answers with a league-low 109.70. The final gap was 61.94. DeVonta Smith supplied the highlight with 43.25, but Connecticut supplied the part where the highlight ran uninterrupted through the commercials.",
+      "bigger_conspiracy": "Smith was the best thing on the winning side, not the difference between winning and losing. Subtract his entire contribution and the remaining 128.39 still beats Connecticut's total. Jared Goff counted for 22.32, while the running backs quietly made the biggest positional gap on the winning side: 52.30 to 18.75. Connecticut actually won tight end scoring. That's a real bright spot, in the way a working glove-box light is a real bright spot.",
+      "next_episode": "At 7–5 and third in season points, 4whoresman has better evidence of its scoring strength than this margin. Smith is the reason to save the replay. Connecticut is the reason you can skip the fourth quarter."
+    },
+    {
+      "roster_id": 10,
+      "headline": "The Fighting Greeks Had Two Receivers Who Could Each Beat Lamar’s Whole WR Room",
+      "film_room": "Jalen Coker counted for 28.70. Jaxon Smith-Njigba counted for 26.80. Either one could have walked into Lamar hit it, Cam came’s receiver room, dropped his Week 12 score on the desk and asked when he started. The whole opposing group managed 21.45. The fighting greeks won 186.17–171.18 and got back to even at 6–6.",
+      "bigger_conspiracy": "The Greeks gave up 30.96 points at quarterback and 25.60 at running back. Their league-best 88.95 at receiver gave them a 67.50-point edge, enough to cover both deficits. And if you’re tempted to make this a receivers-only story, Jahmyr Gibbs would like a word. His 49.95 led the team and kept the running back deficit from turning into something the receivers couldn’t fix.",
+      "next_episode": "A week after scoring 142.24, the Greeks finished second in the league. How much of that jump can the receivers hang on to? For now, Coker and Smith-Njigba can split the office. Lamar’s whole WR room can share the visitor badge."
+    },
+    {
+      "roster_id": 9,
+      "headline": "bingbongtinydong Finished Sixth and Got the Win Anyway",
+      "film_room": "Rhamondre Stevenson counted for 43.00, Caleb Williams added 36.30, and bingbongtinydong still came in under the 170.56 league median. Good thing the assignment was Krispy Kremepie. The 169.95–145.00 win made bingbongtinydong Week 12’s only bottom-half scorer to win. A 24.95-point cushion sounds like a comfortable Sunday until you read the 4–5 all-play record in the fine print.",
+      "bigger_conspiracy": "Krispy actually got 103.10 out of its running backs. What it didn’t get was a single counted quarterback point. Williams and Deshaun Watson, who added 21.15, gave bingbongtinydong 57.45 at QB. Those points were enough to wipe out the running back deficit against Krispy, but they didn’t make this a top-half score against the league.",
+      "next_episode": "One good draw doesn’t make a friendly schedule. This team is fifth in season points with 6.89 wins deserved by scoring and a 5–7 record. This week, at least, it got full credit for showing up to a quarterback battle that Krispy had apparently marked optional."
     },
     {
       "roster_id": 7,
-      "headline": "Glaze, Grit, and a QB Volcano: Krispy Kremepie’s Bakery Burned Out by The fighting greeks’ Buffet",
-      "film_room": "Film room: Krispy Kremepie’s auto-lineup scored 145.00 in a LOSS to bingbongtinydong’s 169.95 — counted five leaned on RBs (RBs 103.1) with Chuba Hubbard leading at 45.00 and Malachi Fields adding 25.00 while QB production was zero in the counted QB slot. The top-three share is 59.1% and the three-week arc (132.66 → 146.39 → 145.00) is steady-high floor but dangerously concentrated.",
-      "bigger_conspiracy": "Bigger conspiracy: countable evidence — all-play wins 2/9 and a negative matchup margin −24.95 show the scoreboard pain wasn’t fluky; all-play collapse stemmed from having zero counted QB points and only 3.5 TE points. Explanation: best-ball auto-selection loved the heavy RB week (three RBs in the top five) which amplified ceiling when Hubbard popped, but when the opponent delivered multi-positional scoring the bakery’s single-oven strategy burned out. Punchline: Krispy built a soufflé of carries and got served a four-course QB tasting menu instead.",
-      "next_episode": "Next episode: Krispy Kremepie remains a patisserie that auto-rails RBs into the counted five — the three-week consistency buys floors but lacks cross-positional insurance. Savage closer: you plated a Chuba festival and lost to someone who shipped the whole buffet; gourmet regret with extra sprinkles."
+      "headline": "Krispy Kremepie Wins the Backfield and Loses the Rest of the Field",
+      "film_room": "Chuba Hubbard put up 45.00 and Krispy Kremepie still lost to a team that finished sixth in scoring. Kyle Monangai chipped in 15.65 as the backs piled up a league-best 103.10. That was 71.1% of Krispy’s entire score. If this matchup had ended at the handoff, Krispy would’ve spent the fourth quarter dumping Gatorade on the running backs coach.",
+      "bigger_conspiracy": "Krispy beat bingbongtinydong by 51.95 at running back and gave back more than that at quarterback, where the counted score was 57.45–0.00. Malachi Fields added 25.00 at receiver, but Krispy still lost the WR battle, too. That’s how the best backfield of the week ended up attached to the eighth-best score. It took just 169.95 to beat Krispy’s 145.00, so there’s no comfort in pretending the other team had some historic afternoon.",
+      "next_episode": "What does that backfield buy if the quarterbacks put points on the board? This week it bought a terrific view of the other team kneeling out the clock."
+    },
+    {
+      "roster_id": 4,
+      "headline": "Wes Mantooth’s Three-Man Moving Crew Ran Out of Truck",
+      "film_room": "Wes Mantooth won the running back battle by 39.25 and still lost 173.81–122.49 to StinkyButt69. Jonathan Taylor led Wes with 34.15, Amon-Ra St. Brown added 21.85, and Omarion Hampton counted for 21.40. Those three supplied 63.2% of the score, the largest share any leading trio carried in Week 12. Call it a Taylor carry if you want, but you’d be stiffing two guys who did plenty of lifting.",
+      "bigger_conspiracy": "The entire quarterback group contributed 3.29. StinkyButt69 got 56.71 there, so the running back advantage didn’t even cover what Wes gave back at QB, never mind the gap at receiver. And the 1–8 all-play record makes it hard to blame the draw. You can find a softer opponent than StinkyButt69; there just weren’t many soft enough for this score.",
+      "next_episode": "The three movers got the couch down the stairs. The truck turned out to be a picture on the side of the box."
+    },
+    {
+      "roster_id": 8,
+      "headline": "The Chavenators Explain the Blowout, Not docjoff’s Seventh Place",
+      "film_room": "The Chavenators’ league-leading 203.68 explains why docjoff lost by 55.41. It doesn’t explain why docjoff finished seventh. The Week 12 best-ball total of 148.27 was up 9.58 from the week before, which is a nice little rebound right up until you check the 3–6 all-play record. The schedule picked the size of the loss, not the neighborhood.",
+      "bigger_conspiracy": "Bijan Robinson counted for 27.80, and after all that, docjoff won the backfield by 5.30. Put that on the highlight reel and make sure the credits are short. Baker Mayfield counted for 21.92 at quarterback; The Chavenators got 61.08 from the position. They had a 30.35-point edge at receiver, too. Running back was a real win, just nowhere near big enough to pay for what happened in the passing game.",
+      "next_episode": "A softer draw would take some of the insult out of the final score. The better question is whether the passing game can make a Bijan week like this worth more than a footnote under somebody else’s highlights."
+    },
+    {
+      "roster_id": 3,
+      "headline": "Cheddarwurst Takes the Tight End Blue Ribbon and Finishes Dead Last",
+      "film_room": "Connecticut Cheddarwurst brought the best tight ends to Week 12 and put up the worst score. Trey McBride supplied 17.20 of the league-leading 28.05 at tight end, and Emeka Egbuka led the roster with 18.65. There was enough here to win a blue ribbon, provided the judges stopped walking after the tight end booth.",
+      "bigger_conspiracy": "Connecticut beat 4whoresman by 17.25 at tight end and still lost 171.64–109.70. The running backs finished last with 18.75, and the quarterbacks supplied 8.45. Put those two groups together and they still don’t catch the tight ends. The easy thing to ask for after a loss like this is another big play from McBride. The box score suggests asking literally anybody in the backfield first.",
+      "next_episode": "The ribbon is real. So is the 0–9 all-play card. At the county fair, they usually put those in separate buildings."
     }
   ],
-  "fact_hashes": {
-    "6": "b9ff1ca4e8684aade895c4c34963fde55d42341f4e9176ad1da335872b33a02b",
-    "2": "e9a00cb090f510f74d234bdb1e40d3c8ceb5119eb12b2546df4d957305e3e52e",
-    "1": "7df09473dc6d75b90eef2bab8f8a84d04b3def46634ae9d5ccde381cbf1f3b2c",
-    "5": "037d9b73f14c537e531af4e85f6a2870fa9d7b36c4e9a0b8492167eb77a8f02a",
-    "10": "5bec6f6d77379d976b80935f578c1a9c99766bd953fbe9ba9f0171dc89662fb1",
-    "9": "eac223139c4569481359b30ff55d3211f1ae5e27e9ed132cbc13315b1728e1d8",
-    "7": "d5feee49ffd51eb314e3b98159e9ebe48190e3efe8732c9472b704f24319ef1a",
-    "4": "50442827e39ebe14420628f3a4c9769856c47439939d11d89f0c3428bd42b6f3",
-    "8": "e574a5edf19bc23686973f99bb0a614490121ccc4a4b337fa5975904f0aae0af",
-    "3": "ab6361a77ff1c2fa9ca9287bc6fecc6f1a2b7005bf572e1a8aac8e108e64bcbd"
+  "editorial": {
+    "version": "writers-room-2.0",
+    "model": "gpt-6.2-sol",
+    "reasoning": "medium",
+    "season": 2026,
+    "week": 12,
+    "fact_hash": "7b2da7bd2c64937cbc8878e2105cd9556a6aed4043010dfb36350b3ef65fe9eb",
+    "approved": true,
+    "reviews": [
+      {
+        "roster_id": 6,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 23,
+          "humor": 15,
+          "originality": 10,
+          "specificity": 14
+        },
+        "factual_errors": [],
+        "feedback": "The sympathy-card line gets the scale right: 5–4 in all-play and 0.62 above the median makes this a bad draw, not a robbery. The distinction between this week's loss and the three extra wins on the season is the strongest part. Keep that as Lamar's angle and shorten the receiver breakdown, which the Greeks' story owns. The staircase and elevator also crowd docjoff's ladder and bingbongtinydong's elevator.",
+        "total": 87
+      },
+      {
+        "roster_id": 2,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 24,
+          "humor": 17,
+          "originality": 13,
+          "specificity": 15
+        },
+        "factual_errors": [],
+        "feedback": "Pass (94/100). The Stroud subtraction is the right lead: 172.64 still clears the median, but it no longer sweeps the league. You correctly distinguish that arithmetic from a best-ball rerun. The 80.55 from the receivers also keeps this from becoming a recap of three nearly identical player scores. Keep the sheet cake; the closing fridge joke mostly repeats the headline and competes with Connecticut’s fridge ending.",
+        "total": 94
+      },
+      {
+        "roster_id": 1,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 23,
+          "humor": 16,
+          "originality": 13,
+          "specificity": 15
+        },
+        "factual_errors": [],
+        "feedback": "Irving leading the winner even as Wes wins the RB battle is the wrinkle that makes this more than a positional recap. The 53.42 QB gap exceeding the final margin is the right comparison. Replace “held StinkyButt69 to” with “outscored StinkyButt69,” since neither fantasy team suppressed the other's scoring. Let Wes's own story handle how little support his top three got.",
+        "total": 92
+      },
+      {
+        "roster_id": 5,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 22,
+          "humor": 16,
+          "originality": 12,
+          "specificity": 15
+        },
+        "factual_errors": [],
+        "feedback": "The week's biggest margin coming from its fourth-highest score is a better hook than Smith's 43.25 alone. Subtracting Smith is valid and answers a matchup question, but it repeats the Chavenators' opening device. Consider cutting it and giving the 52.30–18.75 RB edge more room: Smith made the highlight, but the backs produced the largest positional gap.",
+        "total": 90
+      },
+      {
+        "roster_id": 10,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 24,
+          "humor": 18,
+          "originality": 13,
+          "specificity": 15
+        },
+        "factual_errors": [],
+        "feedback": "Pass (95/100). Either Coker or Smith-Njigba outscoring Lamar’s entire receiver room is a sharper hook than the aggregate gap alone. The 67.50 WR advantage covers both the QB and RB deficits, and Gibbs’s 49.95 explains why the ground-game deficit stayed manageable. Lamar’s companion piece already tells the positional-gap story, so keep the individual receiver comparison front and center. The visitor badge earns its callback.",
+        "total": 95
+      },
+      {
+        "roster_id": 9,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 23,
+          "humor": 16,
+          "originality": 12,
+          "specificity": 15
+        },
+        "factual_errors": [],
+        "feedback": "Pass (91/100). The week’s lone bottom-half winner is a stronger story than the 24.95-point margin, and the season comparison keeps one favorable draw from turning into a claim of season-long schedule luck. Krispy’s companion piece already gets plenty of mileage out of the empty QB column. Give this ending back to bingbong: a 5–7 team with 6.89 scoring-deserved wins finally got a result its weekly scoring didn’t earn.",
+        "total": 91
+      },
+      {
+        "roster_id": 7,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 23,
+          "humor": 16,
+          "originality": 12,
+          "specificity": 15
+        },
+        "factual_errors": [],
+        "feedback": "The league-best 103.10 at RB and zero at QB give the loss its shape. Showing that the QB deficit alone erased the 51.95 RB advantage is stronger than simply saying Hubbard deserved better. The Gatorade joke earns its spot. The closer returns to a familiar clock-killing image; aim the last joke at the gap between the best backfield and the eighth-best score.",
+        "total": 91
+      },
+      {
+        "roster_id": 4,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 22,
+          "humor": 14,
+          "originality": 11,
+          "specificity": 14
+        },
+        "factual_errors": [],
+        "feedback": "Pass (86/100). The league-high 63.2% share for Taylor, St. Brown and Hampton is Wes’s own story; lead with it instead of replaying the ground-game-versus-QB contrast from StinkyButt69’s recap. The 1–8 all-play mark properly takes the draw off the hook. The picture-on-the-box ending is hard to visualize. Keep the moving crew, but give it a punchline as concrete as 3.29 points from the entire QB room.",
+        "total": 86
+      },
+      {
+        "roster_id": 8,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 22,
+          "humor": 14,
+          "originality": 11,
+          "specificity": 14
+        },
+        "factual_errors": [],
+        "feedback": "Passes at 86/100. The headline makes the right distinction: drawing Week 12’s top scorer explains why the margin was so wide, but 148.27 and a 3–6 all-play record explain seventh place. The backfield edge and the QB and WR deficits all check out. The middle repeats much of the Chavenators’ side of the matchup, though, and the ending returns to highlight-reel imagery the story already used. A more distinctive angle: docjoff won both RB and TE scoring, but those edges added up to just 14.10 against a combined 69.51-point deficit at QB and WR. Use that contrast to land a closer specific to docjoff.",
+        "total": 86
+      },
+      {
+        "roster_id": 3,
+        "scores": {
+          "accuracy": 25,
+          "analysis": 23,
+          "humor": 17,
+          "originality": 13,
+          "specificity": 15
+        },
+        "factual_errors": [],
+        "feedback": "Passes at 93/100. The blue-ribbon joke comes straight from the box score: Connecticut ranked first at tight end and last overall. The best detail is that RB and QB combined for 27.20, still short of the tight ends’ 28.05. That tells a different story from the winner’s blowout recap, even if the batch often builds around a team winning one position and losing the matchup. The fairground closer makes the 0–9 all-play record do comic work without overstating it. One small trim: cut the setup about asking McBride for another big play and let the combined RB and QB total make the point.",
+        "total": 93
+      }
+    ]
   }
 }
