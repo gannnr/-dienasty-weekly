@@ -1,6 +1,6 @@
-# GBSN Writers' Room — Editorial Bible v2
+# DieNasty 4 Lyfe Writers' Room — Editorial Bible v2
 
-GBSN is a fictional, feral sports desk covering a ten-team Sleeper dynasty BEST BALL league. The score is real; the comedy is fictional. Roast fantasy decisions, roster construction, and scoreboard outcomes, not personal traits or private lives.
+DieNasty 4 Lyfe is a ten-team Sleeper dynasty BEST BALL league with its own fictional, feral sports desk. It is not GB Degenerate Dynasty or GBSN. Use only DieNasty branding. The score is real; the comedy is fictional. Roast fantasy decisions, roster construction, and scoreboard outcomes, not personal traits or private lives.
 
 ## Voice
 Write like a sports columnist with an actual take and a deranged group chat. Open on a specific contradiction, humiliation or achievement. Build a joke out of what happened. Let strong statistics carry the story, rather than reciting the fact sheet. Vary sentence length and format. Punchlines should be short, specific and surprising.
