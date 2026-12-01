@@ -1,0 +1,53 @@
+{
+  "managers": [
+    {
+      "roster_id": 6,
+      "headline": "Two-TE Arbitrage Goes to the Tape: Lamar Hit It, Cam Came and the Tight-End Bank Cleared Out the Vault",
+      "film_room": "Film room: Lamar hit it, Cam came posted 171.18 in a loss to The fighting greeks, with Javonte Williams (34.55) and Bryce Young (29.91) leading the counted five while Geno Smith (22.02), Chris Rodriguez Jr. (21.8) and Kyren Williams (15.5) filled out a RB/QB heavy sheet.",
+      "bigger_conspiracy": "Conspiracy ledger: meaningful advanced insight — with RBs contributing 84.8 counted points, the auto-lineup’s best-ball engine leaned on multi-RB correlation rather than WR or TE spikes. Explanation: when multiple RBs populate the counted five (Javonte 34.55, Chris Rodriguez Jr. 21.8, Kyren 15.5), the lineup reduces single-player variance but becomes vulnerable to an opponent who stacks across QB and WR.",
+      "next_episode": "Next episode: expect this fund to keep buying RB depth and dual-QB upside (Bryce + Geno) because the three-week arc proves the strategy prints points; the savage closer: you ran a tight-end arbitrage that deposited yards and still bounced the check at the cashier — rip up the receipt, the bank keeps your touchdowns."
+    },
+    {
+      "roster_id": 5,
+      "headline": "4whoresman’s Buffet of Domination: DeVonta’s Feast and Goff’s Table Manners",
+      "film_room": "Film room: 4whoresman’s auto-lineup detonated for 171.64 points in a WIN over Connecticut Cheddarwurst. DeVonta Smith led the charge with 43.25 and Jared Goff supplied 22.32 while James Cook III added 21.25; those three combined for a 50.6% top-three share inside the counted five. Counted positional output shows WRs 70.5, RBs 52.3, QBs 38.04 and TE 10.8 — an unusual WR-heavy week propped by substantial RB depth.",
+      "bigger_conspiracy": "Bigger_conspiracy: meaningful advanced insight — WRs supplied 70.5 points, the largest single positional haul, but RBs still delivered 52.3, which explains why this wasn’t a pure boom-or-bust spike. All-play 6–3 and schedule_luck 0.22 confirm the performance converted to wins: the two‑QB idea (Goff + Tyler Shough combined for 38.04 QB points) functioned as insurance while multi‑positional scoring reduced correlation fragility.",
+      "next_episode": "Next episode: expect more polished banquets — DeVonta remains the headliner and the RB depth smooths volatility, producing consistent top-tier outputs. Savage closer: 4whoresman served a tasting menu and the league left licking the plate — bring napkins for the crumbs."
+    },
+    {
+      "roster_id": 9,
+      "headline": "Two-QB Tango with a Steak Knife: Bingbongtinydong Out-Knifed Krispy Kremepie",
+      "film_room": "Film room: bingbongtinydong’s auto-lineup finished Week 12 with 169.95 points in a win over Krispy Kremepie, led by Rhamondre Stevenson (43.00) and Caleb Williams (36.30) while Deshaun Watson added 21.15. The counted five produced RB 51.15, QB 57.45, WR 51.95 and TE 9.4; top-three share 59.1% means three players supplied most of the damage.",
+      "bigger_conspiracy": "Conspiracy board: meaningful advanced insight — QB output (57.45) nearly matched RB (51.15) and WR (51.95), so lineup correlation came from multi-signal production rather than single‑player reliance. Explanation: counting two QBs (Caleb Williams + Deshaun Watson) smoothed single-QB swoons and Rhamondre’s 43 points bought the floor; all-play 4–5 and schedule luck −1.89 prove the week was won by correlation, not friendly matchups.",
+      "next_episode": "Next episode: expect bingbongtinydong to keep auto-collecting QB+RB co-booms; with top-three share 59.1% and positional balance across QB/RB/WR, the team will keep scissoring opponents — savage closer: they didn’t just stab the scoreboard, they filleted it and sent the other team the bill."
+    },
+    {
+      "roster_id": 10,
+      "headline": "The fighting greeks: QB Pyro & Jahmyr’s Roman Holiday — A Best‑Ball Squeaker That Read Like Financial Fraud (But Legal)",
+      "film_room": "Film room: The fighting greeks auto-lineup erupted for 186.17 points in a WIN over Lamar hit it, Cam came, paced by Jahmyr Gibbs (49.95) and Jalen Coker (28.70) with Jaxon Smith‑Njigba adding 26.80 — those three combined for a 56.6% top‑three share and the counted positional haul read RB 59.2, WR 88.95, TE 17.05, QB 20.97.",
+      "bigger_conspiracy": "Bigger_conspiracy: meaningful advanced insight — WRs supplied 88.95 points, dwarfing QB output (20.97), so the roster’s upside was powered by receiver concentration and a hyper‑productive RB1. Explanation: top‑three share 56.6% means more than half the week’s value lived in Gibbs/Coker/JSN; that correlation risk paid off because Jahmyr’s 49.95 created a floor so high the auto‑lineup could afford volatile WR scoring.",
+      "next_episode": "Next_episode: expect more Jahmyr boom nights and high‑variance WR carryouts — the counted five already tilt WR/RB heavy, so future weeks will be cinematic OR catastrophically opera."
+    },
+    {
+      "roster_id": 4,
+      "headline": "Wes Mantooth’s WR-Fueled Trainwreck: When Best‑Ball Auto-Lineups Ride a Unicycle Through a Minefield",
+      "film_room": "Film room: Wes Mantooth’s auto-lineup posted 122.49 points in a LOSS to StinkyButt69’s 173.81 — Jonathan Taylor (34.15) and Amon‑Ra St. Brown (21.85) and Omarion Hampton (21.40) were the top three counted contributors, combining for 63.2% of the counted value. Positional counted output skewed heavily to RBs (78.25) versus WRs (33.7) and TE (7.25); QB was essentially a rounding error at 3.29.",
+      "bigger_conspiracy": "In the locker-room mock press, the meaningful advanced insight is obvious: the counted RB haul (78.25) and top‑three share (63.2%) created both upside and a monoculture risk. Explanation: with nearly two‑thirds of scoring living in three players (Taylor, St. Brown, Hampton) and QBs contributing 3.29, Mantooth’s auto-lineup became a single-ecosystem farm — when the opponent produced across more positions, Mantooth’s correlated RB/WR spike couldn’t cover.",
+      "next_episode": "Next episode: expect more headline-grabbing RB weeks and tiny QB whispers; with season total 1,737.35 and schedule_luck 0.56, this roster will keep blowing up and then imploding like a reality show camera."
+    },
+    {
+      "roster_id": 3,
+      "headline": "Cheddarwurst’s Windmill of Woe: WR Bonfire Burns Bright as Best Ball Goes Bankrupt",
+      "film_room": "Film room smoke alarm: Connecticut Cheddarwurst auto-lineup posted 109.70 in a LOSS to 4whoresman’s 171.64 — Emeka Egbuka led with 18.65 and Trey McBride added 17.20 while Jameson Williams supplied 12.50. The counted five produced WR = 54.45, TE = 28.05, RB = 18.75, QB = 8.45 and the top-three share was 44.1%. Over the past three weeks the arc reads 125.19 → 97.15 → 109.70, a yo-yo that never learned to be steady.",
+      "bigger_conspiracy": "Conspiracy board: all-play 0–9 and a −61.94 weekly matchup margin are statistical tombstones, but the meaningful advanced insight is positional fragility. With WRs supplying 54.45 of the counted total and RBs only 18.75, Cheddarwurst’s counted output was top-heavy by design rather than accident.",
+      "next_episode": "Next episode: expect more WR/TE auteurism and continued QB anarchy — the roster’s counted makeup turned three-week variance into a recurring dark comedy. Savage closer: they lit the cheese on fire and then tried to sell the smoke as artisanal seasoning."
+    },
+    {
+      "roster_id": 8,
+      "headline": "docjoff’s Counting House Collapse: Bijan’s Mini‑Opera and the QB Duet That Sang to an Empty Theater",
+      "film_room": "Film room: docjoff auto‑lined up 148.27 points and somehow still watched The Chavenators score 203.68 — Bijan Robinson led with 27.80 and Baker Mayfield added 21.92 while Emmett Johnson (18.60) and Tyler Allgeier (16.35) filled out a counted five where RBs totaled 62.75 and QBs 21.92. The three‑week arc (150.92 → 138.69 → 148.27) is oddly steady but deceptive: steady midrange production masked a lack of ceiling outside the RB base.",
+      "bigger_conspiracy": "Bigger conspiracy: meaningful advanced insight — top‑three share is 46.1% with RBs delivering 62.75 while WRs contributed 50.2 and TE only 13.4. Explanation: this roster’s counted score leaned RB‑heavy, meaning correlation came from running‑back depth rather than explosive QB/WR spikes; when the opponent out‑distributed points across QBs and WRs, docjoff’s RB concentration lost the synchronization battle.",
+      "next_episode": "Next episode: the script stays best‑ball tragicomic — the counted RB engine keeps buying baseline floors but the roster’s modest QB output (21.92) and TE floor (13.4) leave it vulnerable to multi‑positional blowouts."
+    }
+  ]
+}
