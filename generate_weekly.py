@@ -3,7 +3,7 @@
 import html
 import json
 from pathlib import Path
-from weekly_awardz import assign as assign_awardz, render as render_awardz
+from awardz_v2 import assign as assign_awardz, render as render_awardz, VERSION as AWARDZ_VERSION
 from production_writers_room import generate as generate_ai_narratives
 import os
 import sys
@@ -317,7 +317,7 @@ footer{color:var(--muted);font-size:12px;margin-top:36px}\n.manager-avatar{width
     archive = Path('data')/'awardz'/f'2026_{latest}.json'
     archive.parent.mkdir(parents=True,exist_ok=True)
     archive.write_text(json.dumps({'season':2026,'week':latest,'awards':awardz},indent=2)+'\n',encoding='utf-8')
-    Path("data/report_status.json").write_text(json.dumps({"season":2026,"week":latest,"generated_at":now,"awards":len(awardz),"team_stories":len(ai_by_id),"editorial_version":ai_narratives.get("editorial",{}).get("version"),"editorial_approved":ai_narratives.get("editorial",{}).get("approved") is True,"nfl_cards":len(entries),"nfl_source":snapshot.get("source"),"manager_ids":sorted(expected),"completed_weeks":completed},indent=2)+"\n",encoding="utf-8")
+    Path("data/report_status.json").write_text(json.dumps({"season":2026,"week":latest,"generated_at":now,"awards":len(awardz),"awardz_version":AWARDZ_VERSION,"award_blurbs_approved":sum(a.get("award_editorial",{}).get("approved") is True for a in awardz),"team_stories":len(ai_by_id),"editorial_version":ai_narratives.get("editorial",{}).get("version"),"editorial_approved":ai_narratives.get("editorial",{}).get("approved") is True,"nfl_cards":len(entries),"nfl_source":snapshot.get("source"),"manager_ids":sorted(expected),"completed_weeks":completed},indent=2)+"\n",encoding="utf-8")
     print(f"Successfully generated DieNasty Week {latest}, {len(expected)} managers")
 
 if __name__=="__main__":

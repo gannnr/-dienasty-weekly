@@ -47,6 +47,9 @@ if match:
     story_ids={str(a["roster_id"]) for a in stories}
     page_ids=set(re.findall(r'data-manager-id="([^"]+)"',page))
     checks["week-matched award archive"]=awards.get("season")==2026 and awards.get("week")==week and len(awards["awards"])==10 and len({a["award_id"] for a in awards["awards"]})==10 and award_ids==page_ids
+    from awardz_v2 import validate_cards, VERSION as AWARDZ_VERSION
+    checks["Awardz 2.0 artwork and approved blurbs"]=validate_cards(awards["awards"],page)
+    checks["Awardz 2.0 freshness metadata"]=status.get("awardz_version")==AWARDZ_VERSION and status.get("award_blurbs_approved")==10
     checks["ten complete AI team stories"]=len(stories)==10 and story_ids==page_ids and page.count('class="story-headline"')==10
     editorial=narrative.get("editorial",{})
     reviews=editorial.get("reviews",[])
