@@ -169,6 +169,26 @@ def generate(week,facts):
     USAGE.clear()
     OUT.mkdir(exist_ok=True,parents=True)
     facts=add_nfl_usage(enrich(facts,week),week)
+    # A transient NFL download failure must not discard previously verified,
+    # same-week usage when the underlying Sleeper facts are identical.
+    resume=Path("editorial_resume/editorial_preview")
+    try:
+        old_facts=json.loads((resume/"facts.json").read_text())
+        old_candidate=json.loads((resume/"candidate.json").read_text())
+        def without_usage(rows):
+            return sorted([{k:v for k,v in f.items() if k!="nfl_usage"} for f in rows],key=lambda f:f["roster_id"])
+        if (old_candidate.get("week")==week and old_candidate.get("season")==2026
+                and old_candidate.get("version")==VERSION and old_candidate.get("model")==MODEL
+                and old_candidate.get("reasoning")==EFFORT
+                and not any(f.get("nfl_usage") for f in facts)
+                and any(f.get("nfl_usage") for f in old_facts)
+                and without_usage(old_facts)==without_usage(facts)):
+            old_usage={f["roster_id"]:f.get("nfl_usage",[]) for f in old_facts}
+            for f in facts:
+                f["nfl_usage"]=old_usage[f["roster_id"]]
+            print("Reused previously verified same-week NFL usage after source download failure",flush=True)
+    except (OSError,ValueError,KeyError,TypeError,AttributeError):
+        pass
     ids=[f["roster_id"] for f in facts]
     by_id={f["roster_id"]:f for f in facts}
     save("facts.json",facts)
@@ -223,7 +243,7 @@ def generate(week,facts):
         plans=index(api("analyst",BIBLE+"\nYou are the research editor, not the writer. Identify the single most interesting, defensible angle for every manager. All ten must be distinct. No invented facts. Output {plans:[{roster_id,angle,evidence:[strings],what_not_to_claim,comic_premise}]} only.",{"week":week,"facts":facts,"previous_headlines":history},6500),"plans",ids)
     save("plans.json",list(plans.values()))
     def write(group,feedback=None):
-        return index(api("rewrite" if feedback else "writer",BIBLE+"\nWrite finished sports columns, not a checklist. Use your individual story plan; feel free to improve its comedic premise. Keep all factual statements grounded in that manager's facts. Use only explicit numerical values in the fact sheet, including precomputed differences and complements. Do not infer frequency from aggregate schedule luck. Return only {managers:[{roster_id,headline,film_room,bigger_conspiracy,next_episode}]}.",{"facts":[by_id[i] for i in group],"plans":[plans[i] for i in group],"previous_headlines":history,"editor_feedback":feedback or []},9500),"managers",group)
+        return index(api("rewrite" if feedback else "writer",BIBLE+"\nWrite finished sports columns, not a checklist. Use your individual story plan; feel free to improve its comedic premise. Keep all factual statements grounded in that manager's facts. In revisions, first REMOVE each flagged unsupported claim; replace it only with an exact value attributed to the correct player and statistic in that player's nfl_usage row, or use counted fantasy points instead. Never transfer another player's rushing, receiving or touchdown values. If an editor proposes new arithmetic not explicitly listed in the fact sheet, omit the numerical calculation rather than inventing or approximating it. Use only explicit numerical values in the fact sheet, including precomputed differences and complements. Do not infer frequency from aggregate schedule luck. Aim for 90 or higher with a clear football takeaway and an original, specific closing joke. Return only {managers:[{roster_id,headline,film_room,bigger_conspiracy,next_episode}]}.",{"facts":[by_id[i] for i in group],"plans":[plans[i] for i in group],"previous_headlines":history,"editor_feedback":feedback or []},9500),"managers",group)
     if previous:
         drafts=index(previous,"managers",ids)
     else:
@@ -246,7 +266,13 @@ def generate(week,facts):
     save("first_review.json",list(reviews.values()))
     def rejects():
         return [i for i in ids if mechanical(drafts[i],by_id[i]) or reviews[i]["factual_errors"] or reviews[i]["total"]<85]
-    for revision in range(3):
+    def checkpoint():
+        failures=rejects()
+        save("candidate.json",{"version":VERSION,"model":MODEL,"reasoning":EFFORT,"season":2026,"week":week,
+             "approved":not failures,"managers":[drafts[i] for i in ids],
+             "reviews":[reviews[i] for i in ids],"rejected_roster_ids":failures,"usage":list(USAGE)})
+    checkpoint()
+    for revision in range(4):
         bad=rejects()
         print("Editorial revision",revision,"accepted",len(ids)-len(bad),"of",len(ids),flush=True)
         if not bad:
@@ -258,6 +284,7 @@ def generate(week,facts):
             drafts.update(write(group,[x for x in feedback if x["roster_id"] in group]))
         reviews.update(review(drafts,"targeted_editor",bad))
         save("revision_"+str(revision+1)+".json",{"managers":list(drafts.values()),"reviews":list(reviews.values())})
+        checkpoint()
     errors={str(i):mechanical(drafts[i],by_id[i])+reviews[i]["factual_errors"] for i in ids}
     failures=rejects()
     result={"version":VERSION,"model":MODEL,"reasoning":EFFORT,"season":2026,"week":week,

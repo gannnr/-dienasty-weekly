@@ -73,15 +73,35 @@ jobs:
         run: |
           python -m py_compile generate_weekly.py writers_room.py production_writers_room.py build_nfl_reality.py supabase_nfl_fallback.py awardz_v2.py
           python -c "from awardz_v2 import verify_art; assert verify_art(); print('All 40 DieNasty vector assets validated')"
-      - name: Restore approved Week 12 preview
+      - name: Recover latest saved editorial checkpoint
         if: steps.schedule_gate.outputs.run == 'true'
-        uses: actions/download-artifact@v4
-        continue-on-error: true
-        with:
-          name: gbsn-writers-room-preview
-          run-id: 46676081758
-          github-token: ${{ github.token }}
-          path: editorial_resume
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p editorial_resume/editorial_preview editorial_preview/awardz
+          # Skipped timezone slots have no artifact. Use the latest real run
+          # with an unexpired checkpoint, not a hard-coded historical week.
+          runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish-weekly.yml/runs?branch=main&status=completed&per_page=20" --jq '.workflow_runs[].id')
+          for run in $runs; do
+            if [[ "$run" == "$GITHUB_RUN_ID" ]]; then continue; fi
+            if ! gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/artifacts" --jq '.artifacts[] | select(.name=="gbsn-production-editorial" and .expired==false) | .id' | grep -q .; then
+              continue
+            fi
+            tmp=$(mktemp -d)
+            if gh run download "$run" --repo "$GITHUB_REPOSITORY" --name gbsn-production-editorial --dir "$tmp"; then
+              if [[ -f "$tmp/candidate.json" || -f "$tmp/awardz/checkpoint.json" ]]; then
+                cp -a "$tmp/." editorial_resume/editorial_preview/
+                if [[ -f "$tmp/awardz/checkpoint.json" ]]; then
+                  cp "$tmp/awardz/checkpoint.json" editorial_preview/awardz/
+                fi
+                echo "Recovered editorial evidence from run $run. Week, model and source facts will be checked before reuse."
+                rm -rf "$tmp"
+                break
+              fi
+            fi
+            rm -rf "$tmp"
+          done
       - name: Generate report from finalized Sleeper scores
         if: steps.schedule_gate.outputs.run == 'true'
         env:
@@ -100,6 +120,7 @@ jobs:
                 mkdir -p editorial_resume/editorial_preview
                 cp editorial_preview/*.json editorial_resume/editorial_preview/
               fi
+              echo "Retrying with saved approval checkpoints, never a fresh full batch unless source facts changed."
               sleep 20
             fi
           done

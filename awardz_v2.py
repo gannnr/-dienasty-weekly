@@ -173,8 +173,11 @@ def write_blurbs(week,facts):
             if saved.get("week")==week and saved.get("model")==room.MODEL and saved.get("version")==VERSION:
                 for item in saved.get("items",[]):
                     i=item["roster_id"]
-                    if i in by_id and item.get("hash")==hashes[i] and approved(item.get("blurb"),item.get("review",{}),by_id[i]):
-                        drafts[i]=item["blurb"];reviews[i]=normalize_review(item["review"])
+                    if i in by_id and item.get("hash")==hashes[i]:
+                        # Restore rejected drafts and feedback as well as approvals.
+                        # The existing approved() gate still determines what must be rewritten.
+                        if isinstance(item.get("blurb"),str) and isinstance(item.get("review"),dict):
+                            drafts[i]=item["blurb"];reviews[i]=normalize_review(item["review"])
         except (ValueError,OSError,KeyError,TypeError):pass
     history=[]
     for w in range(max(1,week-3),week):
