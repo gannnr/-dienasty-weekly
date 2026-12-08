@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 12,
-  "generated_at": "December 02, 2026 at 08:02 AM CT",
+  "week": 13,
+  "generated_at": "December 08, 2026 at 12:53 PM CT",
   "awards": 10,
   "awardz_version": "awardz-2.0",
   "award_blurbs_approved": 10,
@@ -9,7 +9,7 @@
   "editorial_version": "writers-room-2.0",
   "editorial_approved": true,
   "nfl_cards": 3,
-  "nfl_source": "Sleeper Fantasy Data Hub Supabase nfl_player_game joined to nfl_players",
+  "nfl_source": "nflverse current-season weekly player stats via nflreadpy",
   "manager_ids": [
     1,
     2,
@@ -34,6 +34,7 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ]
 }

@@ -1,0 +1,436 @@
+{
+  "season": 2026,
+  "week": 13,
+  "awards": [
+    {
+      "roster_id": 3,
+      "name": "Connecticut Cheddarwurst",
+      "award_id": "merchant",
+      "award": "Schedule Merchant",
+      "emoji": "\ud83c\udfb0",
+      "strength": 100.0,
+      "evidence": "Won despite ranking #7 in points. The schedule is their franchise QB.",
+      "blurb": "Schedule Merchant rewards winning head-to-head from a low spot in the weekly scoring ranks. Connecticut Cheddarwurst finished #7 with 148.05 points and a 3-6 all-play record, but Krispy Kremepie was the matchup that counted. Tommy DeVito's 28.95 helped Connecticut win by 4.75. A team called Cheddarwurst finally found a use for sliced cheese: slip it under the wobbly standings table and call the whole thing a win.",
+      "receipts": [
+        {
+          "label": "Weekly rank",
+          "value": "#7"
+        },
+        {
+          "label": "All-play",
+          "value": "3-6"
+        },
+        {
+          "label": "Week points",
+          "value": "148.05"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "124916a39371d8ed0f58024db6e20f2ff177d73112dfe1d07b2a2ae4853d5fd5",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 3,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 24,
+            "humor": 17,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "The #7 finish, 3-6 all-play record, and 4.75-point win make the case. For maximum precision, say Connecticut was the lowest-ranked of the five head-to-head winners. The cheese shim works because it turns the team name into a joke about a win the weekly scoring table barely supports.",
+          "total": 94
+        }
+      }
+    },
+    {
+      "roster_id": 7,
+      "name": "Krispy Kremepie",
+      "award_id": "carry",
+      "award": "One-Man Carry Job",
+      "emoji": "\ud83d\ude80",
+      "strength": 100.0,
+      "evidence": "Top scorer contributed 28% of team points. Everybody else rode shotgun.",
+      "blurb": "Justin Jefferson put up 40.65 of Krispy Kremepie's 143.30 points. That's 28.4%, and One-Man Carry Job measures exactly that share from the single leading counted scorer. Matthew Golden chipped in 26.10, but even that pairing couldn't close the 4.75-point gap against Connecticut. The bakery owes Jefferson a delivery van with his face on the side and a tiny forklift to unload his corner of the box score.",
+      "receipts": [
+        {
+          "label": "Justin Jefferson",
+          "value": "40.65"
+        },
+        {
+          "label": "Share of score",
+          "value": "28.4%"
+        },
+        {
+          "label": "Week points",
+          "value": "143.30"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "4e3d5d44cbfc9cb747bbd39840001747484a3099808552b4a27b1dfceb69b397",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 7,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 11,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Jefferson\u2019s 28.4% share is the award metric, and Golden\u2019s 26.10 makes the recap more credible by showing Jefferson wasn\u2019t literally alone. The bakery van fits the team name and the carry job, but the forklift repeats the docjoff punch line. Keep the van and find a bakery-specific payoff for Jefferson\u2019s oversized share.",
+          "total": 92
+        }
+      }
+    },
+    {
+      "roster_id": 6,
+      "name": "Lamar hit it, Cam came",
+      "award_id": "brick",
+      "award": "Brick Squad",
+      "emoji": "\ud83e\uddf1",
+      "strength": 100.0,
+      "evidence": "Top three produced 57.20 points. Stars on airplane mode.",
+      "blurb": "Brick Squad measures how little a team gets from its three highest counted scorers. Bryce Young, Isaiah Likely, and Jakobi Meyers combined for 57.20, and the rest of the lineup supplied more than that. Lamar hit it, Cam came finished #9 with 121.45 points and lost to 4whoresman by 49.60. The building inspector approved the top three as a retaining wall for a decorative pond, provided the pond is drained first.",
+      "receipts": [
+        {
+          "label": "Top three",
+          "value": "57.20"
+        },
+        {
+          "label": "Week points",
+          "value": "121.45"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#9"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "3f310ae0551db817a9cd38e20a8a29824c492ab538135936e1a04de3511f6cb9",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 6,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (94/100). The three named scorers total 57.20, the lowest top-three total among all 10 teams, and the rest of the lineup contributed 64.25. The drained-pond punchline earns its place: the top three can hold up a wall, as long as the wall doesn't have to hold anything.",
+          "total": 94
+        }
+      }
+    },
+    {
+      "roster_id": 1,
+      "name": "StinkyButt69",
+      "award_id": "spikes",
+      "award": "Spike Week Demon",
+      "emoji": "\ud83c\udf86",
+      "strength": 100.0,
+      "evidence": "4 counted players reached 20+ points. Slot-machine simulator activated.",
+      "blurb": "Cam Ward and Carnell Tate supplied 38.35 and 31.20, but Spike Week Demon counts how many counted players reach at least 20, not how high the headliners go. Christian Watson and Bucky Irving brought StinkyButt69 to 4 such scorers, and the team rode 175.14 points to a 9-0 all-play sweep. Cast those four in bronze outside the league office, then make the sculptor explain to the zoning board why the plaque says StinkyButt69.",
+      "receipts": [
+        {
+          "label": "20+ scorers",
+          "value": "4"
+        },
+        {
+          "label": "Week points",
+          "value": "175.14"
+        },
+        {
+          "label": "All-play",
+          "value": "9-0"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "b84f43f3ca29e2a17a0092560f67aa1a7ff454b965c74306a46565c266bd9cf7",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 1,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "The blurb correctly distinguishes four counted players reaching 20 from one player posting a huge score. Putting all four in the statue ties the joke to the criterion, and making the sculptor defend the team name at a zoning hearing gives it a strong finish.",
+          "total": 96
+        }
+      }
+    },
+    {
+      "roster_id": 2,
+      "name": "The Chavenators",
+      "award_id": "titanic",
+      "award": "Titanic Performance",
+      "emoji": "\ud83d\udea2",
+      "strength": 100.0,
+      "evidence": "Down 54.94 points from last week. Iceberg speedrun.",
+      "blurb": "Titanic Performance measures the drop in points from last week, and The Chavenators went from 203.68 to 148.74. That's a change of -54.94 even with Rome Odunze putting up 30.65. Last week's top scorer finished #6 and lost to bingbongtinydong by 9.34. Somebody give Odunze a lifeboat and make the rest of the box score bail out the luxury dining room with the little spoons from dessert.",
+      "receipts": [
+        {
+          "label": "Previous points",
+          "value": "203.68"
+        },
+        {
+          "label": "Week points",
+          "value": "148.74"
+        },
+        {
+          "label": "Point change",
+          "value": "-54.94"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "a9e978cd8660d2605a72113433efb0106773a9fa231eb08bca87ec3d3f3e9607",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 2,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "The 54.94-point week-over-week drop is the reason for the award, not the 9.34-point matchup loss, and the blurb keeps them straight. The lifeboat is expected; making everyone else bail out the dining room with dessert spoons is the detail that earns the laugh.",
+          "total": 96
+        }
+      }
+    },
+    {
+      "roster_id": 10,
+      "name": "The fighting greeks",
+      "award_id": "cursed",
+      "award": "Cursed by the Algorithm",
+      "emoji": "\ud83d\udc80",
+      "strength": 100.0,
+      "evidence": "Scored 150.61 and STILL lost. The universe is farming engagement.",
+      "blurb": "Jordan Love put up 37.51 for The fighting greeks, who scored 150.61 and went 5-4 in all-play. Cursed by the Algorithm goes to the highest-scoring team that still loses head-to-head, and the greeks drew the one team at the very top: StinkyButt69, who beat them by 24.53. Make the schedule wear a guidance counselor\u2019s cardigan while it explains why a passing grade gets you assigned to detention with StinkyButt69.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "150.61"
+        },
+        {
+          "label": "All-play",
+          "value": "5-4"
+        },
+        {
+          "label": "Lost by",
+          "value": "24.53"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "0d1f4b2246d02163511e71ab9fb3224df34cf5d3f4ea4b060df8ee73cda5d8e7",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 10,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (97/100). The blurb gets both comparison groups right: 150.61 led the five head-to-head losers, while StinkyButt69 led the entire league. The counselor joke makes the 5-4 all-play record feel like a passing grade that somehow still gets you detention.",
+          "total": 97
+        }
+      }
+    },
+    {
+      "roster_id": 4,
+      "name": "Wes Mantooth",
+      "award_id": "revival",
+      "award": "Back From the Dead",
+      "emoji": "\ud83e\udddf",
+      "strength": 100.0,
+      "evidence": "Jumped from #9 to #4 in scoring. Lazarus got the Wi-Fi password.",
+      "blurb": "Back From the Dead measures the climb in weekly scoring rank, and Wes Mantooth went from #9 to #4 by adding 33.11 points. Josh Allen and Bo Nix both cleared 30, but Pat Bryant topped them with 31.50 as Wes beat docjoff. Imagine bringing two quarterbacks to your own resurrection and still needing a receiver to pop the lid. Bryant gets to drive the hearse home with the coffin strapped to the roof like a kayak.",
+      "receipts": [
+        {
+          "label": "Previous rank",
+          "value": "#9"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#4"
+        },
+        {
+          "label": "Point change",
+          "value": "+33.11"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "0f63e62924c5c0cfdfc2dabf6e958048b872650a63ed48b0d0995920ee258143",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 4,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 19,
+            "originality": 15,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "The five-place climb is the criterion, and the 33.11-point increase supports it. Bryant outscoring both 30-point quarterbacks sets up the resurrection gag, and the coffin strapped down like a kayak is a distinctive final image.",
+          "total": 99
+        }
+      }
+    },
+    {
+      "roster_id": 9,
+      "name": "bingbongtinydong",
+      "award_id": "qbs",
+      "award": "QB Factory",
+      "emoji": "\ud83d\udc10",
+      "strength": 100.0,
+      "evidence": "Counted QBs combined for 71.93. Quarterback factory running overtime.",
+      "blurb": "QB Factory goes to the team with the most combined points from its counted quarterbacks. Brock Purdy put up 40.32 and Shedeur Sanders added 31.61, giving bingbongtinydong a league-best 71.93 at the position. That was nearly half of the 158.08 that finished #3 and beat The Chavenators by 9.34. At the factory ribbon-cutting, let Purdy and Sanders hold the giant scissors; the rest of the lineup can stretch the ribbon across the loading dock and get thanked as infrastructure.",
+      "receipts": [
+        {
+          "label": "QB points",
+          "value": "71.93"
+        },
+        {
+          "label": "Week points",
+          "value": "158.08"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#3"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "abe3013b7ee25f84375f948412529d92530c138696998f3abf43546400f195aa",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 9,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 11,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (92/100). The blurb nails the criterion: combined points from counted quarterbacks. Purdy\u2019s 40.32 and Sanders\u2019s 31.61 add up to a league-best 71.93 across all 10 teams, or 45.5% of bingbongtinydong\u2019s 158.08. The #3 finish and 9.34-point win over The Chavenators also check out. The ribbon-cutting earns the laugh: the quarterbacks get the giant scissors while the rest of the lineup gets thanked as infrastructure. The loading dock repeats the Generational Stinker\u2019s setting, though. Keep the ribbon-cutting and drop the dock.",
+          "total": 92
+        }
+      }
+    },
+    {
+      "roster_id": 8,
+      "name": "docjoff",
+      "award_id": "stinker",
+      "award": "Generational Stinker",
+      "emoji": "\ud83d\uddd1\ufe0f",
+      "strength": 100.0,
+      "evidence": "Scored 117.16. The offense has been reported missing.",
+      "blurb": "Generational Stinker goes to the week\u2019s lowest scorer, so docjoff\u2019s 117.16 and #10 finish settle it without an appeal. The 0-9 all-play record confirms there wasn\u2019t a better matchup hiding on the schedule. Tyler Allgeier did his part with a team-high 23.55, but the counted receivers combined for just 9.95. Give Allgeier a forklift and let him move the receivers\u2019 entire contribution to the loading dock on a cocktail napkin.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "117.16"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#10"
+        },
+        {
+          "label": "All-play",
+          "value": "0-9"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "86444add928172635d2e87a5d2eb7871f42b6ce8d65e5b5f90e5ea386ccd2323",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 8,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 11,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "The 117.16, #10 rank, and 0-9 all-play record make the lowest-score verdict airtight. The cocktail napkin is a good visual for 9.95 combined receiver points. Keep that detail and lose the forklift, which Krispy Kremepie already uses.",
+          "total": 92
+        }
+      }
+    },
+    {
+      "roster_id": 5,
+      "name": "4whoresman",
+      "award_id": "nuke",
+      "award": "Nuclear Warhead",
+      "emoji": "\ud83d\udca3",
+      "strength": 94.004,
+      "evidence": "171.05 points. The scoreboard just filed a workers comp claim.",
+      "blurb": "The 49.60-point win over Lamar hit it, Cam came was loud, but Nuclear Warhead is about the score itself. 4whoresman put up 171.05, good for #2 and an 8-1 all-play record. Kirk Cousins led the lineup with 35.18, while the running backs combined for 78.95. Give Cousins the parade convertible, but leave it in neutral: Saquon Barkley and Christian McCaffrey can tow it by the bumper, and the rest of the backfield can push the reviewing stand along so the mayor doesn\u2019t miss anything.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "171.05"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#2"
+        },
+        {
+          "label": "All-play",
+          "value": "8-1"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "7f6b2675d5ed0350658b8e00d1a5b78c54bbe563a667dfa8cd738e6f77330349",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 5,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 24,
+            "humor": 16,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (93/100). The blurb correctly separates the 49.60-point win from the award criterion: 171.05 earned the selection as the week's second-highest score, not the league high. Cousins getting the parade car while Barkley and McCaffrey tow it is a payoff grounded in the backfield's 78.95 points. End at the bumper; the reviewing stand and mayor dilute the joke.",
+          "total": 93
+        }
+      }
+    }
+  ]
+}

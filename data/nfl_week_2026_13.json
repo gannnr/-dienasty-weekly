@@ -1,0 +1,88 @@
+{
+  "season": 2026,
+  "week": 13,
+  "source": "nflverse current-season weekly player stats via nflreadpy",
+  "players": [
+    {
+      "name": "Justin Jefferson",
+      "team": "MIN",
+      "opponent": "CAR",
+      "espn_id": "4262921",
+      "kind": "receiving",
+      "label": "TARGET VACUUM",
+      "metrics": [
+        [
+          "TARGETS",
+          19
+        ],
+        [
+          "RECEPTIONS",
+          13
+        ],
+        [
+          "REC YARDS",
+          219
+        ],
+        [
+          "REC TD",
+          1
+        ]
+      ],
+      "story": "19 targets, 13 catches and 219 receiving yards. Certified receiving-volume takeover."
+    },
+    {
+      "name": "Zach Charbonnet",
+      "team": "SEA",
+      "opponent": "DAL",
+      "espn_id": "4426385",
+      "kind": "rushing",
+      "label": "WORKLOAD LANDLORD",
+      "metrics": [
+        [
+          "CARRIES",
+          23
+        ],
+        [
+          "TARGETS",
+          2
+        ],
+        [
+          "RUSH YARDS",
+          111
+        ],
+        [
+          "RUSH TD",
+          2
+        ]
+      ],
+      "story": "23 carries, 2 targets and 2 rushing touchdowns. The workload department has one employee."
+    },
+    {
+      "name": "Brock Purdy",
+      "team": "SF",
+      "opponent": "NYG",
+      "espn_id": "4361741",
+      "kind": "passing",
+      "label": "AIR RAID COMMANDER",
+      "metrics": [
+        [
+          "ATTEMPTS",
+          34
+        ],
+        [
+          "COMPLETIONS",
+          25
+        ],
+        [
+          "PASS YARDS",
+          308
+        ],
+        [
+          "PASS TD",
+          4
+        ]
+      ],
+      "story": "308 passing yards and 4 passing touchdowns on 34 attempts. The box score has entered its villain era."
+    }
+  ]
+}
