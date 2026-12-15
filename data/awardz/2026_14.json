@@ -1,0 +1,436 @@
+{
+  "season": 2026,
+  "week": 14,
+  "awards": [
+    {
+      "roster_id": 5,
+      "name": "4whoresman",
+      "award_id": "merchant",
+      "award": "Schedule Merchant",
+      "emoji": "\ud83c\udfb0",
+      "strength": 100.0,
+      "evidence": "Won despite ranking #7 in points. The schedule is their franchise QB.",
+      "blurb": "Schedule Merchant rewards winning head-to-head from low in the weekly scoring ranks. At #7 with 139.39 points and a 3-6 all-play record, 4whoresman drew one of the teams it could beat: The Chavenators, by 9.79. Jared Goff supplied 32.59 and James Cook III added 25.95. Put the schedule in a ma\u00eetre d\u2019 jacket: it found 4whoresman a table for two while six higher-scoring teams stood outside holding menus.",
+      "receipts": [
+        {
+          "label": "Weekly rank",
+          "value": "#7"
+        },
+        {
+          "label": "All-play",
+          "value": "3-6"
+        },
+        {
+          "label": "Week points",
+          "value": "139.39"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "3567c71ee2169fb5293412c8f9a41ca20ca313aabd37309d49a8a2f3cf2be93d",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 5,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The #7 rank, 139.39 points, 3-6 all-play record, and 9.79-point win make the scheduling advantage clear. The ma\u00eetre d\u2019 joke turns the exact six teams that outscored 4whoresman into the punchline.",
+          "total": 97
+        }
+      }
+    },
+    {
+      "roster_id": 3,
+      "name": "Connecticut Cheddarwurst",
+      "award_id": "stinker",
+      "award": "Generational Stinker",
+      "emoji": "\ud83d\uddd1\ufe0f",
+      "strength": 100.0,
+      "evidence": "Scored 108.77. The offense has been reported missing.",
+      "blurb": "Jameson Williams scored 32.00, and Connecticut Cheddarwurst still finished #10 with 108.77. Generational Stinker goes to the week\u2019s lowest scorer, and the 0-9 all-play record means even a different opponent wouldn\u2019t have helped. Tommy DeVito contributed 2.57 at quarterback. At the Cheddarwurst deli, Williams is the whole wheel in the display case; DeVito\u2019s contribution is the shaving the clerk hands you to see if you like it.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "108.77"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#10"
+        },
+        {
+          "label": "All-play",
+          "value": "0-9"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "9224a7ce04bacbcb53ff37212499708b3ebed9f3609e8d128b8c6586e6628b82",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 3,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The 0-9 all-play record backs up the claim that a different opponent would not have helped. The deli joke makes the gap between Williams\u2019s 32.00 and DeVito\u2019s 2.57 tangible. It uses the same cheese motif as Public Execution, but the tasting-sample punchline does different work.",
+          "total": 97
+        }
+      }
+    },
+    {
+      "roster_id": 7,
+      "name": "Krispy Kremepie",
+      "award_id": "nuke",
+      "award": "Nuclear Warhead",
+      "emoji": "\ud83d\udca3",
+      "strength": 100.0,
+      "evidence": "215.98 points. The scoreboard just filed a workers comp claim.",
+      "blurb": "Krispy Kremepie jumped 72.68 points from last week, landing at 215.98 and #1. Nuclear Warhead is about the weekly score itself, and a 9-0 all-play sweep means it didn\u2019t matter who was on the schedule. Justin Herbert put up 44.08 and Chuba Hubbard added 41.00. At the bakery, pipe an apology to each of the nine opponents onto a single sheet cake, then slide it across the counter uncut: nobody came close enough to earn a corner.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "215.98"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#1"
+        },
+        {
+          "label": "All-play",
+          "value": "9-0"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "21f66df17cc9907e9a032a58cdd8b397149ba81dd147b204860f95e00c9aec15",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 7,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (97/100). The 72.68-point jump, 215.98 total, #1 rank, 9-0 all-play record, and both player scores check out. The jump sets up the story without replacing the actual criterion: highest weekly score. Food jokes recur elsewhere, but the uncut apology cake earns its place by tying the team name to all nine possible opponents.",
+          "total": 97
+        }
+      }
+    },
+    {
+      "roster_id": 1,
+      "name": "StinkyButt69",
+      "award_id": "qbs",
+      "award": "QB Factory",
+      "emoji": "\ud83d\udc10",
+      "strength": 100.0,
+      "evidence": "Counted QBs combined for 71.90. Quarterback factory running overtime.",
+      "blurb": "Sam Darnold put up 42.86 and Cam Ward added 29.04. Those 71.90 combined counted quarterback points were the league\u2019s best, which is exactly what QB Factory rewards. StinkyButt69 finished #5 with 175.25 but lost by 40.73 to the week\u2019s top scorer, Krispy Kremepie. Mount the factory\u2019s quality-control ribbon on the losing box score with a rivet gun; at least something from the plant gets to stick this week.",
+      "receipts": [
+        {
+          "label": "QB points",
+          "value": "71.90"
+        },
+        {
+          "label": "Week points",
+          "value": "175.25"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#5"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "84401adabbbb8cf0a1649ed7c07be7bec1d2de032e9d63b46bcc5986c128d96f",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 1,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 12,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. Darnold and Ward really did lead the league with 71.90 combined counted QB points. The factory ribbon riveted to a losing box score works because it captures the contradiction: the best QB output still came in a 40.73-point loss.",
+          "total": 93
+        }
+      }
+    },
+    {
+      "roster_id": 10,
+      "name": "The fighting greeks",
+      "award_id": "execution",
+      "award": "Public Execution",
+      "emoji": "\ud83e\ude93",
+      "strength": 100.0,
+      "evidence": "Won by 82.12. The opponent has been placed in witness protection.",
+      "blurb": "Public Execution goes by winning margin, not scoring rank. The fighting greeks finished #2 with 190.89, but nobody won by more than their 82.12 over Connecticut Cheddarwurst, which managed 108.77. Jaxon Smith-Njigba led the greeks with 42.35, and Jordan Love added 36.03. At the postgame cheese tasting, serve Connecticut\u2019s box score under a glass cloche and have the waiter grate Smith-Njigba\u2019s over it until somebody says when.",
+      "receipts": [
+        {
+          "label": "Won by",
+          "value": "82.12"
+        },
+        {
+          "label": "Winner points",
+          "value": "190.89"
+        },
+        {
+          "label": "Opponent points",
+          "value": "108.77"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "1a821952a5030e3a41b3d231f276159b69e2be71b195321be033234bbe246b09",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 10,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 12,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The blurb correctly distinguishes the largest winning margin from the highest weekly score. The cheese callback overlaps with Generational Stinker, but the waiter who keeps grating Smith-Njigba\u2019s box score gives this version a distinct joke about the 82.12-point margin.",
+          "total": 93
+        }
+      }
+    },
+    {
+      "roster_id": 9,
+      "name": "bingbongtinydong",
+      "award_id": "depth",
+      "award": "Depth Merchant",
+      "emoji": "\ud83e\udde0",
+      "strength": 100.0,
+      "evidence": "51% of points came from outside the top three. Actual bench-industrial complex.",
+      "blurb": "Chris Olave, Brock Purdy, and Caleb Williams combined for 78.46, and the rest of bingbongtinydong\u2019s counted lineup beat them with 80.90. Depth Merchant rewards the share of counted scoring outside the top three: 50.8% of the team\u2019s 159.36. Wes Mantooth still won by 24.94. Give Harold Fannin Jr. the marquee for his 15.00 points, then send the three headliners up a ladder to install it. They can put their own names on the little sticker that says who to call when a bulb goes out.",
+      "receipts": [
+        {
+          "label": "Outside top three",
+          "value": "80.90"
+        },
+        {
+          "label": "Share of score",
+          "value": "50.8%"
+        },
+        {
+          "label": "Week points",
+          "value": "159.36"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "0adf07081e3d6f2c2e412ab8d058eb34f3636e120eac3b382a6f6ef3f0571696",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 9,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (96/100). The blurb correctly frames Depth Merchant around the share of counted points scored outside the top three, not the raw subtotal, and makes no unsupported claim of league leadership. The player names, subtotals, 50.8% share, 159.36 total, 24.94-point loss to Wes Mantooth, and Harold Fannin Jr.\u2019s 15.00 all check out. Giving Fannin the marquee and making the top three install it turns the scoring split into a funny role reversal. The service-sticker kicker lands, and the joke doesn\u2019t repeat another blurb\u2019s punchline.",
+          "total": 96
+        }
+      }
+    },
+    {
+      "roster_id": 8,
+      "name": "docjoff",
+      "award_id": "carry",
+      "award": "One-Man Carry Job",
+      "emoji": "\ud83d\ude80",
+      "strength": 100.0,
+      "evidence": "Top scorer contributed 35% of team points. Everybody else rode shotgun.",
+      "blurb": "Baker Mayfield supplied 39.99 of docjoff\u2019s 115.21 points. That\u2019s 34.7%, and One-Man Carry Job measures exactly that share from the leading counted scorer. Patrick Mahomes was next at 16.92, and Lamar hit it, Cam came won by 65.56. Put Mayfield\u2019s stat line under glass in the team museum and let Mahomes narrate the audio guide. Press the button next to his own jersey and he tells you how to get back to the Baker exhibit.",
+      "receipts": [
+        {
+          "label": "Baker Mayfield",
+          "value": "39.99"
+        },
+        {
+          "label": "Share of score",
+          "value": "34.7%"
+        },
+        {
+          "label": "Week points",
+          "value": "115.21"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "a69860a55fe42b18c0e2bbdf73f6eddc9ce294729892941fe443756d830dae23",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 8,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (96/100). Mayfield's 39.99 was 34.7% of docjoff's 115.21, Mahomes was next at 16.92, and Lamar hit it, Cam came won by 65.56. The blurb correctly focuses on the leading scorer's share, not his raw point total. The under-glass setup echoes display imagery elsewhere in the slate, but the punchline is distinct: even at his own jersey, the runner-up has to direct visitors back to Baker.",
+          "total": 96
+        }
+      }
+    },
+    {
+      "roster_id": 2,
+      "name": "The Chavenators",
+      "award_id": "brick",
+      "award": "Brick Squad",
+      "emoji": "\ud83e\uddf1",
+      "strength": 94.007,
+      "evidence": "Top three produced 64.16 points. Stars on airplane mode.",
+      "blurb": "Brick Squad measures how little the three highest counted scorers produce in total. For The Chavenators, Drake London, Zay Flowers, and C.J. Stroud combined for 64.16. The team finished eighth with 129.60 and lost to 4whoresman by 9.79. London did his part with 26.60, so he can cut the ribbon when the city unveils the trio's combined stat line as a speed bump outside the library.",
+      "receipts": [
+        {
+          "label": "Top three",
+          "value": "64.16"
+        },
+        {
+          "label": "Week points",
+          "value": "129.60"
+        },
+        {
+          "label": "Weekly rank",
+          "value": "#8"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "1682691b5d6ae82a60de92c18f83673043956bdafebb889b3067c76cf76020b6",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 2,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The three named players sum to 64.16, and the blurb does not mistake the selection for the league\u2019s lowest top-three total. Turning that total into a speed bump is a clean payoff; the library location adds little.",
+          "total": 94
+        }
+      }
+    },
+    {
+      "roster_id": 6,
+      "name": "Lamar hit it, Cam came",
+      "award_id": "fraud",
+      "award": "Fraud Watch",
+      "emoji": "\ud83d\udea8",
+      "strength": 90.426,
+      "evidence": "11 real wins vs 7.78 deserved. Differential: +3.22. Schedule glazing is undefeated.",
+      "blurb": "Fraud Watch compares actual season wins with the wins the team's scoring would predict. Lamar hit it, Cam came has 11 against 7.78 expected, a +3.22 differential. That's a season charge, not a Week 14 indictment: Bryce Young scored 44.18 in a 65.56-point win over docjoff. Let Young keep the game ball while the league treasurer tries to stuff the fractional wins into a coin-counting machine at the grocery store.",
+      "receipts": [
+        {
+          "label": "Actual wins",
+          "value": "11"
+        },
+        {
+          "label": "Expected wins",
+          "value": "7.78"
+        },
+        {
+          "label": "Win differential",
+          "value": "+3.22"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "a17d8733479263943ccdfd6d353c3319924202a8966be1f4c25507c67eb55642",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 6,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The blurb separates the season\u2019s +3.22 win differential from a convincing Week 14 win. The coin-counter joke makes the fractional wins funny without pretending Bryce Young\u2019s 44.18 was fraudulent.",
+          "total": 97
+        }
+      }
+    },
+    {
+      "roster_id": 4,
+      "name": "Wes Mantooth",
+      "award_id": "spikes",
+      "award": "Spike Week Demon",
+      "emoji": "\ud83c\udf86",
+      "strength": 78.75,
+      "evidence": "4 counted players reached 20+ points. Slot-machine simulator activated.",
+      "blurb": "Josh Allen scored 44.64, but Spike Week Demon counts how many players in the counted lineup reach 20, not how far the biggest scorer clears it. Jonathan Taylor, Bo Nix, and Amon-Ra St. Brown joined Allen above the line, giving Wes Mantooth four qualifiers, 184.30 points, and a 7-2 all-play record. Set the turnstile at 20 points: Allen goes through first, then Taylor, Nix, and St. Brown each make it click. Allen doesn\u2019t get to go around again just because he brought extra points.",
+      "receipts": [
+        {
+          "label": "20+ scorers",
+          "value": "4"
+        },
+        {
+          "label": "Week points",
+          "value": "184.30"
+        },
+        {
+          "label": "All-play",
+          "value": "7-2"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "9aa67eb82be77df40d748a04be034b1884a019460e32100b95bf7645dc34d5ea",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 4,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (95/100). Allen, Taylor, Nix, and St. Brown are the four counted players who cleared 20; the 184.30 total and 7-2 all-play record are right. The blurb does not claim Wes led the league in qualifiers: Krispy Kremepie had five. The turnstile makes the exact rule funny: Allen's 44.64 buys one click, not two.",
+          "total": 95
+        }
+      }
+    }
+  ]
+}

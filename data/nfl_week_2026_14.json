@@ -1,0 +1,88 @@
+{
+  "season": 2026,
+  "week": 14,
+  "source": "nflverse current-season weekly player stats via nflreadpy",
+  "players": [
+    {
+      "name": "Jaxon Smith-Njigba",
+      "team": "SEA",
+      "opponent": "NYG",
+      "espn_id": "4430878",
+      "kind": "receiving",
+      "label": "TARGET VACUUM",
+      "metrics": [
+        [
+          "TARGETS",
+          9
+        ],
+        [
+          "RECEPTIONS",
+          7
+        ],
+        [
+          "REC YARDS",
+          171
+        ],
+        [
+          "REC TD",
+          3
+        ]
+      ],
+      "story": "9 targets, 7 catches and 171 receiving yards. Certified receiving-volume takeover."
+    },
+    {
+      "name": "Chuba Hubbard",
+      "team": "CAR",
+      "opponent": "NO",
+      "espn_id": "4241416",
+      "kind": "rushing",
+      "label": "WORKLOAD LANDLORD",
+      "metrics": [
+        [
+          "CARRIES",
+          31
+        ],
+        [
+          "TARGETS",
+          2
+        ],
+        [
+          "RUSH YARDS",
+          174
+        ],
+        [
+          "RUSH TD",
+          3
+        ]
+      ],
+      "story": "31 carries, 2 targets and 3 rushing touchdowns. The workload department has one employee."
+    },
+    {
+      "name": "Josh Allen",
+      "team": "BUF",
+      "opponent": "GB",
+      "espn_id": "3918298",
+      "kind": "passing",
+      "label": "AIR RAID COMMANDER",
+      "metrics": [
+        [
+          "ATTEMPTS",
+          34
+        ],
+        [
+          "COMPLETIONS",
+          28
+        ],
+        [
+          "PASS YARDS",
+          256
+        ],
+        [
+          "PASS TD",
+          4
+        ]
+      ],
+      "story": "256 passing yards and 4 passing touchdowns on 34 attempts. The box score has entered its villain era."
+    }
+  ]
+}
