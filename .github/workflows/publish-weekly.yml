@@ -84,27 +84,26 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p editorial_resume/editorial_preview editorial_preview/awardz
-          # Skipped timezone slots have no artifact. Use the latest real run
-          # with an unexpired checkpoint, not a hard-coded historical week.
+          # Prefer this run's prior attempt, then the newest completed run.
+          # Attempt-specific artifacts preserve approvals even when re-running a failed job.
           runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/publish-weekly.yml/runs?branch=main&status=completed&per_page=20" --jq '.workflow_runs[].id')
-          for run in $runs; do
-            if [[ "$run" == "$GITHUB_RUN_ID" ]]; then continue; fi
-            if ! gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/artifacts" --jq '.artifacts[] | select(.name=="gbsn-production-editorial" and .expired==false) | .id' | grep -q .; then
-              continue
-            fi
-            tmp=$(mktemp -d)
-            if gh run download "$run" --repo "$GITHUB_REPOSITORY" --name gbsn-production-editorial --dir "$tmp"; then
-              if [[ -f "$tmp/candidate.json" || -f "$tmp/awardz/checkpoint.json" ]]; then
-                cp -a "$tmp/." editorial_resume/editorial_preview/
-                if [[ -f "$tmp/awardz/checkpoint.json" ]]; then
-                  cp "$tmp/awardz/checkpoint.json" editorial_preview/awardz/
+          for run in "$GITHUB_RUN_ID" $runs; do
+            artifacts=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/artifacts?per_page=100" --jq '.artifacts | map(select(.expired==false and (.name=="gbsn-production-editorial" or (.name | startswith("gbsn-production-editorial-attempt-"))))) | sort_by(.created_at) | reverse[] | .name') || continue
+            for artifact in $artifacts; do
+              tmp=$(mktemp -d)
+              if gh run download "$run" --repo "$GITHUB_REPOSITORY" --name "$artifact" --dir "$tmp"; then
+                if [[ -f "$tmp/candidate.json" || -f "$tmp/awardz/checkpoint.json" ]]; then
+                  cp -a "$tmp/." editorial_resume/editorial_preview/
+                  if [[ -f "$tmp/awardz/checkpoint.json" ]]; then
+                    cp "$tmp/awardz/checkpoint.json" editorial_preview/awardz/
+                  fi
+                  echo "Recovered editorial evidence from run $run ($artifact). Week, model and source facts will be checked before reuse."
+                  rm -rf "$tmp"
+                  break 2
                 fi
-                echo "Recovered editorial evidence from run $run. Week, model and source facts will be checked before reuse."
-                rm -rf "$tmp"
-                break
               fi
-            fi
-            rm -rf "$tmp"
+              rm -rf "$tmp"
+            done
           done
       - name: Generate report from finalized Sleeper scores
         if: steps.schedule_gate.outputs.run == 'true'
@@ -136,7 +135,7 @@ jobs:
         if: always() && steps.schedule_gate.outputs.run == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: gbsn-production-editorial
+          name: gbsn-production-editorial-attempt-${{ github.run_attempt }}
           path: editorial_preview/
           if-no-files-found: ignore
           retention-days: 14
