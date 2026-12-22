@@ -7,6 +7,7 @@ on:
       - '.github/workflows/publish-weekly.yml'
       - 'generate_weekly.py'
       - 'playoff_report.py'
+      - 'playoff_theme.py'
       - 'validate_playoff.py'
       - 'test_playoff_report.py'
       - 'validate_report.py'
@@ -74,7 +75,7 @@ jobs:
       - name: Validate generator syntax
         if: steps.schedule_gate.outputs.run == 'true'
         run: |
-          python -m py_compile generate_weekly.py writers_room.py production_writers_room.py build_nfl_reality.py supabase_nfl_fallback.py awardz_v2.py playoff_report.py validate_playoff.py test_playoff_report.py
+          python -m py_compile generate_weekly.py writers_room.py production_writers_room.py build_nfl_reality.py supabase_nfl_fallback.py awardz_v2.py playoff_report.py playoff_theme.py validate_playoff.py test_playoff_report.py
           python -m unittest test_playoff_report.py
           python -c "from awardz_v2 import verify_art; assert verify_art(); print('All 40 DieNasty vector assets validated')"
       - name: Recover latest saved editorial checkpoint
@@ -115,6 +116,12 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: |
+          # Presentation-only updates render the already approved playoff archive.
+          # Scheduled builds always fetch and review current data.
+          if [[ "$GITHUB_EVENT_NAME" == "push" && "$(git log -1 --format=%s)" == *"[render-only]"* ]]; then
+            python -u playoff_theme.py
+            exit $?
+          fi
           for attempt in 1 2; do
             if python -u generate_weekly.py; then exit 0; fi
             echo "::warning::Incomplete recap on attempt $attempt; never publish partial content."

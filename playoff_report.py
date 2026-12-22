@@ -257,94 +257,9 @@ def make_facts(ids,teams,history,regular,states,players,start,latest):
         facts.append(f)
     return facts
 
-CSS="""<style>
-:root{color-scheme:dark;--bg:#0a101b;--panel:#131d2c;--line:#2b3b51;--muted:#a8b5c6;--gold:#f5c969;--green:#6ce4a9;--red:#ff8395}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f3f6fc;font:15px/1.55 system-ui,-apple-system,sans-serif}main{max-width:1060px;margin:auto;padding:22px 18px 65px}a{color:#a8d2ff}p{color:#b9c6d6;margin:6px 0 12px}h1{font-size:clamp(44px,8vw,88px);letter-spacing:-.07em;line-height:.95;margin:22px 0 12px}h2{font-size:clamp(22px,4vw,32px);letter-spacing:-.035em;margin:40px 0 8px}h3{margin:0 0 8px;font-size:18px;line-height:1.25}.hero{padding:26px 23px;background:radial-gradient(ellipse at top right,#443b25,#172335 55%,#121a28);border:1px solid #786236;border-radius:24px}.hero img{width:58px;height:58px;object-fit:cover;border-radius:13px;float:right}.eyebrow,.small{font-size:12px;color:var(--muted)}.eyebrow{color:var(--gold);font-weight:900;letter-spacing:.12em}.hero strong{color:var(--gold)}.nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.nav a{background:#1c2b40;border:1px solid var(--line);border-radius:99px;padding:6px 12px;text-decoration:none;font-size:13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:15px;margin:10px 0}.grid .card{margin:0}.label{font-size:11px;text-transform:uppercase;font-weight:850;letter-spacing:.06em;color:var(--gold)}.bracket{display:grid;gap:12px;grid-template-columns:repeat(var(--cols),minmax(0,1fr));align-items:start}.round{min-width:0}.round-title{font-size:12px;font-weight:850;letter-spacing:.04em;color:var(--muted);margin-bottom:9px}.match{border:1px solid var(--line);border-radius:13px;overflow:hidden;margin:0 0 11px;background:#101926}.match .label{display:block;padding:9px 11px;border-bottom:1px solid var(--line);font-size:10px}.team{display:flex;justify-content:space-between;gap:8px;padding:10px;font-size:13px;font-weight:750;overflow-wrap:anywhere}.team+.team{border-top:1px solid #273448}.team b{white-space:nowrap}.team.winner{background:#173a2e;color:var(--green)}.team.pending{color:var(--muted)}.match small{display:block;padding:5px 10px;color:var(--muted)}.seed{color:var(--muted);font-size:11px;font-weight:600}.gold{color:var(--gold)}.green{color:var(--green)}.red{color:var(--red)}.number{font-size:28px;font-weight:900;letter-spacing:-.03em}.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.chip{background:#202e42;border-radius:9px;padding:9px;overflow-wrap:anywhere}.chip b{display:block;font-size:15px}.chip small{color:var(--muted);font-size:11px}.award{border-top:3px solid var(--gold)}.award .emoji{font-size:30px}.award p{font-size:14px}.story-headline{font-size:19px;margin:12px 0}.story p{margin:10px 0}.story summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:8px}.story summary span:last-child{color:var(--gold);white-space:nowrap}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;font-size:11px;color:var(--muted)}th,td{padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap}.bar-track{background:#26364b;border-radius:4px;height:6px;overflow:hidden;min-width:45px}.bar-track i{display:block;height:100%;background:var(--gold);border-radius:4px}footer{color:var(--muted);font-size:12px;margin-top:36px}.status{font-size:12px;color:var(--muted)}@media(max-width:700px){.bracket{grid-template-columns:1fr}.round{border-left:2px solid #334661;padding-left:12px}.grid{grid-template-columns:1fr}.hero{padding:21px 17px}.hero img{width:46px;height:46px}th,td{padding:8px 5px}}
-</style>"""
-
 def render(teams,regular,bracket,states,facts,awards,stories,snapshot,start,latest,estimate,now):
-    by={f["roster_id"]:f for f in facts};ranked=sorted(facts,key=lambda f:(f["weekly_rank"],f["roster_id"]))
-    end=max(n["week"] for n in bracket);round_name="Championship week" if latest==end else ("Quarterfinals" if latest==start else "Semifinals")
-    active=[n for n in bracket if n["week"]==latest and n["winner"] is not None]
-    playoffs=[n for n in active if title_path(n)]
-    high=ranked[0];parts=[f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DieNasty | Playoff Mode · Week {latest}</title>{CSS}</head><body><main data-mode="playoff" data-week="{latest}">',
-        f'<section class="hero"><img src="assets/league-logo.png" alt="DieNasty logo"><div class="eyebrow">DIENASTY 4 LYFE · POSTSEASON</div><h1>PLAYOFF<br>MODE.</h1><p><strong>Week {latest} · {round_name}</strong> — best ball, maximum emotional damage.</p><p class="small">Finalized Sleeper scores · Updated {esc(now)}</p></section>',
-        '<nav class="nav"><a href="#championship">Championship</a><a href="#toilet">Toilet Bowl</a><a href="#previews">Next round</a><a href="#awardz">Awardz</a><a href="#stories">Team reports</a><a href="regular-season.html">Regular-season archive</a></nav>',
-        f'<div class="grid"><div class="card"><span class="label">Weekly high score</span><h3>{esc(high["manager"])}</h3><div class="number gold">{fmt(high["weekly_points"])}</div><p>{esc(high["postseason"]["status"])} · #{high["weekly_rank"]} of {len(facts)} scored teams</p></div><div class="card"><span class="label">Championship-track results</span><div class="number">{len(playoffs)}</div><p>{" · ".join(esc(teams[n["winner"]]) for n in playoffs)} {"won the title matchup" if latest==end else "advanced"}</p></div></div>']
-    def team_line(i,val,feeder,win):
-        if i is None:return f'<div class="team pending"><span>{esc(feeder or "TBD")}</span><b>—</b></div>'
-        return f'<div class="team {"winner" if win else ""}"><span><span class="seed">#{regular[i]["regular_rank"]}</span> {esc(teams[i])}</span><b>{fmt(val) if val is not None else "—"}</b></div>'
-    for kind,title,anchor in (("championship","🏆 Road to glory","championship"),("toilet","🚽 Toilet Bowl","toilet")):
-        nodes=[n for n in bracket if n["kind"]==kind]
-        weeks=sorted({n["week"] for n in nodes})
-        parts.append(f'<h2 id="{anchor}">{title}</h2><p class="small">Numbers before team names are final regular-season ranks. Winners highlighted; upcoming slots use official bracket lineage. Consolation labels follow Sleeper’s bracket, not assumed draft order.</p><div class="bracket" style="--cols:{len(weeks)}">')
-        for w in weeks:
-            parts.append(f'<div class="round"><div class="round-title">WEEK {w} · {"FINALIZED" if w<=latest else "UPCOMING"}</div>')
-            for n in [n for n in nodes if n["week"]==w]:
-                parts.append(f'<article class="match" data-bracket="{kind}" data-match="{n["id"]}" data-week="{w}"><div class="label">{esc(match_label(n))} · M{n["id"]}</div>'+team_line(n["a"],n["a_score"],n["a_from"],n["winner"] is not None and n["winner"]==n["a"])+team_line(n["b"],n["b_score"],n["b_from"],n["winner"] is not None and n["winner"]==n["b"])+(f'<small>Winner: {esc(teams[n["winner"]])}</small>' if n["winner"] else '<small>Not played / not finalized</small>')+'</article>')
-            parts.append('</div>')
-        parts.append('</div>')
-    bye=[i for i,st in states.items() if st["result"]=="BYE"]
-    if bye:
-        parts.append('<h2>Bye Week Bandits</h2><div class="grid">')
-        for i in bye:
-            v=by.get(i)
-            parts.append(f'<div class="card"><div class="label">Confirmed first-round bye</div><h3>{esc(teams[i])}</h3><div class="number">{fmt(v["weekly_points"]) if v else "—"}</div><p>Score shown for comparison only. No head-to-head win or loss.</p></div>')
-        parts.append('</div>')
-    parts.append('<h2 id="previews">Next round: the scouting desk</h2>')
-    upcoming=[n for n in bracket if n["week"]==latest+1 and n["a"] is not None and n["b"] is not None]
-    if upcoming:
-        parts.append('<p class="small">Form estimate = 50% regular-season points per game + 50% last three available weekly scores. Descriptive scoring estimates, not injury-adjusted projections or win probabilities.</p><div class="grid">')
-        for n in upcoming:
-            a,b=n["a"],n["b"];ea,eb=estimate[a],estimate[b]
-            favorite=a if ea>eb else b if eb>ea else None
-            def pos(i):
-                if i not in by:return "No counted lineup recorded this week."
-                p=by[i]["counted_best_ball"]["position_points"]
-                return " · ".join(f"{esc(k)} {fmt(v)}" for k,v in sorted(p.items()))
-            advantage=""
-            if a in by and b in by:
-                pa=by[a]["counted_best_ball"]["position_points"];pb=by[b]["counted_best_ball"]["position_points"]
-                diffs=sorted(((k,round(pa.get(k,0)-pb.get(k,0),2)) for k in set(pa)|set(pb)),key=lambda x:(-abs(x[1]),x[0]))
-                advantage="; ".join(f"{esc(teams[a if d>0 else b])} +{fmt(abs(d))} at {esc(k)}" for k,d in diffs[:2] if d)
-            parts.append(f'<article class="card" data-preview="{n["kind"]}-{n["id"]}"><span class="label">{esc(match_label(n))}</span><h3>{esc(teams[a])} vs {esc(teams[b])}</h3><div class="chips"><div class="chip"><b>{fmt(ea)}</b><small>{esc(teams[a])}</small></div><div class="chip"><b>{fmt(eb)}</b><small>{esc(teams[b])}</small></div><div class="chip"><b>{fmt(abs(ea-eb))}</b><small>Form gap</small></div></div><p><b>Form edge:</b> {esc(teams[favorite]) if favorite else "Even"}</p><p class="small">{esc(teams[a])}: {pos(a)}</p><p class="small">{esc(teams[b])}: {pos(b)}</p><p class="small"><b>Latest positional edges:</b> {advantage or "No comparable counted lineup"}</p></article>')
-        parts.append('</div>')
-        contenders=sorted({i for n in upcoming if title_path(n) for i in (n["a"],n["b"])},key=lambda i:(-estimate[i],i))
-        if contenders:parts.append(f'<div class="card"><span class="label">Championship form favorite</span><h3>{esc(teams[contenders[0]])} · {fmt(estimate[contenders[0]])}</h3><p>Highest form estimate among remaining title contenders; not a guaranteed result.</p></div>')
-    else:parts.append('<p>No further finalized bracket slots to preview.</p>')
-    eliminated=[n for n in bracket if n["week"]==latest and title_path(n) and n["placement"]!=1 and n["loser"] is not None]
-    if eliminated:
-        parts.append('<h2>🪦 Elimination obituaries</h2><div class="grid">')
-        storymap={s["roster_id"]:s for s in stories}
-        for n in eliminated:
-            loser=n["loser"];winner=n["winner"];story=storymap.get(loser,{})
-            parts.append(f'<article class="card"><span class="label">Title run ends</span><h3>{esc(teams[loser])}</h3><p>Eliminated by {esc(teams[winner])}, {fmt(n["a_score"] if n["a"]==loser else n["b_score"])}–{fmt(n["b_score"] if n["a"]==loser else n["a_score"])}.</p><p>{esc(story.get("next_episode",""))}</p></article>')
-        parts.append('</div>')
-    parts.append(f'<h2 id="awardz">🏅 Postseason Awardz</h2><p class="small">{len(awards)} scored managers · unique trophies · independent editorial review.</p><div class="grid">')
-    for a in awards:
-        chips="".join(f'<div class="chip"><b>{esc(c["value"])}</b><small>{esc(c["label"])}</small></div>' for c in a["receipts"])
-        parts.append(f'<article class="card award" data-award-id="{esc(a["award_id"])}" data-manager-id="{a["roster_id"]}"><div class="emoji">{esc(a["emoji"])}</div><div class="label">{esc(a["award"])}</div><h3>{esc(a["name"])}</h3><p>{esc(a["blurb"])}</p><div class="chips">{chips}</div></article>')
-    parts.append('</div><h2 id="stories">State of every bro</h2>')
-    storymap={s["roster_id"]:s for s in stories}
-    for i in sorted(teams,key=lambda i:regular[i]["regular_rank"]):
-        f=by.get(i);st=states[i];s=storymap.get(i)
-        parts.append(f'<details class="card story" data-team="{i}"><summary><span>{esc(teams[i])} · {esc(st["status"])}</span><span>{fmt(f["weekly_points"]) if f else "—"}</span></summary>')
-        if s and f:
-            parts.extend([f'<h3 class="story-headline">{esc(s["headline"])}</h3>',*(f'<p>{esc(s[k])}</p>' for k in ("film_room","bigger_conspiracy","next_episode")), '<p class="small"><b>Top counted scorers:</b> '+", ".join(f'{esc(p["name"])} {fmt(p["points"])}' for p in f["counted_best_ball"]["top_five"][:3])+'</p>'])
-        else:parts.append('<p>No counted score available; no synthetic matchup or commentary.</p>')
-        parts.append('</details>')
-    parts.append(f'<h2>Week {latest} scoring &amp; all-play</h2><p class="small">Comparison across {len(facts)} scored teams, including scored byes. Not head-to-head results.</p><div class="card scroll"><table><tr><th>Rank</th><th>Manager</th><th>Result</th><th>Pts</th><th>All-play</th></tr>')
-    for f in ranked:
-        parts.append(f'<tr><td>#{f["weekly_rank"]}</td><td>{esc(f["manager"])}</td><td>{esc(f["postseason"]["status"])}</td><td>{fmt(f["weekly_points"])}</td><td>{f["weekly_allplay_wins"]}-{f["weekly_allplay_losses"]}'+(f'-{f["weekly_allplay_ties"]}' if f["weekly_allplay_ties"] else '')+'</td></tr>')
-    parts.append('</table></div><h2>Frozen regular-season standings</h2><p class="small">Through Week '+str(start-1)+'. Postseason points and outcomes do not modify these records or schedule luck.</p><div class="card scroll"><table><tr><th>Rank</th><th>Manager</th><th>Record</th><th>Points</th><th>Luck</th></tr>')
-    for i in sorted(regular,key=lambda i:regular[i]["regular_rank"]):
-        r=regular[i]
-        parts.append(f'<tr><td>{r["regular_rank"]}</td><td>{esc(teams[i])}</td><td>{r["wins"]}-{r["losses"]}'+(f'-{r["ties"]}' if r["ties"] else '')+f'</td><td>{fmt(r["points"])}</td><td>{r["luck"]:+.2f}</td></tr>')
-    parts.append('</table><p><a href="regular-season.html">Open complete regular-season archive</a></p></div><h2>NFL Reality Check</h2><div class="grid">')
-    for p in snapshot["players"]:
-        parts.append(f'<article class="card" data-nfl-kind="{esc(p["kind"])}"><div class="label">{esc(p["label"])}</div><h3>{esc(p["name"])}</h3><p>{esc(p["story"])}</p><div class="chips">'+''.join(f'<div class="chip"><b>{esc(value)}</b><small>{esc(label)}</small></div>' for label,value in p["metrics"])+'</div></article>')
-    parts.append(f'</div><p id="report-freshness" class="small">Week {latest} verified · {len(facts)} scored teams · {len(awards)} approved awards · {len(stories)} approved team stories · 3 NFL cards.</p><footer>DieNasty 4 Lyfe · Sleeper league {LEAGUE_ID} · Bracket and scores from Sleeper · NFL data: {esc(snapshot.get("source"))}.</footer></main></body></html>')
-    return "".join(parts)
+    from playoff_theme import render as render_theme
+    return render_theme(teams,regular,bracket,states,facts,awards,stories,snapshot,start,latest,estimate,now)
 
 def build(api,league,users,rosters,state):
     import awardz_v2
