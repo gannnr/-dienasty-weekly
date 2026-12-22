@@ -153,6 +153,17 @@ def approved(blurb,review,fact):
 
 def write_blurbs(week,facts):
     ids=[x["roster_id"] for x in facts]
+    guide=GUIDE
+    editor=EDITOR
+    if any(f.get("report_mode")=="playoff" for f in facts):
+        playoff_rules=""" POSTSEASON: Use only actual result and bracket status in the fact sheet.
+        BYE and NO MATCHUP mean no opponent, margin, victory or defeat. A bye score is scoring comparison only.
+        Season points, season record and luck are frozen regular-season values. All-play compares the scored
+        manager count. Never claim consolation or placement results are championship advancement or elimination.
+        The assigned trophy criterion determines the story; do not assert league leadership unless criterion rank is 1.
+        Only mention verified numerical receipts and counted-player statistics. A future match is not a prediction."""
+        guide += playoff_rules
+        editor += playoff_rules
     by_id={x["roster_id"]:x for x in facts}
     hashes={i:hash_data(by_id[i]) for i in ids}
     drafts={};reviews={}
@@ -194,9 +205,9 @@ def write_blurbs(week,facts):
         feedback=[{"roster_id":i,"previous_blurb":drafts.get(i),"mechanical":mechanical(drafts.get(i),by_id[i]),"review":reviews.get(i)} for i in pending]
         for start in range(0,len(pending),5):
             group=pending[start:start+5]
-            result=room.api("award_writer",GUIDE+"\nReturn JSON object {blurbs:[{roster_id,blurb}]} for exactly these target facts.",{"facts":[by_id[i] for i in group],"accepted_blurbs":[{"roster_id":i,"blurb":drafts[i]} for i in ids if i not in pending and i in drafts],"previous_weeks":history,"feedback":[x for x in feedback if x["roster_id"] in group]},6000)
+            result=room.api("award_writer",guide+"\nReturn JSON object {blurbs:[{roster_id,blurb}]} for exactly these target facts.",{"facts":[by_id[i] for i in group],"accepted_blurbs":[{"roster_id":i,"blurb":drafts[i]} for i in ids if i not in pending and i in drafts],"previous_weeks":history,"feedback":[x for x in feedback if x["roster_id"] in group]},6000)
             for i,row in index(result,"blurbs",group).items():drafts[i]=row.get("blurb","")
-        checked=room.api("award_editor",EDITOR,{"facts":facts,"blurbs":[{"roster_id":i,"blurb":drafts.get(i,"")} for i in ids],"target_ids":pending},6500)
+        checked=room.api("award_editor",editor,{"facts":facts,"blurbs":[{"roster_id":i,"blurb":drafts.get(i,"")} for i in ids],"target_ids":pending},6500)
         for i,row in index(checked,"reviews",pending).items():reviews[i]=normalize_review(row)
         save("checkpoint.json",{"week":week,"version":VERSION,"model":room.MODEL,"items":[{"roster_id":i,"hash":hashes[i],"blurb":drafts.get(i),"review":reviews.get(i)} for i in ids]})
     failures=[i for i in ids if not approved(drafts.get(i),reviews.get(i,{}),by_id[i])]

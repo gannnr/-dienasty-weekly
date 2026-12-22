@@ -6,6 +6,12 @@ import math
 import re
 import sys
 
+status= json.loads(Path("data/report_status.json").read_text(encoding="utf-8"))
+if status.get("mode")=="playoff":
+    from validate_playoff import validate
+    validate()
+    sys.exit(0)
+
 page = Path("index.html").read_text(encoding="utf-8")
 source = Path("generate_weekly.py").read_text(encoding="utf-8")
 checks = {

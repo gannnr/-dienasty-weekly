@@ -80,10 +80,10 @@ def enrich(facts,week):
             "position_share_pct":{k:round(100*v/points,1) for k,v in pos.items()} if points else {},
             "position_weekly_rank":{k:1+sum(g["counted_best_ball"]["position_points"].get(k,0)>v for g in facts) for k,v in pos.items()},
             "opponent_position_points":op_pos,
-            "position_scoring_difference":{k:round(pos.get(k,0)-op_pos.get(k,0),2) for k in set(pos)|set(op_pos)},
+            "position_scoring_difference":{k:round(pos.get(k,0)-op_pos.get(k,0),2) for k in set(pos)|set(op_pos)} if opponent else {},
             "opponent_weekly_rank":opponent.get("weekly_rank"),
             "opponent_season_record":opponent.get("season_record"),
-            "weekly_result_vs_allplay":"A win despite bottom-half scoring" if f["result"]=="WIN" and f["weekly_rank"]>5 else "A loss despite top-half scoring" if f["result"]=="LOSS" and f["weekly_rank"]<=5 else "Result agrees with scoring half",
+            "weekly_result_vs_allplay":("No head-to-head result" if f["result"] not in ("WIN","LOSS","TIE") else "A win despite bottom-half scoring" if f["result"]=="WIN" and f["weekly_rank"]>len(facts)/2 else "A loss despite top-half scoring" if f["result"]=="LOSS" and f["weekly_rank"]<=len(facts)/2 else "Result agrees with scoring half"),
             "award":awards.get(f["roster_id"],{}).get("award")
         }
     return facts
@@ -168,6 +168,21 @@ def grade(reviews,ids):
 def generate(week,facts):
     USAGE.clear()
     OUT.mkdir(exist_ok=True,parents=True)
+    playoff=any(f.get("report_mode")=="playoff" for f in facts)
+    bible=BIBLE
+    if playoff:
+        bible += """
+POSTSEASON SPECIAL: Write for DieNasty Playoff Mode. The fact sheet specifies exact bracket status,
+actual matchup or bye/no-matchup, and next opponent if resolved. Never infer an opponent, win, loss,
+margin, elimination, advancement, or bracket path for a bye/no-matchup. A bye score is only scoring
+comparison. Season record, season scoring and luck are frozen regular-season facts; not postseason totals.
+All-play compares only the scored_manager_count teams, not necessarily ten. Title-track elimination differs
+from consolation or placement matches. A loss in consolation does not imply championship elimination.
+If title-eliminated, the last paragraph may be a specific playful franchise obituary; do not imply real harm.
+For preview discuss counted position strengths and recent scores, not injury, projections or guarantees.
+Number of articles equals the supplied roster IDs. Ignore regular-season language requiring exactly ten
+if fewer teams have recorded scores. Always distinguish a scored roster from an actual head-to-head participant.
+"""
     facts=add_nfl_usage(enrich(facts,week),week)
     # A transient NFL download failure must not discard previously verified,
     # same-week usage when the underlying Sleeper facts are identical.
@@ -240,21 +255,21 @@ def generate(week,facts):
     if previous:
         plans=index({"plans":json.loads((resume/"plans.json").read_text())},"plans",ids)
     else:
-        plans=index(api("analyst",BIBLE+"\nYou are the research editor, not the writer. Identify the single most interesting, defensible angle for every manager. All ten must be distinct. No invented facts. Output {plans:[{roster_id,angle,evidence:[strings],what_not_to_claim,comic_premise}]} only.",{"week":week,"facts":facts,"previous_headlines":history},6500),"plans",ids)
+        plans=index(api("analyst",bible+"\nYou are the research editor, not the writer. Identify the single most interesting, defensible angle for every manager. Every supplied manager must be distinct. No invented facts. Output {plans:[{roster_id,angle,evidence:[strings],what_not_to_claim,comic_premise}]} only.",{"week":week,"facts":facts,"previous_headlines":history},6500),"plans",ids)
     save("plans.json",list(plans.values()))
     def write(group,feedback=None):
-        return index(api("rewrite" if feedback else "writer",BIBLE+"\nWrite finished sports columns, not a checklist. Use your individual story plan; feel free to improve its comedic premise. Keep all factual statements grounded in that manager's facts. In revisions, first REMOVE each flagged unsupported claim; replace it only with an exact value attributed to the correct player and statistic in that player's nfl_usage row, or use counted fantasy points instead. Never transfer another player's rushing, receiving or touchdown values. If an editor proposes new arithmetic not explicitly listed in the fact sheet, omit the numerical calculation rather than inventing or approximating it. Use only explicit numerical values in the fact sheet, including precomputed differences and complements. Do not infer frequency from aggregate schedule luck. Aim for 90 or higher with a clear football takeaway and an original, specific closing joke. Return only {managers:[{roster_id,headline,film_room,bigger_conspiracy,next_episode}]}.",{"facts":[by_id[i] for i in group],"plans":[plans[i] for i in group],"previous_headlines":history,"editor_feedback":feedback or []},9500),"managers",group)
+        return index(api("rewrite" if feedback else "writer",bible+"\nWrite finished sports columns, not a checklist. Use your individual story plan; feel free to improve its comedic premise. Keep all factual statements grounded in that manager's facts. In revisions, first REMOVE each flagged unsupported claim; replace it only with an exact value attributed to the correct player and statistic in that player's nfl_usage row, or use counted fantasy points instead. Never transfer another player's rushing, receiving or touchdown values. If an editor proposes new arithmetic not explicitly listed in the fact sheet, omit the numerical calculation rather than inventing or approximating it. Use only explicit numerical values in the fact sheet, including precomputed differences and complements. Do not infer frequency from aggregate schedule luck. Aim for 90 or higher with a clear football takeaway and an original, specific closing joke. Return only {managers:[{roster_id,headline,film_room,bigger_conspiracy,next_episode}]}.",{"facts":[by_id[i] for i in group],"plans":[plans[i] for i in group],"previous_headlines":history,"editor_feedback":feedback or []},9500),"managers",group)
     if previous:
         drafts=index(previous,"managers",ids)
     else:
-        groups=[ids[:5],ids[5:]]
+        groups=[ids[start:start+5] for start in range(0,len(ids),5)]
         with ThreadPoolExecutor(max_workers=2) as pool:
             batches=list(pool.map(write,groups))
         drafts={i:s for b in batches for i,s in b.items()}
     save("drafts.json",{"managers":list(drafts.values())})
     def review(stories,stage,targets=None):
         targets=ids if targets is None else targets
-        return grade(api(stage,BIBLE+"\nYou are the independent, skeptical editor-in-chief. Assess all supplied articles collectively for repetition and individually for facts. Verify every factual claim against the matching fact sheet, including opponent, player/position, point attribution, all-play, schedule luck and distinctions between fantasy and NFL data. Penalize unsupported causal claims and generic jokes. Do not give high scores just because prose is complete. Rubric: accuracy 0–25, analysis 0–25, humor 0–20, originality 0–15, specificity 0–15. Return {reviews:[{roster_id,scores:{accuracy,analysis,humor,originality,specificity},factual_errors:[strings],feedback:string}]}. Review and score only target_roster_ids; the other articles are context for originality and consistency.",{"facts":facts,"articles":[stories[i] for i in ids],"target_roster_ids":targets},7000),targets)
+        return grade(api(stage,bible+"\nYou are the independent, skeptical editor-in-chief. Assess all supplied articles collectively for repetition and individually for facts. Verify every factual claim against the matching fact sheet, including opponent, player/position, point attribution, all-play, schedule luck and distinctions between fantasy and NFL data. Penalize unsupported causal claims and generic jokes. Do not give high scores just because prose is complete. Rubric: accuracy 0–25, analysis 0–25, humor 0–20, originality 0–15, specificity 0–15. Return {reviews:[{roster_id,scores:{accuracy,analysis,humor,originality,specificity},factual_errors:[strings],feedback:string}]}. Review and score only target_roster_ids; the other articles are context for originality and consistency.",{"facts":facts,"articles":[stories[i] for i in ids],"target_roster_ids":targets},7000),targets)
     # Baseline assessment is separate from the candidate, using the same rubric.
     if previous and (resume/"baseline_review.json").is_file():
         save("baseline_review.json",json.loads((resume/"baseline_review.json").read_text()))

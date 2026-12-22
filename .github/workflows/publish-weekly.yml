@@ -6,6 +6,9 @@ on:
     paths:
       - '.github/workflows/publish-weekly.yml'
       - 'generate_weekly.py'
+      - 'playoff_report.py'
+      - 'validate_playoff.py'
+      - 'test_playoff_report.py'
       - 'validate_report.py'
       - 'build_nfl_reality.py'
       - 'ai_narratives.py'
@@ -71,7 +74,8 @@ jobs:
       - name: Validate generator syntax
         if: steps.schedule_gate.outputs.run == 'true'
         run: |
-          python -m py_compile generate_weekly.py writers_room.py production_writers_room.py build_nfl_reality.py supabase_nfl_fallback.py awardz_v2.py
+          python -m py_compile generate_weekly.py writers_room.py production_writers_room.py build_nfl_reality.py supabase_nfl_fallback.py awardz_v2.py playoff_report.py validate_playoff.py test_playoff_report.py
+          python -m unittest test_playoff_report.py
           python -c "from awardz_v2 import verify_art; assert verify_art(); print('All 40 DieNasty vector assets validated')"
       - name: Recover latest saved editorial checkpoint
         if: steps.schedule_gate.outputs.run == 'true'
@@ -141,6 +145,8 @@ jobs:
         run: |
           mkdir -p data/narratives
           git add index.html week-5.html data/awardz/ data/narratives/ data/nfl_week_2026_*.json data/report_status.json
+          if [[ -f regular-season.html ]]; then git add regular-season.html; fi
+          if [[ -d data/playoff ]]; then git add data/playoff/; fi
           if git diff --cached --quiet; then
             echo "No content change"
             exit 0

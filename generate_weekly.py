@@ -35,6 +35,11 @@ def build():
     users = api("/league/" + LEAGUE_ID + "/users")
     rosters = api("/league/" + LEAGUE_ID + "/rosters")
     state = api("/state/nfl")
+    # Postseason uses verified bracket lineage instead of a five-match regular-season slate.
+    playoff_start = int(league.get("settings", {}).get("playoff_week_start") or 99)
+    if int(state.get("week", 1)) > playoff_start or league.get("status") == "complete":
+        from playoff_report import build as build_playoffs
+        return build_playoffs(api, league, users, rosters, state)
     # NFL state advances week after games; current NFL week may still be in progress.
     max_week = min(18, int(state.get("week", 1)))
     names = {u["user_id"]: u.get("metadata", {}).get("team_name") or u.get("display_name") or "Unknown" for u in users}
