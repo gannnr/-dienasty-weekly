@@ -1,5 +1,6 @@
 """Regression tests for actual DieNasty Week 15 playoff format and later rounds."""
 import unittest
+from playoff_theme import bracket_lanes
 from playoff_report import resolve_brackets, actual_pairs, team_state, regular_summary, award_facts, make_facts, score
 
 IDS=set(range(1,11))
@@ -66,4 +67,23 @@ class PlayoffTests(unittest.TestCase):
     def test_unresolved_tie_not_published(self):
         h=history();h[15]=dict(W15);h[15][10]=row(10,177.23,1)
         with self.assertRaises(ValueError):resolve_brackets(RAW,h,15,15,IDS)
+    def test_championship_tree_keeps_the_earned_byes_and_true_feeds(self):
+        for latest in (15,16,17):
+            bracket=resolve_brackets(RAW,history(),15,latest,IDS)
+            nodes=[n for n in bracket if n["kind"]=="championship" and n["placement"] in (None,1)]
+            total,lanes=bracket_lanes(nodes)
+            self.assertEqual(total,4)
+            self.assertEqual([(e.get("bye"),e.get("node",{}).get("id"),e["lo"],e["target"]) for e in lanes[15]],[(6,None,0,3),(None,1,1,3),(1,None,2,4),(None,2,3,4)])
+            self.assertEqual([(e["node"]["id"],e["lo"],e["span"],e["target"]) for e in lanes[16]],[(3,0,2,6),(4,2,2,6)])
+            self.assertEqual(lanes[17][0]["node"]["id"],6)
+    def test_toilet_tree_only_uses_actual_matches(self):
+        bracket=resolve_brackets(RAW,history(),15,15,IDS)
+        nodes=[n for n in bracket if n["kind"]=="toilet" and n["placement"] in (None,1)]
+        total,lanes=bracket_lanes(nodes)
+        self.assertEqual(total,2)
+        self.assertEqual([(e["node"]["id"],e["target"]) for e in lanes[15]],[(1,3),(2,3)])
+        self.assertTrue(all("bye" not in e for lane in lanes.values() for e in lane))
+        nodes=[dict(n) for n in nodes]
+        nodes[-1]["a_from"]="Winner of match 999"
+        self.assertIsNone(bracket_lanes(nodes))
 if __name__=="__main__":unittest.main()
