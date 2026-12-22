@@ -1,0 +1,5358 @@
+{
+  "version": "playoff-mode-1.0",
+  "season": 2026,
+  "week": 15,
+  "start": 15,
+  "end": 17,
+  "teams": {
+    "1": "StinkyButt69",
+    "2": "The Chavenators",
+    "3": "Connecticut Cheddarwurst",
+    "4": "Wes Mantooth",
+    "5": "4whoresman",
+    "6": "Lamar hit it, Cam came  ",
+    "7": "Krispy Kremepie",
+    "8": "docjoff",
+    "9": "bingbongtinydong",
+    "10": "The fighting greeks "
+  },
+  "regular": {
+    "1": {
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "points": 2497.28,
+      "expected": 10.78,
+      "luck": -1.78,
+      "regular_rank": 2
+    },
+    "2": {
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "points": 2355.01,
+      "expected": 9.33,
+      "luck": -0.33,
+      "regular_rank": 3
+    },
+    "3": {
+      "wins": 3,
+      "losses": 11,
+      "ties": 0,
+      "points": 1896.12,
+      "expected": 3.22,
+      "luck": -0.22,
+      "regular_rank": 10
+    },
+    "4": {
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "points": 2077.25,
+      "expected": 4.89,
+      "luck": 1.11,
+      "regular_rank": 8
+    },
+    "5": {
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "points": 2276.95,
+      "expected": 8.0,
+      "luck": 1.0,
+      "regular_rank": 4
+    },
+    "6": {
+      "wins": 11,
+      "losses": 3,
+      "ties": 0,
+      "points": 2234.13,
+      "expected": 7.78,
+      "luck": 3.22,
+      "regular_rank": 1
+    },
+    "7": {
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "points": 2189.62,
+      "expected": 6.33,
+      "luck": -0.33,
+      "regular_rank": 7
+    },
+    "8": {
+      "wins": 4,
+      "losses": 10,
+      "ties": 0,
+      "points": 1887.36,
+      "expected": 3.22,
+      "luck": 0.78,
+      "regular_rank": 9
+    },
+    "9": {
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "points": 2269.19,
+      "expected": 8.11,
+      "luck": -2.11,
+      "regular_rank": 6
+    },
+    "10": {
+      "wins": 7,
+      "losses": 7,
+      "ties": 0,
+      "points": 2299.88,
+      "expected": 8.33,
+      "luck": -1.33,
+      "regular_rank": 5
+    }
+  },
+  "bracket": [
+    {
+      "kind": "championship",
+      "id": 1,
+      "round": 1,
+      "week": 15,
+      "placement": null,
+      "a": 5,
+      "b": 10,
+      "a_from": null,
+      "b_from": null,
+      "winner": 5,
+      "loser": 10,
+      "a_score": 177.23,
+      "b_score": 155.68
+    },
+    {
+      "kind": "championship",
+      "id": 2,
+      "round": 1,
+      "week": 15,
+      "placement": null,
+      "a": 9,
+      "b": 2,
+      "a_from": null,
+      "b_from": null,
+      "winner": 9,
+      "loser": 2,
+      "a_score": 233.57,
+      "b_score": 169.49
+    },
+    {
+      "kind": "championship",
+      "id": 3,
+      "round": 2,
+      "week": 16,
+      "placement": null,
+      "a": 6,
+      "b": 5,
+      "a_from": null,
+      "b_from": "Winner of match 1",
+      "winner": null,
+      "loser": null,
+      "a_score": null,
+      "b_score": null
+    },
+    {
+      "kind": "championship",
+      "id": 4,
+      "round": 2,
+      "week": 16,
+      "placement": null,
+      "a": 1,
+      "b": 9,
+      "a_from": null,
+      "b_from": "Winner of match 2",
+      "winner": null,
+      "loser": null,
+      "a_score": null,
+      "b_score": null
+    },
+    {
+      "kind": "championship",
+      "id": 5,
+      "round": 2,
+      "week": 16,
+      "placement": 5,
+      "a": 10,
+      "b": 2,
+      "a_from": "Loser of match 1",
+      "b_from": "Loser of match 2",
+      "winner": null,
+      "loser": null,
+      "a_score": null,
+      "b_score": null
+    },
+    {
+      "kind": "championship",
+      "id": 6,
+      "round": 3,
+      "week": 17,
+      "placement": 1,
+      "a": null,
+      "b": null,
+      "a_from": "Winner of match 3",
+      "b_from": "Winner of match 4",
+      "winner": null,
+      "loser": null,
+      "a_score": null,
+      "b_score": null
+    },
+    {
+      "kind": "championship",
+      "id": 7,
+      "round": 3,
+      "week": 17,
+      "placement": 3,
+      "a": null,
+      "b": null,
+      "a_from": "Loser of match 3",
+      "b_from": "Loser of match 4",
+      "winner": null,
+      "loser": null,
+      "a_score": null,
+      "b_score": null
+    },
+    {
+      "kind": "toilet",
+      "id": 1,
+      "round": 1,
+      "week": 15,
+      "placement": null,
+      "a": 3,
+      "b": 7,
+      "a_from": null,
+      "b_from": null,
+      "winner": 7,
+      "loser": 3,
+      "a_score": 137.2,
+      "b_score": 184.84
+    },
+    {
+      "kind": "toilet",
+      "id": 2,
+      "round": 1,
+      "week": 15,
+      "placement": null,
+      "a": 8,
+      "b": 4,
+      "a_from": null,
+      "b_from": null,
+      "winner": 4,
+      "loser": 8,
+      "a_score": 110.84,
+      "b_score": 175.33
+    },
+    {
+      "kind": "toilet",
+      "id": 3,
+      "round": 2,
+      "week": 16,
+      "placement": 1,
+      "a": 7,
+      "b": 4,
+      "a_from": "Winner of match 1",
+      "b_from": "Winner of match 2",
+      "winner": null,
+      "loser": null,
+      "a_score": null,
+      "b_score": null
+    },
+    {
+      "kind": "toilet",
+      "id": 4,
+      "round": 2,
+      "week": 16,
+      "placement": 3,
+      "a": 3,
+      "b": 8,
+      "a_from": "Loser of match 1",
+      "b_from": "Loser of match 2",
+      "winner": null,
+      "loser": null,
+      "a_score": null,
+      "b_score": null
+    }
+  ],
+  "facts": [
+    {
+      "roster_id": 9,
+      "manager": "bingbongtinydong",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "The Chavenators",
+      "weekly_points": 233.57,
+      "opponent_points": 169.49,
+      "weekly_rank": 1,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 9,
+      "weekly_allplay_losses": 0,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2269.19,
+      "season_points_rank": 5,
+      "scoring_deserved_wins": 8.11,
+      "actual_wins": 6,
+      "schedule_luck_wins": -2.11,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 158.08
+        },
+        {
+          "week": 14,
+          "points": 159.36
+        },
+        {
+          "week": 15,
+          "points": 233.57
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "points": 39.29
+          },
+          {
+            "name": "Brock Purdy",
+            "position": "QB",
+            "points": 38.33
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "points": 34.85
+          },
+          {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "points": 21.3
+          },
+          {
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "points": 20.95
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "points": 39.29
+          },
+          {
+            "name": "Brock Purdy",
+            "position": "QB",
+            "points": 38.33
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "points": 34.85
+          },
+          {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "points": 21.3
+          },
+          {
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "points": 20.95
+          },
+          {
+            "name": "Chris Olave",
+            "position": "WR",
+            "points": 20.65
+          },
+          {
+            "name": "Braelon Allen",
+            "position": "RB",
+            "points": 19.85
+          },
+          {
+            "name": "Luther Burden III",
+            "position": "WR",
+            "points": 19.7
+          },
+          {
+            "name": "Harold Fannin Jr.",
+            "position": "TE",
+            "points": 18.65
+          }
+        ],
+        "position_points": {
+          "QB": 77.62,
+          "WR": 75.2,
+          "RB": 62.1,
+          "TE": 18.65
+        },
+        "top_three_share_pct": 48.2
+      },
+      "weekly_matchup_margin": 64.08,
+      "postseason": {
+        "status": "Advanced",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "Championship semifinal",
+        "next_opponent": "StinkyButt69"
+      }
+    },
+    {
+      "roster_id": 7,
+      "manager": "Krispy Kremepie",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "Connecticut Cheddarwurst",
+      "weekly_points": 184.84,
+      "opponent_points": 137.2,
+      "weekly_rank": 2,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 8,
+      "weekly_allplay_losses": 1,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2189.62,
+      "season_points_rank": 7,
+      "scoring_deserved_wins": 6.33,
+      "actual_wins": 6,
+      "schedule_luck_wins": -0.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 143.3
+        },
+        {
+          "week": 14,
+          "points": 215.98
+        },
+        {
+          "week": 15,
+          "points": 184.84
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Joe Milton",
+            "position": "QB",
+            "points": 31.8
+          },
+          {
+            "name": "Justin Herbert",
+            "position": "QB",
+            "points": 27.69
+          },
+          {
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "points": 27.25
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "points": 20.1
+          },
+          {
+            "name": "Brock Bowers",
+            "position": "TE",
+            "points": 19.75
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Joe Milton",
+            "position": "QB",
+            "points": 31.8
+          },
+          {
+            "name": "Justin Herbert",
+            "position": "QB",
+            "points": 27.69
+          },
+          {
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "points": 27.25
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "points": 20.1
+          },
+          {
+            "name": "Brock Bowers",
+            "position": "TE",
+            "points": 19.75
+          },
+          {
+            "name": "Justin Jefferson",
+            "position": "WR",
+            "points": 17.4
+          },
+          {
+            "name": "Garrett Wilson",
+            "position": "WR",
+            "points": 16.7
+          },
+          {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "points": 12.65
+          },
+          {
+            "name": "Justice Hill",
+            "position": "RB",
+            "points": 11.5
+          }
+        ],
+        "position_points": {
+          "QB": 59.49,
+          "RB": 51.4,
+          "WR": 54.2,
+          "TE": 19.75
+        },
+        "top_three_share_pct": 46.9
+      },
+      "weekly_matchup_margin": 47.64,
+      "postseason": {
+        "status": "Toilet Bowl win",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Toilet Bowl final",
+        "next_opponent": "Wes Mantooth"
+      }
+    },
+    {
+      "roster_id": 5,
+      "manager": "4whoresman",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "The fighting greeks ",
+      "weekly_points": 177.23,
+      "opponent_points": 155.68,
+      "weekly_rank": 3,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 7,
+      "weekly_allplay_losses": 2,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2276.95,
+      "season_points_rank": 4,
+      "scoring_deserved_wins": 8.0,
+      "actual_wins": 9,
+      "schedule_luck_wins": 1.0,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 171.05
+        },
+        {
+          "week": 14,
+          "points": 139.39
+        },
+        {
+          "week": 15,
+          "points": 177.23
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "points": 28.45
+          },
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "points": 28.28
+          },
+          {
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "points": 25.75
+          },
+          {
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "points": 22.0
+          },
+          {
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "points": 18.9
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "points": 28.45
+          },
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "points": 28.28
+          },
+          {
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "points": 25.75
+          },
+          {
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "points": 22.0
+          },
+          {
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "points": 18.9
+          },
+          {
+            "name": "Jonah Coleman",
+            "position": "RB",
+            "points": 17.2
+          },
+          {
+            "name": "James Cook III",
+            "position": "RB",
+            "points": 13.5
+          },
+          {
+            "name": "Derrick Henry",
+            "position": "RB",
+            "points": 12.65
+          },
+          {
+            "name": "Tyler Warren",
+            "position": "TE",
+            "points": 10.5
+          }
+        ],
+        "position_points": {
+          "RB": 71.8,
+          "QB": 50.28,
+          "WR": 44.65,
+          "TE": 10.5
+        },
+        "top_three_share_pct": 46.5
+      },
+      "weekly_matchup_margin": 21.55,
+      "postseason": {
+        "status": "Advanced",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "Championship semifinal",
+        "next_opponent": "Lamar hit it, Cam came  "
+      }
+    },
+    {
+      "roster_id": 4,
+      "manager": "Wes Mantooth",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "docjoff",
+      "weekly_points": 175.33,
+      "opponent_points": 110.84,
+      "weekly_rank": 4,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 6,
+      "weekly_allplay_losses": 3,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2077.25,
+      "season_points_rank": 8,
+      "scoring_deserved_wins": 4.89,
+      "actual_wins": 6,
+      "schedule_luck_wins": 1.11,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 155.6
+        },
+        {
+          "week": 14,
+          "points": 184.3
+        },
+        {
+          "week": 15,
+          "points": 175.33
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Josh Allen",
+            "position": "QB",
+            "points": 40.04
+          },
+          {
+            "name": "Bo Nix",
+            "position": "QB",
+            "points": 30.54
+          },
+          {
+            "name": "DJ Moore",
+            "position": "WR",
+            "points": 29.8
+          },
+          {
+            "name": "Pat Bryant",
+            "position": "WR",
+            "points": 19.65
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "points": 16.2
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Josh Allen",
+            "position": "QB",
+            "points": 40.04
+          },
+          {
+            "name": "Bo Nix",
+            "position": "QB",
+            "points": 30.54
+          },
+          {
+            "name": "DJ Moore",
+            "position": "WR",
+            "points": 29.8
+          },
+          {
+            "name": "Pat Bryant",
+            "position": "WR",
+            "points": 19.65
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "points": 16.2
+          },
+          {
+            "name": "Mason Taylor",
+            "position": "TE",
+            "points": 12.95
+          },
+          {
+            "name": "RJ Harvey",
+            "position": "RB",
+            "points": 10.2
+          },
+          {
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "points": 8.35
+          },
+          {
+            "name": "Omarion Hampton",
+            "position": "RB",
+            "points": 7.6
+          }
+        ],
+        "position_points": {
+          "QB": 70.58,
+          "WR": 49.45,
+          "TE": 29.15,
+          "RB": 26.15
+        },
+        "top_three_share_pct": 57.3
+      },
+      "weekly_matchup_margin": 64.49,
+      "postseason": {
+        "status": "Toilet Bowl win",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Toilet Bowl final",
+        "next_opponent": "Krispy Kremepie"
+      }
+    },
+    {
+      "roster_id": 2,
+      "manager": "The Chavenators",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "bingbongtinydong",
+      "weekly_points": 169.49,
+      "opponent_points": 233.57,
+      "weekly_rank": 5,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 5,
+      "weekly_allplay_losses": 4,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2355.01,
+      "season_points_rank": 2,
+      "scoring_deserved_wins": 9.33,
+      "actual_wins": 9,
+      "schedule_luck_wins": -0.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 148.74
+        },
+        {
+          "week": 14,
+          "points": 129.6
+        },
+        {
+          "week": 15,
+          "points": 169.49
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Dak Prescott",
+            "position": "QB",
+            "points": 30.29
+          },
+          {
+            "name": "Kenneth Walker III",
+            "position": "RB",
+            "points": 26.55
+          },
+          {
+            "name": "Blake Corum",
+            "position": "RB",
+            "points": 24.9
+          },
+          {
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "points": 21.5
+          },
+          {
+            "name": "Rome Odunze",
+            "position": "WR",
+            "points": 15.95
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Dak Prescott",
+            "position": "QB",
+            "points": 30.29
+          },
+          {
+            "name": "Kenneth Walker III",
+            "position": "RB",
+            "points": 26.55
+          },
+          {
+            "name": "Blake Corum",
+            "position": "RB",
+            "points": 24.9
+          },
+          {
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "points": 21.5
+          },
+          {
+            "name": "Rome Odunze",
+            "position": "WR",
+            "points": 15.95
+          },
+          {
+            "name": "D'Andre Swift",
+            "position": "RB",
+            "points": 15.5
+          },
+          {
+            "name": "Marvin Harrison Jr.",
+            "position": "WR",
+            "points": 14.8
+          },
+          {
+            "name": "George Pickens",
+            "position": "WR",
+            "points": 12.75
+          },
+          {
+            "name": "AJ Barner",
+            "position": "TE",
+            "points": 7.25
+          }
+        ],
+        "position_points": {
+          "QB": 30.29,
+          "RB": 88.45,
+          "WR": 43.5,
+          "TE": 7.25
+        },
+        "top_three_share_pct": 48.2
+      },
+      "weekly_matchup_margin": -64.08,
+      "postseason": {
+        "status": "Eliminated from title race",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "5th place",
+        "next_opponent": "The fighting greeks "
+      }
+    },
+    {
+      "roster_id": 6,
+      "manager": "Lamar hit it, Cam came  ",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "BYE",
+      "opponent": null,
+      "weekly_points": 166.06,
+      "opponent_points": null,
+      "weekly_rank": 6,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 4,
+      "weekly_allplay_losses": 5,
+      "weekly_allplay_ties": 0,
+      "season_record": "11-3",
+      "season_total_points": 2234.13,
+      "season_points_rank": 6,
+      "scoring_deserved_wins": 7.78,
+      "actual_wins": 11,
+      "schedule_luck_wins": 3.22,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 121.45
+        },
+        {
+          "week": 14,
+          "points": 180.77
+        },
+        {
+          "week": 15,
+          "points": 166.06
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Bryce Young",
+            "position": "QB",
+            "points": 47.25
+          },
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "points": 33.46
+          },
+          {
+            "name": "Tony Pollard",
+            "position": "RB",
+            "points": 19.3
+          },
+          {
+            "name": "Kyren Williams",
+            "position": "RB",
+            "points": 13.15
+          },
+          {
+            "name": "George Kittle",
+            "position": "TE",
+            "points": 12.8
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Bryce Young",
+            "position": "QB",
+            "points": 47.25
+          },
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "points": 33.46
+          },
+          {
+            "name": "Tony Pollard",
+            "position": "RB",
+            "points": 19.3
+          },
+          {
+            "name": "Kyren Williams",
+            "position": "RB",
+            "points": 13.15
+          },
+          {
+            "name": "George Kittle",
+            "position": "TE",
+            "points": 12.8
+          },
+          {
+            "name": "Chase Brown",
+            "position": "RB",
+            "points": 10.6
+          },
+          {
+            "name": "Tank Dell",
+            "position": "WR",
+            "points": 10.55
+          },
+          {
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "points": 9.65
+          },
+          {
+            "name": "Ja'Kobi Lane",
+            "position": "WR",
+            "points": 9.3
+          }
+        ],
+        "position_points": {
+          "QB": 80.71,
+          "RB": 43.05,
+          "TE": 12.8,
+          "WR": 29.5
+        },
+        "top_three_share_pct": 60.2
+      },
+      "weekly_matchup_margin": null,
+      "postseason": {
+        "status": "First-round bye",
+        "round": 1,
+        "match_label": null,
+        "next_match": "Championship semifinal",
+        "next_opponent": "4whoresman"
+      }
+    },
+    {
+      "roster_id": 10,
+      "manager": "The fighting greeks ",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "4whoresman",
+      "weekly_points": 155.68,
+      "opponent_points": 177.23,
+      "weekly_rank": 7,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 3,
+      "weekly_allplay_losses": 6,
+      "weekly_allplay_ties": 0,
+      "season_record": "7-7",
+      "season_total_points": 2299.88,
+      "season_points_rank": 3,
+      "scoring_deserved_wins": 8.33,
+      "actual_wins": 7,
+      "schedule_luck_wins": -1.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 150.61
+        },
+        {
+          "week": 14,
+          "points": 190.89
+        },
+        {
+          "week": 15,
+          "points": 155.68
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Jordan Love",
+            "position": "QB",
+            "points": 32.05
+          },
+          {
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "points": 31.45
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "points": 17.78
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "points": 17.25
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "points": 16.25
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Jordan Love",
+            "position": "QB",
+            "points": 32.05
+          },
+          {
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "points": 31.45
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "points": 17.78
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "points": 17.25
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "points": 16.25
+          },
+          {
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "points": 13.7
+          },
+          {
+            "name": "Travis Kelce",
+            "position": "TE",
+            "points": 9.95
+          },
+          {
+            "name": "Germie Bernard",
+            "position": "WR",
+            "points": 9.1
+          },
+          {
+            "name": "Pat Freiermuth",
+            "position": "TE",
+            "points": 8.15
+          }
+        ],
+        "position_points": {
+          "QB": 49.83,
+          "RB": 48.7,
+          "WR": 25.35,
+          "TE": 31.8
+        },
+        "top_three_share_pct": 52.2
+      },
+      "weekly_matchup_margin": -21.55,
+      "postseason": {
+        "status": "Eliminated from title race",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "5th place",
+        "next_opponent": "The Chavenators"
+      }
+    },
+    {
+      "roster_id": 1,
+      "manager": "StinkyButt69",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "BYE",
+      "opponent": null,
+      "weekly_points": 146.29,
+      "opponent_points": null,
+      "weekly_rank": 8,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 2,
+      "weekly_allplay_losses": 7,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2497.28,
+      "season_points_rank": 1,
+      "scoring_deserved_wins": 10.78,
+      "actual_wins": 9,
+      "schedule_luck_wins": -1.78,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 175.14
+        },
+        {
+          "week": 14,
+          "points": 175.25
+        },
+        {
+          "week": 15,
+          "points": 146.29
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Cam Ward",
+            "position": "QB",
+            "points": 24.01
+          },
+          {
+            "name": "Joe Burrow",
+            "position": "QB",
+            "points": 23.93
+          },
+          {
+            "name": "Jordan Addison",
+            "position": "WR",
+            "points": 21.85
+          },
+          {
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "points": 17.5
+          },
+          {
+            "name": "Christian Watson",
+            "position": "WR",
+            "points": 16.1
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Cam Ward",
+            "position": "QB",
+            "points": 24.01
+          },
+          {
+            "name": "Joe Burrow",
+            "position": "QB",
+            "points": 23.93
+          },
+          {
+            "name": "Jordan Addison",
+            "position": "WR",
+            "points": 21.85
+          },
+          {
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "points": 17.5
+          },
+          {
+            "name": "Christian Watson",
+            "position": "WR",
+            "points": 16.1
+          },
+          {
+            "name": "Gunnar Helm",
+            "position": "TE",
+            "points": 14.6
+          },
+          {
+            "name": "Bhayshul Tuten",
+            "position": "RB",
+            "points": 13.65
+          },
+          {
+            "name": "Dylan Sampson",
+            "position": "RB",
+            "points": 7.7
+          },
+          {
+            "name": "Ryan Flournoy",
+            "position": "WR",
+            "points": 6.95
+          }
+        ],
+        "position_points": {
+          "QB": 47.94,
+          "WR": 62.4,
+          "TE": 14.6,
+          "RB": 21.35
+        },
+        "top_three_share_pct": 47.7
+      },
+      "weekly_matchup_margin": null,
+      "postseason": {
+        "status": "First-round bye",
+        "round": 1,
+        "match_label": null,
+        "next_match": "Championship semifinal",
+        "next_opponent": "bingbongtinydong"
+      }
+    },
+    {
+      "roster_id": 3,
+      "manager": "Connecticut Cheddarwurst",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "Krispy Kremepie",
+      "weekly_points": 137.2,
+      "opponent_points": 184.84,
+      "weekly_rank": 9,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 1,
+      "weekly_allplay_losses": 8,
+      "weekly_allplay_ties": 0,
+      "season_record": "3-11",
+      "season_total_points": 1896.12,
+      "season_points_rank": 9,
+      "scoring_deserved_wins": 3.22,
+      "actual_wins": 3,
+      "schedule_luck_wins": -0.22,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 148.05
+        },
+        {
+          "week": 14,
+          "points": 108.77
+        },
+        {
+          "week": 15,
+          "points": 137.2
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "points": 26.85
+          },
+          {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "points": 23.9
+          },
+          {
+            "name": "Mike Evans",
+            "position": "WR",
+            "points": 16.35
+          },
+          {
+            "name": "Cooper Kupp",
+            "position": "WR",
+            "points": 15.1
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 13.65
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "points": 26.85
+          },
+          {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "points": 23.9
+          },
+          {
+            "name": "Mike Evans",
+            "position": "WR",
+            "points": 16.35
+          },
+          {
+            "name": "Cooper Kupp",
+            "position": "WR",
+            "points": 15.1
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 13.65
+          },
+          {
+            "name": "Jameson Williams",
+            "position": "WR",
+            "points": 12.3
+          },
+          {
+            "name": "Trey McBride",
+            "position": "TE",
+            "points": 11.6
+          },
+          {
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "points": 11.15
+          },
+          {
+            "name": "Brian Robinson Jr.",
+            "position": "RB",
+            "points": 6.3
+          }
+        ],
+        "position_points": {
+          "WR": 81.75,
+          "QB": 23.9,
+          "RB": 19.95,
+          "TE": 11.6
+        },
+        "top_three_share_pct": 48.9
+      },
+      "weekly_matchup_margin": -47.64,
+      "postseason": {
+        "status": "Toilet Bowl loss",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Consolation placement",
+        "next_opponent": "docjoff"
+      }
+    },
+    {
+      "roster_id": 8,
+      "manager": "docjoff",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "Wes Mantooth",
+      "weekly_points": 110.84,
+      "opponent_points": 175.33,
+      "weekly_rank": 10,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 0,
+      "weekly_allplay_losses": 9,
+      "weekly_allplay_ties": 0,
+      "season_record": "4-10",
+      "season_total_points": 1887.36,
+      "season_points_rank": 10,
+      "scoring_deserved_wins": 3.22,
+      "actual_wins": 4,
+      "schedule_luck_wins": 0.78,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 117.16
+        },
+        {
+          "week": 14,
+          "points": 115.21
+        },
+        {
+          "week": 15,
+          "points": 110.84
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Malik Nabers",
+            "position": "WR",
+            "points": 19.9
+          },
+          {
+            "name": "Carson Beck",
+            "position": "QB",
+            "points": 18.54
+          },
+          {
+            "name": "Konata Mumpfield",
+            "position": "WR",
+            "points": 15.4
+          },
+          {
+            "name": "Hunter Henry",
+            "position": "TE",
+            "points": 13.75
+          },
+          {
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "points": 10.75
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Malik Nabers",
+            "position": "WR",
+            "points": 19.9
+          },
+          {
+            "name": "Carson Beck",
+            "position": "QB",
+            "points": 18.54
+          },
+          {
+            "name": "Konata Mumpfield",
+            "position": "WR",
+            "points": 15.4
+          },
+          {
+            "name": "Hunter Henry",
+            "position": "TE",
+            "points": 13.75
+          },
+          {
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "points": 10.75
+          },
+          {
+            "name": "Keon Coleman",
+            "position": "WR",
+            "points": 10.55
+          },
+          {
+            "name": "Makai Lemon",
+            "position": "WR",
+            "points": 9.4
+          },
+          {
+            "name": "Adonai Mitchell",
+            "position": "WR",
+            "points": 6.4
+          },
+          {
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "points": 6.15
+          }
+        ],
+        "position_points": {
+          "WR": 61.65,
+          "QB": 18.54,
+          "TE": 13.75,
+          "RB": 16.9
+        },
+        "top_three_share_pct": 48.6
+      },
+      "weekly_matchup_margin": -64.49,
+      "postseason": {
+        "status": "Toilet Bowl loss",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Consolation placement",
+        "next_opponent": "Connecticut Cheddarwurst"
+      }
+    }
+  ],
+  "estimates": {
+    "1": 171.97,
+    "2": 158.75,
+    "3": 133.39,
+    "4": 160.06,
+    "5": 162.6,
+    "6": 157.84,
+    "7": 168.89,
+    "8": 124.61,
+    "9": 172.88,
+    "10": 165.0
+  },
+  "award_facts": [
+    {
+      "roster_id": 8,
+      "manager": "docjoff",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "Wes Mantooth",
+      "weekly_points": 110.84,
+      "opponent_points": 175.33,
+      "weekly_rank": 10,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 0,
+      "weekly_allplay_losses": 9,
+      "weekly_allplay_ties": 0,
+      "season_record": "4-10",
+      "season_total_points": 1887.36,
+      "season_points_rank": 10,
+      "scoring_deserved_wins": 3.22,
+      "actual_wins": 4,
+      "schedule_luck_wins": 0.78,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 117.16
+        },
+        {
+          "week": 14,
+          "points": 115.21
+        },
+        {
+          "week": 15,
+          "points": 110.84
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Malik Nabers",
+            "position": "WR",
+            "points": 19.9
+          },
+          {
+            "name": "Carson Beck",
+            "position": "QB",
+            "points": 18.54
+          },
+          {
+            "name": "Konata Mumpfield",
+            "position": "WR",
+            "points": 15.4
+          },
+          {
+            "name": "Hunter Henry",
+            "position": "TE",
+            "points": 13.75
+          },
+          {
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "points": 10.75
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Malik Nabers",
+            "position": "WR",
+            "points": 19.9
+          },
+          {
+            "name": "Carson Beck",
+            "position": "QB",
+            "points": 18.54
+          },
+          {
+            "name": "Konata Mumpfield",
+            "position": "WR",
+            "points": 15.4
+          },
+          {
+            "name": "Hunter Henry",
+            "position": "TE",
+            "points": 13.75
+          },
+          {
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "points": 10.75
+          },
+          {
+            "name": "Keon Coleman",
+            "position": "WR",
+            "points": 10.55
+          },
+          {
+            "name": "Makai Lemon",
+            "position": "WR",
+            "points": 9.4
+          },
+          {
+            "name": "Adonai Mitchell",
+            "position": "WR",
+            "points": 6.4
+          },
+          {
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "points": 6.15
+          }
+        ],
+        "position_points": {
+          "WR": 61.65,
+          "QB": 18.54,
+          "TE": 13.75,
+          "RB": 16.9
+        },
+        "top_three_share_pct": 48.6
+      },
+      "weekly_matchup_margin": -64.49,
+      "postseason": {
+        "status": "Toilet Bowl loss",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Consolation placement",
+        "next_opponent": "Connecticut Cheddarwurst"
+      },
+      "name": "docjoff",
+      "award_id": "brick",
+      "award": "Brick Squad",
+      "criterion": "Low combined points from top three counted players",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 10,
+      "required_receipts": [
+        {
+          "label": "Top three",
+          "value": "53.84"
+        },
+        {
+          "label": "Week points",
+          "value": "110.84"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#10"
+        }
+      ]
+    },
+    {
+      "roster_id": 3,
+      "manager": "Connecticut Cheddarwurst",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "Krispy Kremepie",
+      "weekly_points": 137.2,
+      "opponent_points": 184.84,
+      "weekly_rank": 9,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 1,
+      "weekly_allplay_losses": 8,
+      "weekly_allplay_ties": 0,
+      "season_record": "3-11",
+      "season_total_points": 1896.12,
+      "season_points_rank": 9,
+      "scoring_deserved_wins": 3.22,
+      "actual_wins": 3,
+      "schedule_luck_wins": -0.22,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 148.05
+        },
+        {
+          "week": 14,
+          "points": 108.77
+        },
+        {
+          "week": 15,
+          "points": 137.2
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "points": 26.85
+          },
+          {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "points": 23.9
+          },
+          {
+            "name": "Mike Evans",
+            "position": "WR",
+            "points": 16.35
+          },
+          {
+            "name": "Cooper Kupp",
+            "position": "WR",
+            "points": 15.1
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 13.65
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "points": 26.85
+          },
+          {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "points": 23.9
+          },
+          {
+            "name": "Mike Evans",
+            "position": "WR",
+            "points": 16.35
+          },
+          {
+            "name": "Cooper Kupp",
+            "position": "WR",
+            "points": 15.1
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 13.65
+          },
+          {
+            "name": "Jameson Williams",
+            "position": "WR",
+            "points": 12.3
+          },
+          {
+            "name": "Trey McBride",
+            "position": "TE",
+            "points": 11.6
+          },
+          {
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "points": 11.15
+          },
+          {
+            "name": "Brian Robinson Jr.",
+            "position": "RB",
+            "points": 6.3
+          }
+        ],
+        "position_points": {
+          "WR": 81.75,
+          "QB": 23.9,
+          "RB": 19.95,
+          "TE": 11.6
+        },
+        "top_three_share_pct": 48.9
+      },
+      "weekly_matchup_margin": -47.64,
+      "postseason": {
+        "status": "Toilet Bowl loss",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Consolation placement",
+        "next_opponent": "docjoff"
+      },
+      "name": "Connecticut Cheddarwurst",
+      "award_id": "stinker",
+      "award": "Postseason Stinker",
+      "criterion": "Low weekly score",
+      "criterion_rank_among_eligible": 2,
+      "eligible_managers": 10,
+      "required_receipts": [
+        {
+          "label": "Week points",
+          "value": "137.20"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#9"
+        },
+        {
+          "label": "Regular-season points",
+          "value": "1,896.12"
+        }
+      ]
+    },
+    {
+      "roster_id": 1,
+      "manager": "StinkyButt69",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "BYE",
+      "opponent": null,
+      "weekly_points": 146.29,
+      "opponent_points": null,
+      "weekly_rank": 8,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 2,
+      "weekly_allplay_losses": 7,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2497.28,
+      "season_points_rank": 1,
+      "scoring_deserved_wins": 10.78,
+      "actual_wins": 9,
+      "schedule_luck_wins": -1.78,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 175.14
+        },
+        {
+          "week": 14,
+          "points": 175.25
+        },
+        {
+          "week": 15,
+          "points": 146.29
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Cam Ward",
+            "position": "QB",
+            "points": 24.01
+          },
+          {
+            "name": "Joe Burrow",
+            "position": "QB",
+            "points": 23.93
+          },
+          {
+            "name": "Jordan Addison",
+            "position": "WR",
+            "points": 21.85
+          },
+          {
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "points": 17.5
+          },
+          {
+            "name": "Christian Watson",
+            "position": "WR",
+            "points": 16.1
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Cam Ward",
+            "position": "QB",
+            "points": 24.01
+          },
+          {
+            "name": "Joe Burrow",
+            "position": "QB",
+            "points": 23.93
+          },
+          {
+            "name": "Jordan Addison",
+            "position": "WR",
+            "points": 21.85
+          },
+          {
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "points": 17.5
+          },
+          {
+            "name": "Christian Watson",
+            "position": "WR",
+            "points": 16.1
+          },
+          {
+            "name": "Gunnar Helm",
+            "position": "TE",
+            "points": 14.6
+          },
+          {
+            "name": "Bhayshul Tuten",
+            "position": "RB",
+            "points": 13.65
+          },
+          {
+            "name": "Dylan Sampson",
+            "position": "RB",
+            "points": 7.7
+          },
+          {
+            "name": "Ryan Flournoy",
+            "position": "WR",
+            "points": 6.95
+          }
+        ],
+        "position_points": {
+          "QB": 47.94,
+          "WR": 62.4,
+          "TE": 14.6,
+          "RB": 21.35
+        },
+        "top_three_share_pct": 47.7
+      },
+      "weekly_matchup_margin": null,
+      "postseason": {
+        "status": "First-round bye",
+        "round": 1,
+        "match_label": null,
+        "next_match": "Championship semifinal",
+        "next_opponent": "bingbongtinydong"
+      },
+      "name": "StinkyButt69",
+      "award_id": "baseline",
+      "award": "Certified Franchise",
+      "criterion": "Regular-season scoring strength",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 10,
+      "required_receipts": [
+        {
+          "label": "Week points",
+          "value": "146.29"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#8"
+        },
+        {
+          "label": "Regular-season points",
+          "value": "2,497.28"
+        }
+      ]
+    },
+    {
+      "roster_id": 5,
+      "manager": "4whoresman",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "The fighting greeks ",
+      "weekly_points": 177.23,
+      "opponent_points": 155.68,
+      "weekly_rank": 3,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 7,
+      "weekly_allplay_losses": 2,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2276.95,
+      "season_points_rank": 4,
+      "scoring_deserved_wins": 8.0,
+      "actual_wins": 9,
+      "schedule_luck_wins": 1.0,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 171.05
+        },
+        {
+          "week": 14,
+          "points": 139.39
+        },
+        {
+          "week": 15,
+          "points": 177.23
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "points": 28.45
+          },
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "points": 28.28
+          },
+          {
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "points": 25.75
+          },
+          {
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "points": 22.0
+          },
+          {
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "points": 18.9
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "points": 28.45
+          },
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "points": 28.28
+          },
+          {
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "points": 25.75
+          },
+          {
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "points": 22.0
+          },
+          {
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "points": 18.9
+          },
+          {
+            "name": "Jonah Coleman",
+            "position": "RB",
+            "points": 17.2
+          },
+          {
+            "name": "James Cook III",
+            "position": "RB",
+            "points": 13.5
+          },
+          {
+            "name": "Derrick Henry",
+            "position": "RB",
+            "points": 12.65
+          },
+          {
+            "name": "Tyler Warren",
+            "position": "TE",
+            "points": 10.5
+          }
+        ],
+        "position_points": {
+          "RB": 71.8,
+          "QB": 50.28,
+          "WR": 44.65,
+          "TE": 10.5
+        },
+        "top_three_share_pct": 46.5
+      },
+      "weekly_matchup_margin": 21.55,
+      "postseason": {
+        "status": "Advanced",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "Championship semifinal",
+        "next_opponent": "Lamar hit it, Cam came  "
+      },
+      "name": "4whoresman",
+      "award_id": "rank",
+      "award": "Scoreboard Auditor",
+      "criterion": "Weekly all-play wins",
+      "criterion_rank_among_eligible": 3,
+      "eligible_managers": 10,
+      "required_receipts": [
+        {
+          "label": "All-play wins",
+          "value": "7"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#3"
+        },
+        {
+          "label": "Week points",
+          "value": "177.23"
+        }
+      ]
+    },
+    {
+      "roster_id": 9,
+      "manager": "bingbongtinydong",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "The Chavenators",
+      "weekly_points": 233.57,
+      "opponent_points": 169.49,
+      "weekly_rank": 1,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 9,
+      "weekly_allplay_losses": 0,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2269.19,
+      "season_points_rank": 5,
+      "scoring_deserved_wins": 8.11,
+      "actual_wins": 6,
+      "schedule_luck_wins": -2.11,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 158.08
+        },
+        {
+          "week": 14,
+          "points": 159.36
+        },
+        {
+          "week": 15,
+          "points": 233.57
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "points": 39.29
+          },
+          {
+            "name": "Brock Purdy",
+            "position": "QB",
+            "points": 38.33
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "points": 34.85
+          },
+          {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "points": 21.3
+          },
+          {
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "points": 20.95
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "points": 39.29
+          },
+          {
+            "name": "Brock Purdy",
+            "position": "QB",
+            "points": 38.33
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "points": 34.85
+          },
+          {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "points": 21.3
+          },
+          {
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "points": 20.95
+          },
+          {
+            "name": "Chris Olave",
+            "position": "WR",
+            "points": 20.65
+          },
+          {
+            "name": "Braelon Allen",
+            "position": "RB",
+            "points": 19.85
+          },
+          {
+            "name": "Luther Burden III",
+            "position": "WR",
+            "points": 19.7
+          },
+          {
+            "name": "Harold Fannin Jr.",
+            "position": "TE",
+            "points": 18.65
+          }
+        ],
+        "position_points": {
+          "QB": 77.62,
+          "WR": 75.2,
+          "RB": 62.1,
+          "TE": 18.65
+        },
+        "top_three_share_pct": 48.2
+      },
+      "weekly_matchup_margin": 64.08,
+      "postseason": {
+        "status": "Advanced",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "Championship semifinal",
+        "next_opponent": "StinkyButt69"
+      },
+      "name": "bingbongtinydong",
+      "award_id": "advance",
+      "award": "Ticket Puncher",
+      "criterion": "Won a championship-track matchup",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 2,
+      "required_receipts": [
+        {
+          "label": "Margin",
+          "value": "64.08"
+        },
+        {
+          "label": "Week points",
+          "value": "233.57"
+        },
+        {
+          "label": "Opponent points",
+          "value": "169.49"
+        }
+      ]
+    },
+    {
+      "roster_id": 10,
+      "manager": "The fighting greeks ",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "4whoresman",
+      "weekly_points": 155.68,
+      "opponent_points": 177.23,
+      "weekly_rank": 7,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 3,
+      "weekly_allplay_losses": 6,
+      "weekly_allplay_ties": 0,
+      "season_record": "7-7",
+      "season_total_points": 2299.88,
+      "season_points_rank": 3,
+      "scoring_deserved_wins": 8.33,
+      "actual_wins": 7,
+      "schedule_luck_wins": -1.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 150.61
+        },
+        {
+          "week": 14,
+          "points": 190.89
+        },
+        {
+          "week": 15,
+          "points": 155.68
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Jordan Love",
+            "position": "QB",
+            "points": 32.05
+          },
+          {
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "points": 31.45
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "points": 17.78
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "points": 17.25
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "points": 16.25
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Jordan Love",
+            "position": "QB",
+            "points": 32.05
+          },
+          {
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "points": 31.45
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "points": 17.78
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "points": 17.25
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "points": 16.25
+          },
+          {
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "points": 13.7
+          },
+          {
+            "name": "Travis Kelce",
+            "position": "TE",
+            "points": 9.95
+          },
+          {
+            "name": "Germie Bernard",
+            "position": "WR",
+            "points": 9.1
+          },
+          {
+            "name": "Pat Freiermuth",
+            "position": "TE",
+            "points": 8.15
+          }
+        ],
+        "position_points": {
+          "QB": 49.83,
+          "RB": 48.7,
+          "WR": 25.35,
+          "TE": 31.8
+        },
+        "top_three_share_pct": 52.2
+      },
+      "weekly_matchup_margin": -21.55,
+      "postseason": {
+        "status": "Eliminated from title race",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "5th place",
+        "next_opponent": "The Chavenators"
+      },
+      "name": "The fighting greeks ",
+      "award_id": "cardiac",
+      "award": "Cardiac Arrest",
+      "criterion": "Close actual head-to-head result",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 8,
+      "required_receipts": [
+        {
+          "label": "Margin",
+          "value": "21.55"
+        },
+        {
+          "label": "Week points",
+          "value": "155.68"
+        },
+        {
+          "label": "Opponent points",
+          "value": "177.23"
+        }
+      ]
+    },
+    {
+      "roster_id": 4,
+      "manager": "Wes Mantooth",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "docjoff",
+      "weekly_points": 175.33,
+      "opponent_points": 110.84,
+      "weekly_rank": 4,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 6,
+      "weekly_allplay_losses": 3,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2077.25,
+      "season_points_rank": 8,
+      "scoring_deserved_wins": 4.89,
+      "actual_wins": 6,
+      "schedule_luck_wins": 1.11,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 155.6
+        },
+        {
+          "week": 14,
+          "points": 184.3
+        },
+        {
+          "week": 15,
+          "points": 175.33
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Josh Allen",
+            "position": "QB",
+            "points": 40.04
+          },
+          {
+            "name": "Bo Nix",
+            "position": "QB",
+            "points": 30.54
+          },
+          {
+            "name": "DJ Moore",
+            "position": "WR",
+            "points": 29.8
+          },
+          {
+            "name": "Pat Bryant",
+            "position": "WR",
+            "points": 19.65
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "points": 16.2
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Josh Allen",
+            "position": "QB",
+            "points": 40.04
+          },
+          {
+            "name": "Bo Nix",
+            "position": "QB",
+            "points": 30.54
+          },
+          {
+            "name": "DJ Moore",
+            "position": "WR",
+            "points": 29.8
+          },
+          {
+            "name": "Pat Bryant",
+            "position": "WR",
+            "points": 19.65
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "points": 16.2
+          },
+          {
+            "name": "Mason Taylor",
+            "position": "TE",
+            "points": 12.95
+          },
+          {
+            "name": "RJ Harvey",
+            "position": "RB",
+            "points": 10.2
+          },
+          {
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "points": 8.35
+          },
+          {
+            "name": "Omarion Hampton",
+            "position": "RB",
+            "points": 7.6
+          }
+        ],
+        "position_points": {
+          "QB": 70.58,
+          "WR": 49.45,
+          "TE": 29.15,
+          "RB": 26.15
+        },
+        "top_three_share_pct": 57.3
+      },
+      "weekly_matchup_margin": 64.49,
+      "postseason": {
+        "status": "Toilet Bowl win",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Toilet Bowl final",
+        "next_opponent": "Krispy Kremepie"
+      },
+      "name": "Wes Mantooth",
+      "award_id": "execution",
+      "award": "Public Execution",
+      "criterion": "Large actual victory margin",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 4,
+      "required_receipts": [
+        {
+          "label": "Margin",
+          "value": "64.49"
+        },
+        {
+          "label": "Week points",
+          "value": "175.33"
+        },
+        {
+          "label": "Opponent points",
+          "value": "110.84"
+        }
+      ]
+    },
+    {
+      "roster_id": 7,
+      "manager": "Krispy Kremepie",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "Connecticut Cheddarwurst",
+      "weekly_points": 184.84,
+      "opponent_points": 137.2,
+      "weekly_rank": 2,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 8,
+      "weekly_allplay_losses": 1,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2189.62,
+      "season_points_rank": 7,
+      "scoring_deserved_wins": 6.33,
+      "actual_wins": 6,
+      "schedule_luck_wins": -0.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 143.3
+        },
+        {
+          "week": 14,
+          "points": 215.98
+        },
+        {
+          "week": 15,
+          "points": 184.84
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Joe Milton",
+            "position": "QB",
+            "points": 31.8
+          },
+          {
+            "name": "Justin Herbert",
+            "position": "QB",
+            "points": 27.69
+          },
+          {
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "points": 27.25
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "points": 20.1
+          },
+          {
+            "name": "Brock Bowers",
+            "position": "TE",
+            "points": 19.75
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Joe Milton",
+            "position": "QB",
+            "points": 31.8
+          },
+          {
+            "name": "Justin Herbert",
+            "position": "QB",
+            "points": 27.69
+          },
+          {
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "points": 27.25
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "points": 20.1
+          },
+          {
+            "name": "Brock Bowers",
+            "position": "TE",
+            "points": 19.75
+          },
+          {
+            "name": "Justin Jefferson",
+            "position": "WR",
+            "points": 17.4
+          },
+          {
+            "name": "Garrett Wilson",
+            "position": "WR",
+            "points": 16.7
+          },
+          {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "points": 12.65
+          },
+          {
+            "name": "Justice Hill",
+            "position": "RB",
+            "points": 11.5
+          }
+        ],
+        "position_points": {
+          "QB": 59.49,
+          "RB": 51.4,
+          "WR": 54.2,
+          "TE": 19.75
+        },
+        "top_three_share_pct": 46.9
+      },
+      "weekly_matchup_margin": 47.64,
+      "postseason": {
+        "status": "Toilet Bowl win",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Toilet Bowl final",
+        "next_opponent": "Wes Mantooth"
+      },
+      "name": "Krispy Kremepie",
+      "award_id": "toilet",
+      "award": "Toilet Bowl Terrorist",
+      "criterion": "High scoring in a Toilet Bowl matchup",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 4,
+      "required_receipts": [
+        {
+          "label": "Margin",
+          "value": "47.64"
+        },
+        {
+          "label": "Week points",
+          "value": "184.84"
+        },
+        {
+          "label": "Opponent points",
+          "value": "137.20"
+        }
+      ]
+    },
+    {
+      "roster_id": 2,
+      "manager": "The Chavenators",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "bingbongtinydong",
+      "weekly_points": 169.49,
+      "opponent_points": 233.57,
+      "weekly_rank": 5,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 5,
+      "weekly_allplay_losses": 4,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2355.01,
+      "season_points_rank": 2,
+      "scoring_deserved_wins": 9.33,
+      "actual_wins": 9,
+      "schedule_luck_wins": -0.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 148.74
+        },
+        {
+          "week": 14,
+          "points": 129.6
+        },
+        {
+          "week": 15,
+          "points": 169.49
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Dak Prescott",
+            "position": "QB",
+            "points": 30.29
+          },
+          {
+            "name": "Kenneth Walker III",
+            "position": "RB",
+            "points": 26.55
+          },
+          {
+            "name": "Blake Corum",
+            "position": "RB",
+            "points": 24.9
+          },
+          {
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "points": 21.5
+          },
+          {
+            "name": "Rome Odunze",
+            "position": "WR",
+            "points": 15.95
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Dak Prescott",
+            "position": "QB",
+            "points": 30.29
+          },
+          {
+            "name": "Kenneth Walker III",
+            "position": "RB",
+            "points": 26.55
+          },
+          {
+            "name": "Blake Corum",
+            "position": "RB",
+            "points": 24.9
+          },
+          {
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "points": 21.5
+          },
+          {
+            "name": "Rome Odunze",
+            "position": "WR",
+            "points": 15.95
+          },
+          {
+            "name": "D'Andre Swift",
+            "position": "RB",
+            "points": 15.5
+          },
+          {
+            "name": "Marvin Harrison Jr.",
+            "position": "WR",
+            "points": 14.8
+          },
+          {
+            "name": "George Pickens",
+            "position": "WR",
+            "points": 12.75
+          },
+          {
+            "name": "AJ Barner",
+            "position": "TE",
+            "points": 7.25
+          }
+        ],
+        "position_points": {
+          "QB": 30.29,
+          "RB": 88.45,
+          "WR": 43.5,
+          "TE": 7.25
+        },
+        "top_three_share_pct": 48.2
+      },
+      "weekly_matchup_margin": -64.08,
+      "postseason": {
+        "status": "Eliminated from title race",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "5th place",
+        "next_opponent": "The fighting greeks "
+      },
+      "name": "The Chavenators",
+      "award_id": "choke",
+      "award": "Choke Artist",
+      "criterion": "Lost a championship-track matchup; no claim about specific cause",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 2,
+      "required_receipts": [
+        {
+          "label": "Margin",
+          "value": "64.08"
+        },
+        {
+          "label": "Week points",
+          "value": "169.49"
+        },
+        {
+          "label": "Opponent points",
+          "value": "233.57"
+        }
+      ]
+    },
+    {
+      "roster_id": 6,
+      "manager": "Lamar hit it, Cam came  ",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "BYE",
+      "opponent": null,
+      "weekly_points": 166.06,
+      "opponent_points": null,
+      "weekly_rank": 6,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 4,
+      "weekly_allplay_losses": 5,
+      "weekly_allplay_ties": 0,
+      "season_record": "11-3",
+      "season_total_points": 2234.13,
+      "season_points_rank": 6,
+      "scoring_deserved_wins": 7.78,
+      "actual_wins": 11,
+      "schedule_luck_wins": 3.22,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 121.45
+        },
+        {
+          "week": 14,
+          "points": 180.77
+        },
+        {
+          "week": 15,
+          "points": 166.06
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Bryce Young",
+            "position": "QB",
+            "points": 47.25
+          },
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "points": 33.46
+          },
+          {
+            "name": "Tony Pollard",
+            "position": "RB",
+            "points": 19.3
+          },
+          {
+            "name": "Kyren Williams",
+            "position": "RB",
+            "points": 13.15
+          },
+          {
+            "name": "George Kittle",
+            "position": "TE",
+            "points": 12.8
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Bryce Young",
+            "position": "QB",
+            "points": 47.25
+          },
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "points": 33.46
+          },
+          {
+            "name": "Tony Pollard",
+            "position": "RB",
+            "points": 19.3
+          },
+          {
+            "name": "Kyren Williams",
+            "position": "RB",
+            "points": 13.15
+          },
+          {
+            "name": "George Kittle",
+            "position": "TE",
+            "points": 12.8
+          },
+          {
+            "name": "Chase Brown",
+            "position": "RB",
+            "points": 10.6
+          },
+          {
+            "name": "Tank Dell",
+            "position": "WR",
+            "points": 10.55
+          },
+          {
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "points": 9.65
+          },
+          {
+            "name": "Ja'Kobi Lane",
+            "position": "WR",
+            "points": 9.3
+          }
+        ],
+        "position_points": {
+          "QB": 80.71,
+          "RB": 43.05,
+          "TE": 12.8,
+          "WR": 29.5
+        },
+        "top_three_share_pct": 60.2
+      },
+      "weekly_matchup_margin": null,
+      "postseason": {
+        "status": "First-round bye",
+        "round": 1,
+        "match_label": null,
+        "next_match": "Championship semifinal",
+        "next_opponent": "4whoresman"
+      },
+      "name": "Lamar hit it, Cam came  ",
+      "award_id": "bye",
+      "award": "Bye Week Bandit",
+      "criterion": "Scored on a confirmed championship bye, no H2H result",
+      "criterion_rank_among_eligible": 1,
+      "eligible_managers": 2,
+      "required_receipts": [
+        {
+          "label": "Week points",
+          "value": "166.06"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#6"
+        },
+        {
+          "label": "Regular-season points",
+          "value": "2,234.13"
+        }
+      ]
+    }
+  ],
+  "reviewed_story_facts": [
+    {
+      "roster_id": 9,
+      "manager": "bingbongtinydong",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "The Chavenators",
+      "weekly_points": 233.57,
+      "opponent_points": 169.49,
+      "weekly_rank": 1,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 9,
+      "weekly_allplay_losses": 0,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2269.19,
+      "season_points_rank": 5,
+      "scoring_deserved_wins": 8.11,
+      "actual_wins": 6,
+      "schedule_luck_wins": -2.11,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 158.08
+        },
+        {
+          "week": 14,
+          "points": 159.36
+        },
+        {
+          "week": 15,
+          "points": 233.57
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "points": 39.29
+          },
+          {
+            "name": "Brock Purdy",
+            "position": "QB",
+            "points": 38.33
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "points": 34.85
+          },
+          {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "points": 21.3
+          },
+          {
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "points": 20.95
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Caleb Williams",
+            "position": "QB",
+            "points": 39.29
+          },
+          {
+            "name": "Brock Purdy",
+            "position": "QB",
+            "points": 38.33
+          },
+          {
+            "name": "Tetairoa McMillan",
+            "position": "WR",
+            "points": 34.85
+          },
+          {
+            "name": "Sean Tucker",
+            "position": "RB",
+            "points": 21.3
+          },
+          {
+            "name": "Cam Skattebo",
+            "position": "RB",
+            "points": 20.95
+          },
+          {
+            "name": "Chris Olave",
+            "position": "WR",
+            "points": 20.65
+          },
+          {
+            "name": "Braelon Allen",
+            "position": "RB",
+            "points": 19.85
+          },
+          {
+            "name": "Luther Burden III",
+            "position": "WR",
+            "points": 19.7
+          },
+          {
+            "name": "Harold Fannin Jr.",
+            "position": "TE",
+            "points": 18.65
+          }
+        ],
+        "position_points": {
+          "QB": 77.62,
+          "WR": 75.2,
+          "RB": 62.1,
+          "TE": 18.65
+        },
+        "top_three_share_pct": 48.2
+      },
+      "weekly_matchup_margin": 64.08,
+      "postseason": {
+        "status": "Advanced",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "Championship semifinal",
+        "next_opponent": "StinkyButt69"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": 65.79,
+        "three_week_mean": 183.67,
+        "change_from_previous_week": 74.21,
+        "points_excluding_named_contributor": {
+          "Caleb Williams": 194.28,
+          "Brock Purdy": 195.24,
+          "Tetairoa McMillan": 198.72,
+          "Sean Tucker": 212.27,
+          "Cam Skattebo": 212.62
+        },
+        "points_outside_position": {
+          "QB": 155.95,
+          "WR": 158.37,
+          "RB": 171.47,
+          "TE": 214.92
+        },
+        "position_share_pct": {
+          "QB": 33.2,
+          "WR": 32.2,
+          "RB": 26.6,
+          "TE": 8.0
+        },
+        "position_weekly_rank": {
+          "QB": 2,
+          "WR": 2,
+          "RB": 3,
+          "TE": 4
+        },
+        "opponent_position_points": {
+          "QB": 30.29,
+          "RB": 88.45,
+          "WR": 43.5,
+          "TE": 7.25
+        },
+        "position_scoring_difference": {
+          "QB": 47.33,
+          "TE": 11.4,
+          "RB": -26.35,
+          "WR": 31.7
+        },
+        "opponent_weekly_rank": 5,
+        "opponent_season_record": "9-5",
+        "weekly_result_vs_allplay": "Result agrees with scoring half",
+        "award": "Ticket Puncher"
+      },
+      "nfl_usage": [
+        {
+          "name": "Caleb Williams",
+          "nfl_team": "CHI",
+          "nfl_opponent": "BUF",
+          "week": 15,
+          "metrics": {
+            "targets": 1.0,
+            "receptions": 1.0,
+            "receiving_yards": 11.0,
+            "receiving_tds": 0.0,
+            "carries": 5.0,
+            "rushing_yards": 48.0,
+            "rushing_tds": 1.0,
+            "attempts": 36.0,
+            "passing_yards": 391.0,
+            "passing_tds": 1.0,
+            "receiving_air_yards": -9.0
+          }
+        },
+        {
+          "name": "Brock Purdy",
+          "nfl_team": "SF",
+          "nfl_opponent": "LAC",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 2.0,
+            "rushing_yards": 15.0,
+            "rushing_tds": 0.0,
+            "attempts": 33.0,
+            "passing_yards": 327.0,
+            "passing_tds": 3.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Tetairoa McMillan",
+          "nfl_team": "CAR",
+          "nfl_opponent": "CIN",
+          "week": 15,
+          "metrics": {
+            "targets": 6.0,
+            "receptions": 5.0,
+            "receiving_yards": 171.0,
+            "receiving_tds": 2.0,
+            "carries": 0.0,
+            "rushing_yards": 0.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 110.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 7,
+      "manager": "Krispy Kremepie",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "Connecticut Cheddarwurst",
+      "weekly_points": 184.84,
+      "opponent_points": 137.2,
+      "weekly_rank": 2,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 8,
+      "weekly_allplay_losses": 1,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2189.62,
+      "season_points_rank": 7,
+      "scoring_deserved_wins": 6.33,
+      "actual_wins": 6,
+      "schedule_luck_wins": -0.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 143.3
+        },
+        {
+          "week": 14,
+          "points": 215.98
+        },
+        {
+          "week": 15,
+          "points": 184.84
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Joe Milton",
+            "position": "QB",
+            "points": 31.8
+          },
+          {
+            "name": "Justin Herbert",
+            "position": "QB",
+            "points": 27.69
+          },
+          {
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "points": 27.25
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "points": 20.1
+          },
+          {
+            "name": "Brock Bowers",
+            "position": "TE",
+            "points": 19.75
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Joe Milton",
+            "position": "QB",
+            "points": 31.8
+          },
+          {
+            "name": "Justin Herbert",
+            "position": "QB",
+            "points": 27.69
+          },
+          {
+            "name": "Chuba Hubbard",
+            "position": "RB",
+            "points": 27.25
+          },
+          {
+            "name": "Tee Higgins",
+            "position": "WR",
+            "points": 20.1
+          },
+          {
+            "name": "Brock Bowers",
+            "position": "TE",
+            "points": 19.75
+          },
+          {
+            "name": "Justin Jefferson",
+            "position": "WR",
+            "points": 17.4
+          },
+          {
+            "name": "Garrett Wilson",
+            "position": "WR",
+            "points": 16.7
+          },
+          {
+            "name": "Kyle Monangai",
+            "position": "RB",
+            "points": 12.65
+          },
+          {
+            "name": "Justice Hill",
+            "position": "RB",
+            "points": 11.5
+          }
+        ],
+        "position_points": {
+          "QB": 59.49,
+          "RB": 51.4,
+          "WR": 54.2,
+          "TE": 19.75
+        },
+        "top_three_share_pct": 46.9
+      },
+      "weekly_matchup_margin": 47.64,
+      "postseason": {
+        "status": "Toilet Bowl win",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Toilet Bowl final",
+        "next_opponent": "Wes Mantooth"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": 17.06,
+        "three_week_mean": 181.37,
+        "change_from_previous_week": -31.14,
+        "points_excluding_named_contributor": {
+          "Joe Milton": 153.04,
+          "Justin Herbert": 157.15,
+          "Chuba Hubbard": 157.59,
+          "Tee Higgins": 164.74,
+          "Brock Bowers": 165.09
+        },
+        "points_outside_position": {
+          "QB": 125.35,
+          "RB": 133.44,
+          "WR": 130.64,
+          "TE": 165.09
+        },
+        "position_share_pct": {
+          "QB": 32.2,
+          "RB": 27.8,
+          "WR": 29.3,
+          "TE": 10.7
+        },
+        "position_weekly_rank": {
+          "QB": 4,
+          "RB": 4,
+          "WR": 5,
+          "TE": 3
+        },
+        "opponent_position_points": {
+          "WR": 81.75,
+          "QB": 23.9,
+          "RB": 19.95,
+          "TE": 11.6
+        },
+        "position_scoring_difference": {
+          "QB": 35.59,
+          "TE": 8.15,
+          "RB": 31.45,
+          "WR": -27.55
+        },
+        "opponent_weekly_rank": 9,
+        "opponent_season_record": "3-11",
+        "weekly_result_vs_allplay": "Result agrees with scoring half",
+        "award": "Toilet Bowl Terrorist"
+      },
+      "nfl_usage": [
+        {
+          "name": "Justin Herbert",
+          "nfl_team": "LAC",
+          "nfl_opponent": "SF",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 3.0,
+            "rushing_yards": 8.0,
+            "rushing_tds": 0.0,
+            "attempts": 45.0,
+            "passing_yards": 291.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Chuba Hubbard",
+          "nfl_team": "CAR",
+          "nfl_opponent": "CIN",
+          "week": 15,
+          "metrics": {
+            "targets": 5.0,
+            "receptions": 3.0,
+            "receiving_yards": 10.0,
+            "receiving_tds": 0.0,
+            "carries": 19.0,
+            "rushing_yards": 100.0,
+            "rushing_tds": 2.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": -5.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 5,
+      "manager": "4whoresman",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "The fighting greeks ",
+      "weekly_points": 177.23,
+      "opponent_points": 155.68,
+      "weekly_rank": 3,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 7,
+      "weekly_allplay_losses": 2,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2276.95,
+      "season_points_rank": 4,
+      "scoring_deserved_wins": 8.0,
+      "actual_wins": 9,
+      "schedule_luck_wins": 1.0,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 171.05
+        },
+        {
+          "week": 14,
+          "points": 139.39
+        },
+        {
+          "week": 15,
+          "points": 177.23
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "points": 28.45
+          },
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "points": 28.28
+          },
+          {
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "points": 25.75
+          },
+          {
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "points": 22.0
+          },
+          {
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "points": 18.9
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Christian McCaffrey",
+            "position": "RB",
+            "points": 28.45
+          },
+          {
+            "name": "Kirk Cousins",
+            "position": "QB",
+            "points": 28.28
+          },
+          {
+            "name": "Khalil Shakir",
+            "position": "WR",
+            "points": 25.75
+          },
+          {
+            "name": "Matthew Stafford",
+            "position": "QB",
+            "points": 22.0
+          },
+          {
+            "name": "DeVonta Smith",
+            "position": "WR",
+            "points": 18.9
+          },
+          {
+            "name": "Jonah Coleman",
+            "position": "RB",
+            "points": 17.2
+          },
+          {
+            "name": "James Cook III",
+            "position": "RB",
+            "points": 13.5
+          },
+          {
+            "name": "Derrick Henry",
+            "position": "RB",
+            "points": 12.65
+          },
+          {
+            "name": "Tyler Warren",
+            "position": "TE",
+            "points": 10.5
+          }
+        ],
+        "position_points": {
+          "RB": 71.8,
+          "QB": 50.28,
+          "WR": 44.65,
+          "TE": 10.5
+        },
+        "top_three_share_pct": 46.5
+      },
+      "weekly_matchup_margin": 21.55,
+      "postseason": {
+        "status": "Advanced",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "Championship semifinal",
+        "next_opponent": "Lamar hit it, Cam came  "
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": 9.45,
+        "three_week_mean": 162.56,
+        "change_from_previous_week": 37.84,
+        "points_excluding_named_contributor": {
+          "Christian McCaffrey": 148.78,
+          "Kirk Cousins": 148.95,
+          "Khalil Shakir": 151.48,
+          "Matthew Stafford": 155.23,
+          "DeVonta Smith": 158.33
+        },
+        "points_outside_position": {
+          "RB": 105.43,
+          "QB": 126.95,
+          "WR": 132.58,
+          "TE": 166.73
+        },
+        "position_share_pct": {
+          "RB": 40.5,
+          "QB": 28.4,
+          "WR": 25.2,
+          "TE": 5.9
+        },
+        "position_weekly_rank": {
+          "RB": 2,
+          "QB": 5,
+          "WR": 7,
+          "TE": 9
+        },
+        "opponent_position_points": {
+          "QB": 49.83,
+          "RB": 48.7,
+          "WR": 25.35,
+          "TE": 31.8
+        },
+        "position_scoring_difference": {
+          "QB": 0.45,
+          "TE": -21.3,
+          "RB": 23.1,
+          "WR": 19.3
+        },
+        "opponent_weekly_rank": 7,
+        "opponent_season_record": "7-7",
+        "weekly_result_vs_allplay": "Result agrees with scoring half",
+        "award": "Scoreboard Auditor"
+      },
+      "nfl_usage": [
+        {
+          "name": "Christian McCaffrey",
+          "nfl_team": "SF",
+          "nfl_opponent": "LAC",
+          "week": 15,
+          "metrics": {
+            "targets": 7.0,
+            "receptions": 7.0,
+            "receiving_yards": 113.0,
+            "receiving_tds": 1.0,
+            "carries": 15.0,
+            "rushing_yards": 39.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 15.0
+          }
+        },
+        {
+          "name": "Kirk Cousins",
+          "nfl_team": "MIN",
+          "nfl_opponent": "DET",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 1.0,
+            "rushing_yards": 3.0,
+            "rushing_tds": 0.0,
+            "attempts": 44.0,
+            "passing_yards": 262.0,
+            "passing_tds": 3.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Khalil Shakir",
+          "nfl_team": "BUF",
+          "nfl_opponent": "CHI",
+          "week": 15,
+          "metrics": {
+            "targets": 5.0,
+            "receptions": 5.0,
+            "receiving_yards": 130.0,
+            "receiving_tds": 1.0,
+            "carries": 1.0,
+            "rushing_yards": 10.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 40.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 4,
+      "manager": "Wes Mantooth",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "WIN",
+      "opponent": "docjoff",
+      "weekly_points": 175.33,
+      "opponent_points": 110.84,
+      "weekly_rank": 4,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 6,
+      "weekly_allplay_losses": 3,
+      "weekly_allplay_ties": 0,
+      "season_record": "6-8",
+      "season_total_points": 2077.25,
+      "season_points_rank": 8,
+      "scoring_deserved_wins": 4.89,
+      "actual_wins": 6,
+      "schedule_luck_wins": 1.11,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 155.6
+        },
+        {
+          "week": 14,
+          "points": 184.3
+        },
+        {
+          "week": 15,
+          "points": 175.33
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Josh Allen",
+            "position": "QB",
+            "points": 40.04
+          },
+          {
+            "name": "Bo Nix",
+            "position": "QB",
+            "points": 30.54
+          },
+          {
+            "name": "DJ Moore",
+            "position": "WR",
+            "points": 29.8
+          },
+          {
+            "name": "Pat Bryant",
+            "position": "WR",
+            "points": 19.65
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "points": 16.2
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Josh Allen",
+            "position": "QB",
+            "points": 40.04
+          },
+          {
+            "name": "Bo Nix",
+            "position": "QB",
+            "points": 30.54
+          },
+          {
+            "name": "DJ Moore",
+            "position": "WR",
+            "points": 29.8
+          },
+          {
+            "name": "Pat Bryant",
+            "position": "WR",
+            "points": 19.65
+          },
+          {
+            "name": "Kyle Pitts Sr.",
+            "position": "TE",
+            "points": 16.2
+          },
+          {
+            "name": "Mason Taylor",
+            "position": "TE",
+            "points": 12.95
+          },
+          {
+            "name": "RJ Harvey",
+            "position": "RB",
+            "points": 10.2
+          },
+          {
+            "name": "Jonathan Taylor",
+            "position": "RB",
+            "points": 8.35
+          },
+          {
+            "name": "Omarion Hampton",
+            "position": "RB",
+            "points": 7.6
+          }
+        ],
+        "position_points": {
+          "QB": 70.58,
+          "WR": 49.45,
+          "TE": 29.15,
+          "RB": 26.15
+        },
+        "top_three_share_pct": 57.3
+      },
+      "weekly_matchup_margin": 64.49,
+      "postseason": {
+        "status": "Toilet Bowl win",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Toilet Bowl final",
+        "next_opponent": "Krispy Kremepie"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": 7.56,
+        "three_week_mean": 171.74,
+        "change_from_previous_week": -8.97,
+        "points_excluding_named_contributor": {
+          "Josh Allen": 135.29,
+          "Bo Nix": 144.79,
+          "DJ Moore": 145.53,
+          "Pat Bryant": 155.68,
+          "Kyle Pitts Sr.": 159.13
+        },
+        "points_outside_position": {
+          "QB": 104.75,
+          "WR": 125.88,
+          "TE": 146.18,
+          "RB": 149.18
+        },
+        "position_share_pct": {
+          "QB": 40.3,
+          "WR": 28.2,
+          "TE": 16.6,
+          "RB": 14.9
+        },
+        "position_weekly_rank": {
+          "QB": 3,
+          "WR": 6,
+          "TE": 2,
+          "RB": 7
+        },
+        "opponent_position_points": {
+          "WR": 61.65,
+          "QB": 18.54,
+          "TE": 13.75,
+          "RB": 16.9
+        },
+        "position_scoring_difference": {
+          "QB": 52.04,
+          "TE": 15.4,
+          "RB": 9.25,
+          "WR": -12.2
+        },
+        "opponent_weekly_rank": 10,
+        "opponent_season_record": "4-10",
+        "weekly_result_vs_allplay": "Result agrees with scoring half",
+        "award": "Public Execution"
+      },
+      "nfl_usage": [
+        {
+          "name": "Josh Allen",
+          "nfl_team": "BUF",
+          "nfl_opponent": "CHI",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 7.0,
+            "rushing_yards": 47.0,
+            "rushing_tds": 0.0,
+            "attempts": 28.0,
+            "passing_yards": 296.0,
+            "passing_tds": 4.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Bo Nix",
+          "nfl_team": "DEN",
+          "nfl_opponent": "LV",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 4.0,
+            "rushing_yards": 0.0,
+            "rushing_tds": 0.0,
+            "attempts": 42.0,
+            "passing_yards": 326.0,
+            "passing_tds": 3.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "DJ Moore",
+          "nfl_team": "BUF",
+          "nfl_opponent": "CHI",
+          "week": 15,
+          "metrics": {
+            "targets": 8.0,
+            "receptions": 6.0,
+            "receiving_yards": 113.0,
+            "receiving_tds": 2.0,
+            "carries": 0.0,
+            "rushing_yards": 0.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 141.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 2,
+      "manager": "The Chavenators",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "bingbongtinydong",
+      "weekly_points": 169.49,
+      "opponent_points": 233.57,
+      "weekly_rank": 5,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 5,
+      "weekly_allplay_losses": 4,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2355.01,
+      "season_points_rank": 2,
+      "scoring_deserved_wins": 9.33,
+      "actual_wins": 9,
+      "schedule_luck_wins": -0.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 148.74
+        },
+        {
+          "week": 14,
+          "points": 129.6
+        },
+        {
+          "week": 15,
+          "points": 169.49
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Dak Prescott",
+            "position": "QB",
+            "points": 30.29
+          },
+          {
+            "name": "Kenneth Walker III",
+            "position": "RB",
+            "points": 26.55
+          },
+          {
+            "name": "Blake Corum",
+            "position": "RB",
+            "points": 24.9
+          },
+          {
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "points": 21.5
+          },
+          {
+            "name": "Rome Odunze",
+            "position": "WR",
+            "points": 15.95
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Dak Prescott",
+            "position": "QB",
+            "points": 30.29
+          },
+          {
+            "name": "Kenneth Walker III",
+            "position": "RB",
+            "points": 26.55
+          },
+          {
+            "name": "Blake Corum",
+            "position": "RB",
+            "points": 24.9
+          },
+          {
+            "name": "Ashton Jeanty",
+            "position": "RB",
+            "points": 21.5
+          },
+          {
+            "name": "Rome Odunze",
+            "position": "WR",
+            "points": 15.95
+          },
+          {
+            "name": "D'Andre Swift",
+            "position": "RB",
+            "points": 15.5
+          },
+          {
+            "name": "Marvin Harrison Jr.",
+            "position": "WR",
+            "points": 14.8
+          },
+          {
+            "name": "George Pickens",
+            "position": "WR",
+            "points": 12.75
+          },
+          {
+            "name": "AJ Barner",
+            "position": "TE",
+            "points": 7.25
+          }
+        ],
+        "position_points": {
+          "QB": 30.29,
+          "RB": 88.45,
+          "WR": 43.5,
+          "TE": 7.25
+        },
+        "top_three_share_pct": 48.2
+      },
+      "weekly_matchup_margin": -64.08,
+      "postseason": {
+        "status": "Eliminated from title race",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "5th place",
+        "next_opponent": "The fighting greeks "
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": 1.72,
+        "three_week_mean": 149.28,
+        "change_from_previous_week": 39.89,
+        "points_excluding_named_contributor": {
+          "Dak Prescott": 139.2,
+          "Kenneth Walker III": 142.94,
+          "Blake Corum": 144.59,
+          "Ashton Jeanty": 147.99,
+          "Rome Odunze": 153.54
+        },
+        "points_outside_position": {
+          "QB": 139.2,
+          "RB": 81.04,
+          "WR": 125.99,
+          "TE": 162.24
+        },
+        "position_share_pct": {
+          "QB": 17.9,
+          "RB": 52.2,
+          "WR": 25.7,
+          "TE": 4.3
+        },
+        "position_weekly_rank": {
+          "QB": 8,
+          "RB": 1,
+          "WR": 8,
+          "TE": 10
+        },
+        "opponent_position_points": {
+          "QB": 77.62,
+          "WR": 75.2,
+          "RB": 62.1,
+          "TE": 18.65
+        },
+        "position_scoring_difference": {
+          "QB": -47.33,
+          "TE": -11.4,
+          "RB": 26.35,
+          "WR": -31.7
+        },
+        "opponent_weekly_rank": 1,
+        "opponent_season_record": "6-8",
+        "weekly_result_vs_allplay": "A loss despite top-half scoring",
+        "award": "Choke Artist"
+      },
+      "nfl_usage": [
+        {
+          "name": "Dak Prescott",
+          "nfl_team": "DAL",
+          "nfl_opponent": "LA",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 7.0,
+            "rushing_yards": 48.0,
+            "rushing_tds": 3.0,
+            "attempts": 25.0,
+            "passing_yards": 181.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Kenneth Walker III",
+          "nfl_team": "KC",
+          "nfl_opponent": "NE",
+          "week": 15,
+          "metrics": {
+            "targets": 3.0,
+            "receptions": 1.0,
+            "receiving_yards": 5.0,
+            "receiving_tds": 0.0,
+            "carries": 25.0,
+            "rushing_yards": 113.0,
+            "rushing_tds": 2.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": -8.0
+          }
+        },
+        {
+          "name": "Blake Corum",
+          "nfl_team": "LA",
+          "nfl_opponent": "DAL",
+          "week": 15,
+          "metrics": {
+            "targets": 2.0,
+            "receptions": 2.0,
+            "receiving_yards": 5.0,
+            "receiving_tds": 0.0,
+            "carries": 27.0,
+            "rushing_yards": 149.0,
+            "rushing_tds": 1.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": -4.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 6,
+      "manager": "Lamar hit it, Cam came  ",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "BYE",
+      "opponent": null,
+      "weekly_points": 166.06,
+      "opponent_points": null,
+      "weekly_rank": 6,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 4,
+      "weekly_allplay_losses": 5,
+      "weekly_allplay_ties": 0,
+      "season_record": "11-3",
+      "season_total_points": 2234.13,
+      "season_points_rank": 6,
+      "scoring_deserved_wins": 7.78,
+      "actual_wins": 11,
+      "schedule_luck_wins": 3.22,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 121.45
+        },
+        {
+          "week": 14,
+          "points": 180.77
+        },
+        {
+          "week": 15,
+          "points": 166.06
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Bryce Young",
+            "position": "QB",
+            "points": 47.25
+          },
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "points": 33.46
+          },
+          {
+            "name": "Tony Pollard",
+            "position": "RB",
+            "points": 19.3
+          },
+          {
+            "name": "Kyren Williams",
+            "position": "RB",
+            "points": 13.15
+          },
+          {
+            "name": "George Kittle",
+            "position": "TE",
+            "points": 12.8
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Bryce Young",
+            "position": "QB",
+            "points": 47.25
+          },
+          {
+            "name": "Fernando Mendoza",
+            "position": "QB",
+            "points": 33.46
+          },
+          {
+            "name": "Tony Pollard",
+            "position": "RB",
+            "points": 19.3
+          },
+          {
+            "name": "Kyren Williams",
+            "position": "RB",
+            "points": 13.15
+          },
+          {
+            "name": "George Kittle",
+            "position": "TE",
+            "points": 12.8
+          },
+          {
+            "name": "Chase Brown",
+            "position": "RB",
+            "points": 10.6
+          },
+          {
+            "name": "Tank Dell",
+            "position": "WR",
+            "points": 10.55
+          },
+          {
+            "name": "Jaylen Waddle",
+            "position": "WR",
+            "points": 9.65
+          },
+          {
+            "name": "Ja'Kobi Lane",
+            "position": "WR",
+            "points": 9.3
+          }
+        ],
+        "position_points": {
+          "QB": 80.71,
+          "RB": 43.05,
+          "TE": 12.8,
+          "WR": 29.5
+        },
+        "top_three_share_pct": 60.2
+      },
+      "weekly_matchup_margin": null,
+      "postseason": {
+        "status": "First-round bye",
+        "round": 1,
+        "match_label": null,
+        "next_match": "Championship semifinal",
+        "next_opponent": "4whoresman"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": -1.72,
+        "three_week_mean": 156.09,
+        "change_from_previous_week": -14.71,
+        "points_excluding_named_contributor": {
+          "Bryce Young": 118.81,
+          "Fernando Mendoza": 132.6,
+          "Tony Pollard": 146.76,
+          "Kyren Williams": 152.91,
+          "George Kittle": 153.26
+        },
+        "points_outside_position": {
+          "QB": 85.35,
+          "RB": 123.01,
+          "TE": 153.26,
+          "WR": 136.56
+        },
+        "position_share_pct": {
+          "QB": 48.6,
+          "RB": 25.9,
+          "TE": 7.7,
+          "WR": 17.8
+        },
+        "position_weekly_rank": {
+          "QB": 1,
+          "RB": 6,
+          "TE": 7,
+          "WR": 9
+        },
+        "opponent_position_points": {},
+        "position_scoring_difference": {},
+        "opponent_weekly_rank": null,
+        "opponent_season_record": null,
+        "weekly_result_vs_allplay": "No head-to-head result",
+        "award": "Bye Week Bandit"
+      },
+      "nfl_usage": [
+        {
+          "name": "Bryce Young",
+          "nfl_team": "CAR",
+          "nfl_opponent": "CIN",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 1.0,
+            "rushing_yards": 9.0,
+            "rushing_tds": 0.0,
+            "attempts": 31.0,
+            "passing_yards": 340.0,
+            "passing_tds": 4.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Fernando Mendoza",
+          "nfl_team": "LV",
+          "nfl_opponent": "DEN",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 4.0,
+            "rushing_yards": 70.0,
+            "rushing_tds": 1.0,
+            "attempts": 24.0,
+            "passing_yards": 224.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Tony Pollard",
+          "nfl_team": "TEN",
+          "nfl_opponent": "IND",
+          "week": 15,
+          "metrics": {
+            "targets": 4.0,
+            "receptions": 2.0,
+            "receiving_yards": 15.0,
+            "receiving_tds": 0.0,
+            "carries": 25.0,
+            "rushing_yards": 143.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": -1.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 10,
+      "manager": "The fighting greeks ",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "4whoresman",
+      "weekly_points": 155.68,
+      "opponent_points": 177.23,
+      "weekly_rank": 7,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 3,
+      "weekly_allplay_losses": 6,
+      "weekly_allplay_ties": 0,
+      "season_record": "7-7",
+      "season_total_points": 2299.88,
+      "season_points_rank": 3,
+      "scoring_deserved_wins": 8.33,
+      "actual_wins": 7,
+      "schedule_luck_wins": -1.33,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 150.61
+        },
+        {
+          "week": 14,
+          "points": 190.89
+        },
+        {
+          "week": 15,
+          "points": 155.68
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Jordan Love",
+            "position": "QB",
+            "points": 32.05
+          },
+          {
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "points": 31.45
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "points": 17.78
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "points": 17.25
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "points": 16.25
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Jordan Love",
+            "position": "QB",
+            "points": 32.05
+          },
+          {
+            "name": "Jahmyr Gibbs",
+            "position": "RB",
+            "points": 31.45
+          },
+          {
+            "name": "Jayden Daniels",
+            "position": "QB",
+            "points": 17.78
+          },
+          {
+            "name": "Josh Jacobs",
+            "position": "RB",
+            "points": 17.25
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "points": 16.25
+          },
+          {
+            "name": "T.J. Hockenson",
+            "position": "TE",
+            "points": 13.7
+          },
+          {
+            "name": "Travis Kelce",
+            "position": "TE",
+            "points": 9.95
+          },
+          {
+            "name": "Germie Bernard",
+            "position": "WR",
+            "points": 9.1
+          },
+          {
+            "name": "Pat Freiermuth",
+            "position": "TE",
+            "points": 8.15
+          }
+        ],
+        "position_points": {
+          "QB": 49.83,
+          "RB": 48.7,
+          "WR": 25.35,
+          "TE": 31.8
+        },
+        "top_three_share_pct": 52.2
+      },
+      "weekly_matchup_margin": -21.55,
+      "postseason": {
+        "status": "Eliminated from title race",
+        "round": 1,
+        "match_label": "Championship quarterfinal",
+        "next_match": "5th place",
+        "next_opponent": "The Chavenators"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": -12.09,
+        "three_week_mean": 165.73,
+        "change_from_previous_week": -35.21,
+        "points_excluding_named_contributor": {
+          "Jordan Love": 123.63,
+          "Jahmyr Gibbs": 124.23,
+          "Jayden Daniels": 137.9,
+          "Josh Jacobs": 138.43,
+          "Jaxon Smith-Njigba": 139.43
+        },
+        "points_outside_position": {
+          "QB": 105.85,
+          "RB": 106.98,
+          "WR": 130.33,
+          "TE": 123.88
+        },
+        "position_share_pct": {
+          "QB": 32.0,
+          "RB": 31.3,
+          "WR": 16.3,
+          "TE": 20.4
+        },
+        "position_weekly_rank": {
+          "QB": 6,
+          "RB": 5,
+          "WR": 10,
+          "TE": 1
+        },
+        "opponent_position_points": {
+          "RB": 71.8,
+          "QB": 50.28,
+          "WR": 44.65,
+          "TE": 10.5
+        },
+        "position_scoring_difference": {
+          "QB": -0.45,
+          "TE": 21.3,
+          "RB": -23.1,
+          "WR": -19.3
+        },
+        "opponent_weekly_rank": 3,
+        "opponent_season_record": "9-5",
+        "weekly_result_vs_allplay": "Result agrees with scoring half",
+        "award": "Cardiac Arrest"
+      },
+      "nfl_usage": [
+        {
+          "name": "Jordan Love",
+          "nfl_team": "GB",
+          "nfl_opponent": "MIA",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 6.0,
+            "rushing_yards": 47.0,
+            "rushing_tds": 1.0,
+            "attempts": 31.0,
+            "passing_yards": 215.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Jahmyr Gibbs",
+          "nfl_team": "DET",
+          "nfl_opponent": "MIN",
+          "week": 15,
+          "metrics": {
+            "targets": 4.0,
+            "receptions": 3.0,
+            "receiving_yards": 19.0,
+            "receiving_tds": 0.0,
+            "carries": 26.0,
+            "rushing_yards": 133.0,
+            "rushing_tds": 2.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Jayden Daniels",
+          "nfl_team": "WAS",
+          "nfl_opponent": "ATL",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 6.0,
+            "rushing_yards": 21.0,
+            "rushing_tds": 0.0,
+            "attempts": 22.0,
+            "passing_yards": 192.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 1,
+      "manager": "StinkyButt69",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "BYE",
+      "opponent": null,
+      "weekly_points": 146.29,
+      "opponent_points": null,
+      "weekly_rank": 8,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 2,
+      "weekly_allplay_losses": 7,
+      "weekly_allplay_ties": 0,
+      "season_record": "9-5",
+      "season_total_points": 2497.28,
+      "season_points_rank": 1,
+      "scoring_deserved_wins": 10.78,
+      "actual_wins": 9,
+      "schedule_luck_wins": -1.78,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 175.14
+        },
+        {
+          "week": 14,
+          "points": 175.25
+        },
+        {
+          "week": 15,
+          "points": 146.29
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Cam Ward",
+            "position": "QB",
+            "points": 24.01
+          },
+          {
+            "name": "Joe Burrow",
+            "position": "QB",
+            "points": 23.93
+          },
+          {
+            "name": "Jordan Addison",
+            "position": "WR",
+            "points": 21.85
+          },
+          {
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "points": 17.5
+          },
+          {
+            "name": "Christian Watson",
+            "position": "WR",
+            "points": 16.1
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Cam Ward",
+            "position": "QB",
+            "points": 24.01
+          },
+          {
+            "name": "Joe Burrow",
+            "position": "QB",
+            "points": 23.93
+          },
+          {
+            "name": "Jordan Addison",
+            "position": "WR",
+            "points": 21.85
+          },
+          {
+            "name": "Elic Ayomanor",
+            "position": "WR",
+            "points": 17.5
+          },
+          {
+            "name": "Christian Watson",
+            "position": "WR",
+            "points": 16.1
+          },
+          {
+            "name": "Gunnar Helm",
+            "position": "TE",
+            "points": 14.6
+          },
+          {
+            "name": "Bhayshul Tuten",
+            "position": "RB",
+            "points": 13.65
+          },
+          {
+            "name": "Dylan Sampson",
+            "position": "RB",
+            "points": 7.7
+          },
+          {
+            "name": "Ryan Flournoy",
+            "position": "WR",
+            "points": 6.95
+          }
+        ],
+        "position_points": {
+          "QB": 47.94,
+          "WR": 62.4,
+          "TE": 14.6,
+          "RB": 21.35
+        },
+        "top_three_share_pct": 47.7
+      },
+      "weekly_matchup_margin": null,
+      "postseason": {
+        "status": "First-round bye",
+        "round": 1,
+        "match_label": null,
+        "next_match": "Championship semifinal",
+        "next_opponent": "bingbongtinydong"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": -21.49,
+        "three_week_mean": 165.56,
+        "change_from_previous_week": -28.96,
+        "points_excluding_named_contributor": {
+          "Cam Ward": 122.28,
+          "Joe Burrow": 122.36,
+          "Jordan Addison": 124.44,
+          "Elic Ayomanor": 128.79,
+          "Christian Watson": 130.19
+        },
+        "points_outside_position": {
+          "QB": 98.35,
+          "WR": 83.89,
+          "TE": 131.69,
+          "RB": 124.94
+        },
+        "position_share_pct": {
+          "QB": 32.8,
+          "WR": 42.7,
+          "TE": 10.0,
+          "RB": 14.6
+        },
+        "position_weekly_rank": {
+          "QB": 7,
+          "WR": 3,
+          "TE": 5,
+          "RB": 8
+        },
+        "opponent_position_points": {},
+        "position_scoring_difference": {},
+        "opponent_weekly_rank": null,
+        "opponent_season_record": null,
+        "weekly_result_vs_allplay": "No head-to-head result",
+        "award": "Certified Franchise"
+      },
+      "nfl_usage": [
+        {
+          "name": "Cam Ward",
+          "nfl_team": "TEN",
+          "nfl_opponent": "IND",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 4.0,
+            "rushing_yards": 8.0,
+            "rushing_tds": 0.0,
+            "attempts": 37.0,
+            "passing_yards": 249.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Joe Burrow",
+          "nfl_team": "CIN",
+          "nfl_opponent": "CAR",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 1.0,
+            "rushing_yards": -1.0,
+            "rushing_tds": 0.0,
+            "attempts": 37.0,
+            "passing_yards": 257.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Jordan Addison",
+          "nfl_team": "MIN",
+          "nfl_opponent": "DET",
+          "week": 15,
+          "metrics": {
+            "targets": 9.0,
+            "receptions": 7.0,
+            "receiving_yards": 91.0,
+            "receiving_tds": 1.0,
+            "carries": 1.0,
+            "rushing_yards": 15.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 98.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 3,
+      "manager": "Connecticut Cheddarwurst",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "Krispy Kremepie",
+      "weekly_points": 137.2,
+      "opponent_points": 184.84,
+      "weekly_rank": 9,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 1,
+      "weekly_allplay_losses": 8,
+      "weekly_allplay_ties": 0,
+      "season_record": "3-11",
+      "season_total_points": 1896.12,
+      "season_points_rank": 9,
+      "scoring_deserved_wins": 3.22,
+      "actual_wins": 3,
+      "schedule_luck_wins": -0.22,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 148.05
+        },
+        {
+          "week": 14,
+          "points": 108.77
+        },
+        {
+          "week": 15,
+          "points": 137.2
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "points": 26.85
+          },
+          {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "points": 23.9
+          },
+          {
+            "name": "Mike Evans",
+            "position": "WR",
+            "points": 16.35
+          },
+          {
+            "name": "Cooper Kupp",
+            "position": "WR",
+            "points": 15.1
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 13.65
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Ja'Marr Chase",
+            "position": "WR",
+            "points": 26.85
+          },
+          {
+            "name": "Tommy DeVito",
+            "position": "QB",
+            "points": 23.9
+          },
+          {
+            "name": "Mike Evans",
+            "position": "WR",
+            "points": 16.35
+          },
+          {
+            "name": "Cooper Kupp",
+            "position": "WR",
+            "points": 15.1
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "position": "RB",
+            "points": 13.65
+          },
+          {
+            "name": "Jameson Williams",
+            "position": "WR",
+            "points": 12.3
+          },
+          {
+            "name": "Trey McBride",
+            "position": "TE",
+            "points": 11.6
+          },
+          {
+            "name": "Stefon Diggs",
+            "position": "WR",
+            "points": 11.15
+          },
+          {
+            "name": "Brian Robinson Jr.",
+            "position": "RB",
+            "points": 6.3
+          }
+        ],
+        "position_points": {
+          "WR": 81.75,
+          "QB": 23.9,
+          "RB": 19.95,
+          "TE": 11.6
+        },
+        "top_three_share_pct": 48.9
+      },
+      "weekly_matchup_margin": -47.64,
+      "postseason": {
+        "status": "Toilet Bowl loss",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Consolation placement",
+        "next_opponent": "docjoff"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": -30.58,
+        "three_week_mean": 131.34,
+        "change_from_previous_week": 28.43,
+        "points_excluding_named_contributor": {
+          "Ja'Marr Chase": 110.35,
+          "Tommy DeVito": 113.3,
+          "Mike Evans": 120.85,
+          "Cooper Kupp": 122.1,
+          "Travis Etienne Jr.": 123.55
+        },
+        "points_outside_position": {
+          "WR": 55.45,
+          "QB": 113.3,
+          "RB": 117.25,
+          "TE": 125.6
+        },
+        "position_share_pct": {
+          "WR": 59.6,
+          "QB": 17.4,
+          "RB": 14.5,
+          "TE": 8.5
+        },
+        "position_weekly_rank": {
+          "WR": 1,
+          "QB": 9,
+          "RB": 9,
+          "TE": 8
+        },
+        "opponent_position_points": {
+          "QB": 59.49,
+          "RB": 51.4,
+          "WR": 54.2,
+          "TE": 19.75
+        },
+        "position_scoring_difference": {
+          "QB": -35.59,
+          "TE": -8.15,
+          "RB": -31.45,
+          "WR": 27.55
+        },
+        "opponent_weekly_rank": 2,
+        "opponent_season_record": "6-8",
+        "weekly_result_vs_allplay": "Result agrees with scoring half",
+        "award": "Postseason Stinker"
+      },
+      "nfl_usage": [
+        {
+          "name": "Ja'Marr Chase",
+          "nfl_team": "CIN",
+          "nfl_opponent": "CAR",
+          "week": 15,
+          "metrics": {
+            "targets": 16.0,
+            "receptions": 9.0,
+            "receiving_yards": 121.0,
+            "receiving_tds": 1.0,
+            "carries": 0.0,
+            "rushing_yards": 0.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 187.0
+          }
+        },
+        {
+          "name": "Tommy DeVito",
+          "nfl_team": "NE",
+          "nfl_opponent": "KC",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 2.0,
+            "rushing_yards": 2.0,
+            "rushing_tds": 0.0,
+            "attempts": 36.0,
+            "passing_yards": 255.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Mike Evans",
+          "nfl_team": "SF",
+          "nfl_opponent": "LAC",
+          "week": 15,
+          "metrics": {
+            "targets": 7.0,
+            "receptions": 5.0,
+            "receiving_yards": 106.0,
+            "receiving_tds": 0.0,
+            "carries": 0.0,
+            "rushing_yards": 0.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 110.0
+          }
+        }
+      ]
+    },
+    {
+      "roster_id": 8,
+      "manager": "docjoff",
+      "season": 2026,
+      "week": 15,
+      "report_mode": "playoff",
+      "result": "LOSS",
+      "opponent": "Wes Mantooth",
+      "weekly_points": 110.84,
+      "opponent_points": 175.33,
+      "weekly_rank": 10,
+      "scored_manager_count": 10,
+      "weekly_allplay_wins": 0,
+      "weekly_allplay_losses": 9,
+      "weekly_allplay_ties": 0,
+      "season_record": "4-10",
+      "season_total_points": 1887.36,
+      "season_points_rank": 10,
+      "scoring_deserved_wins": 3.22,
+      "actual_wins": 4,
+      "schedule_luck_wins": 0.78,
+      "regular_season_through_week": 14,
+      "three_week_scores": [
+        {
+          "week": 13,
+          "points": 117.16
+        },
+        {
+          "week": 14,
+          "points": 115.21
+        },
+        {
+          "week": 15,
+          "points": 110.84
+        }
+      ],
+      "counted_best_ball": {
+        "top_five": [
+          {
+            "name": "Malik Nabers",
+            "position": "WR",
+            "points": 19.9
+          },
+          {
+            "name": "Carson Beck",
+            "position": "QB",
+            "points": 18.54
+          },
+          {
+            "name": "Konata Mumpfield",
+            "position": "WR",
+            "points": 15.4
+          },
+          {
+            "name": "Hunter Henry",
+            "position": "TE",
+            "points": 13.75
+          },
+          {
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "points": 10.75
+          }
+        ],
+        "all_players": [
+          {
+            "name": "Malik Nabers",
+            "position": "WR",
+            "points": 19.9
+          },
+          {
+            "name": "Carson Beck",
+            "position": "QB",
+            "points": 18.54
+          },
+          {
+            "name": "Konata Mumpfield",
+            "position": "WR",
+            "points": 15.4
+          },
+          {
+            "name": "Hunter Henry",
+            "position": "TE",
+            "points": 13.75
+          },
+          {
+            "name": "Bijan Robinson",
+            "position": "RB",
+            "points": 10.75
+          },
+          {
+            "name": "Keon Coleman",
+            "position": "WR",
+            "points": 10.55
+          },
+          {
+            "name": "Makai Lemon",
+            "position": "WR",
+            "points": 9.4
+          },
+          {
+            "name": "Adonai Mitchell",
+            "position": "WR",
+            "points": 6.4
+          },
+          {
+            "name": "Tyler Allgeier",
+            "position": "RB",
+            "points": 6.15
+          }
+        ],
+        "position_points": {
+          "WR": 61.65,
+          "QB": 18.54,
+          "TE": 13.75,
+          "RB": 16.9
+        },
+        "top_three_share_pct": 48.6
+      },
+      "weekly_matchup_margin": -64.49,
+      "postseason": {
+        "status": "Toilet Bowl loss",
+        "round": 1,
+        "match_label": "Toilet Bowl matchup",
+        "next_match": "Consolation placement",
+        "next_opponent": "Connecticut Cheddarwurst"
+      },
+      "research": {
+        "league_weekly_median": 167.78,
+        "points_above_league_median": -56.94,
+        "three_week_mean": 114.4,
+        "change_from_previous_week": -4.37,
+        "points_excluding_named_contributor": {
+          "Malik Nabers": 90.94,
+          "Carson Beck": 92.3,
+          "Konata Mumpfield": 95.44,
+          "Hunter Henry": 97.09,
+          "Bijan Robinson": 100.09
+        },
+        "points_outside_position": {
+          "WR": 49.19,
+          "QB": 92.3,
+          "TE": 97.09,
+          "RB": 93.94
+        },
+        "position_share_pct": {
+          "WR": 55.6,
+          "QB": 16.7,
+          "TE": 12.4,
+          "RB": 15.2
+        },
+        "position_weekly_rank": {
+          "WR": 4,
+          "QB": 10,
+          "TE": 6,
+          "RB": 10
+        },
+        "opponent_position_points": {
+          "QB": 70.58,
+          "WR": 49.45,
+          "TE": 29.15,
+          "RB": 26.15
+        },
+        "position_scoring_difference": {
+          "QB": -52.04,
+          "TE": -15.4,
+          "RB": -9.25,
+          "WR": 12.2
+        },
+        "opponent_weekly_rank": 4,
+        "opponent_season_record": "6-8",
+        "weekly_result_vs_allplay": "Result agrees with scoring half",
+        "award": "Brick Squad"
+      },
+      "nfl_usage": [
+        {
+          "name": "Malik Nabers",
+          "nfl_team": "NYG",
+          "nfl_opponent": "CLE",
+          "week": 15,
+          "metrics": {
+            "targets": 8.0,
+            "receptions": 6.0,
+            "receiving_yards": 94.0,
+            "receiving_tds": 1.0,
+            "carries": 0.0,
+            "rushing_yards": 0.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 103.0
+          }
+        },
+        {
+          "name": "Carson Beck",
+          "nfl_team": "ARI",
+          "nfl_opponent": "NYJ",
+          "week": 15,
+          "metrics": {
+            "targets": 0.0,
+            "receptions": 0.0,
+            "receiving_yards": 0.0,
+            "receiving_tds": 0.0,
+            "carries": 1.0,
+            "rushing_yards": 5.0,
+            "rushing_tds": 0.0,
+            "attempts": 22.0,
+            "passing_yards": 151.0,
+            "passing_tds": 2.0,
+            "receiving_air_yards": 0.0
+          }
+        },
+        {
+          "name": "Konata Mumpfield",
+          "nfl_team": "LA",
+          "nfl_opponent": "DAL",
+          "week": 15,
+          "metrics": {
+            "targets": 6.0,
+            "receptions": 6.0,
+            "receiving_yards": 45.0,
+            "receiving_tds": 1.0,
+            "carries": 1.0,
+            "rushing_yards": 4.0,
+            "rushing_tds": 0.0,
+            "attempts": 0.0,
+            "passing_yards": 0.0,
+            "passing_tds": 0.0,
+            "receiving_air_yards": 31.0
+          }
+        }
+      ]
+    }
+  ],
+  "generated_at": "December 22, 2026 at 03:59 PM CT"
+}

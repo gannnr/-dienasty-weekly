@@ -1,7 +1,9 @@
 {
   "season": 2026,
-  "week": 14,
-  "generated_at": "December 16, 2026 at 08:01 AM CT",
+  "week": 15,
+  "mode": "playoff",
+  "playoff_version": "playoff-mode-1.0",
+  "generated_at": "December 22, 2026 at 03:59 PM CT",
   "awards": 10,
   "awardz_version": "awardz-2.0",
   "award_blurbs_approved": 10,
@@ -11,6 +13,18 @@
   "nfl_cards": 3,
   "nfl_source": "nflverse current-season weekly player stats via nflreadpy",
   "manager_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "scored_manager_ids": [
     1,
     2,
     3,
@@ -36,6 +50,9 @@
     11,
     12,
     13,
-    14
-  ]
+    14,
+    15
+  ],
+  "playoff_start": 15,
+  "playoff_end": 17
 }

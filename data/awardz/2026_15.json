@@ -1,0 +1,417 @@
+{
+  "season": 2026,
+  "week": 15,
+  "mode": "playoff",
+  "awards": [
+    {
+      "roster_id": 8,
+      "name": "docjoff",
+      "award_id": "brick",
+      "award": "Brick Squad",
+      "emoji": "🧱",
+      "blurb": "Brick Squad measures how little the three highest counted scorers produce together. Malik Nabers, Carson Beck, and Konata Mumpfield combined for 53.84, the lowest such total in the league. That left docjoff at 110.84 and #10 in scoring, with a Toilet Bowl loss to Wes Mantooth. At the consolation placement game, unveil the trio’s commemorative brick, then put it back under the wobbly folding table where it was doing some good.",
+      "receipts": [
+        {
+          "label": "Top three",
+          "value": "53.84"
+        },
+        {
+          "label": "Week points",
+          "value": "110.84"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#10"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "a451c7fc78cf7be370bd2d07715b757eff61c789965b31645ca20e99cd82ce78",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 8,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 11,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The three named players total 53.84, the lowest top-three sum among all 10 scored managers, and the 110.84 total, #10 rank, and Toilet Bowl loss all check out. Turning the commemorative brick back into a table shim is a clean payoff. Keep the folding table here, where it has a purpose, and swap it out of Ticket Puncher.",
+          "total": 92
+        }
+      }
+    },
+    {
+      "roster_id": 3,
+      "name": "Connecticut Cheddarwurst",
+      "award_id": "stinker",
+      "award": "Postseason Stinker",
+      "emoji": "🗑️",
+      "blurb": "Postseason Stinker is about a low weekly score, and Connecticut Cheddarwurst’s 137.20 ranked #9. Ja’Marr Chase put up 26.85 and Tommy DeVito added 23.90, but Krispy Kremepie posted 184.84 to win the Toilet Bowl matchup. Connecticut also finished the regular season ninth in scoring with 1,896.12. At the deli, hang the Week 15 box score from the scale and let the clerk keep pressing tare until it stops embarrassing the cheese.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "137.20"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#9"
+        },
+        {
+          "label": "Regular-season points",
+          "value": "1,896.12"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "95ec05746b4e0bb55cac55601498f61105254eb8fc312fb51dff76baf31ca5c6",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 3,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 13,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The blurb correctly makes #9 weekly scoring the basis of the award and uses ninth-place regular-season scoring as context, not the criterion. The player scores and Toilet Bowl result check out. The deli scale and tare button make the punchline specific to Cheddarwurst and its low score.",
+          "total": 94
+        }
+      }
+    },
+    {
+      "roster_id": 1,
+      "name": "StinkyButt69",
+      "award_id": "baseline",
+      "award": "Certified Franchise",
+      "emoji": "📜",
+      "blurb": "Certified Franchise rewards regular-season scoring strength, and nobody topped StinkyButt69’s 2,497.28. The first-round bye came with a much quieter box score: 146.29, good for #8 even with Cam Ward and Joe Burrow combining for 47.94. Next up is a championship semifinal against bingbongtinydong. For the trophy presentation, have a notary emboss StinkyButt69 on the league’s finest parchment, then summon a second notary to certify that the first one didn’t lose a bet.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "146.29"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#8"
+        },
+        {
+          "label": "Regular-season points",
+          "value": "2,497.28"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "4ed2d23846629354dddd6cf6a4ba96efd91bec8e133408a2e772045c9fdddc07",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 1,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The league-leading 2,497.28 regular-season points earn the spotlight; 146.29 at #8 is correctly treated as bye-week scoring only, and the semifinal opponent is right. The second notary is the payoff: it takes the certification premise one step further and makes the manager name part of the joke.",
+          "total": 96
+        }
+      }
+    },
+    {
+      "roster_id": 5,
+      "name": "4whoresman",
+      "award_id": "rank",
+      "award": "Scoreboard Auditor",
+      "emoji": "📊",
+      "blurb": "Scoreboard Auditor counts all-play wins, and 4whoresman’s 177.23 earned seven of them and a #3 scoring finish. Christian McCaffrey led with 28.45, just ahead of Kirk Cousins at 28.28, in the quarterfinal win over The fighting greeks. Only that head-to-head win moved the bracket. Feed the all-play ledger into the office shredder and use the confetti to celebrate the only win the semifinal usher will accept at the door.",
+      "receipts": [
+        {
+          "label": "All-play wins",
+          "value": "7"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#3"
+        },
+        {
+          "label": "Week points",
+          "value": "177.23"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "262f73b263a6bf19b20fa7054b39d7a8b7a53a925756724b6d4726f38399ae62",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 5,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 24,
+            "humor": 17,
+            "originality": 13,
+            "specificity": 9
+          },
+          "factual_errors": [],
+          "feedback": "Pass (93/100). The seven all-play wins, No. 3 scoring rank, player scores, and quarterfinal win all check out. The ledger-to-confetti closer works because it turns the distinction between seven all-play wins and one bracket win into the joke. For a sharper award setup, say the seven wins ranked third among 10 scored managers rather than leaving that comparison implicit.",
+          "total": 93
+        }
+      }
+    },
+    {
+      "roster_id": 9,
+      "name": "bingbongtinydong",
+      "award_id": "advance",
+      "award": "Ticket Puncher",
+      "emoji": "🎟️",
+      "blurb": "Ticket Puncher rewards winning a championship-track matchup, and bingbongtinydong took the quarterfinal 233.57 to 169.49 over The Chavenators. Caleb Williams and Brock Purdy combined for 77.62 before you even get to Tetairoa McMillan’s 34.85. The 64.08-point margin sends bingbongtinydong into a semifinal against StinkyButt69. Give Williams and Purdy conductor hats and have them punch the semifinal ticket with an industrial hole press that takes the whole folding table with it.",
+      "receipts": [
+        {
+          "label": "Margin",
+          "value": "64.08"
+        },
+        {
+          "label": "Week points",
+          "value": "233.57"
+        },
+        {
+          "label": "Opponent points",
+          "value": "169.49"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "e9610cf361327611e9a84212efafb6d8f9b8a891bf46529518ddf39c85cf5b93",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 9,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 16,
+            "originality": 12,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The quarterfinal score, 64.08 margin, 77.62 quarterback subtotal, and semifinal opponent all check out. The conductor hats and oversized punch turn the runaway win into a ticket joke. The folding-table destruction repeats a prop from Brick Squad without using it as well; let the press destroy something from the bracket instead.",
+          "total": 93
+        }
+      }
+    },
+    {
+      "roster_id": 10,
+      "name": "The fighting greeks ",
+      "award_id": "cardiac",
+      "award": "Cardiac Arrest",
+      "emoji": "🫀",
+      "blurb": "Cardiac Arrest goes by the smallest actual head-to-head margin, and The fighting greeks drew the short straw by 21.55. Jordan Love scored 32.05 and Jahmyr Gibbs added 31.45, but the greeks’ 155.68 fell short of 4whoresman’s 177.23 in the championship quarterfinal. They’ll play The Chavenators for fifth place. Have the bracket committee install a velvet rope across the gap and hire a museum guard to tell visitors this is what passed for suspense.",
+      "receipts": [
+        {
+          "label": "Margin",
+          "value": "21.55"
+        },
+        {
+          "label": "Week points",
+          "value": "155.68"
+        },
+        {
+          "label": "Opponent points",
+          "value": "177.23"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "531148ea0b70b276bb2a39fa10c48e81f410f4b81a876b9008ba7d2eb7745757",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 10,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The 21.55-point loss was the closest actual head-to-head result, and the blurb correctly sends the greeks to the fifth-place matchup. A museum guard explaining that a 21.55-point gap passed for suspense is a grounded punchline about this particular field of matchups.",
+          "total": 96
+        }
+      }
+    },
+    {
+      "roster_id": 4,
+      "name": "Wes Mantooth",
+      "award_id": "execution",
+      "award": "Public Execution",
+      "emoji": "🪓",
+      "blurb": "Public Execution goes by actual winning margin, and nobody won by more than Wes Mantooth’s 64.49. Wes ranked fourth in scoring but beat docjoff 175.33 to 110.84 in the Toilet Bowl. Josh Allen led with 40.04, and DJ Moore’s 29.80 would get its own float in a less crowded box score. Give him the float anyway: there’s enough room between those totals for the marching band to stop, eat lunch, and finish the parade.",
+      "receipts": [
+        {
+          "label": "Margin",
+          "value": "64.49"
+        },
+        {
+          "label": "Week points",
+          "value": "175.33"
+        },
+        {
+          "label": "Opponent points",
+          "value": "110.84"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "057509b8a99a87861577b3f5165eb54f7fabb68c6fc9b7414c412aeb1ad4b285",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 4,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (97/100). The 64.49-point margin was the largest among the four actual winners, and the scores, fourth-place weekly rank, and counted player totals are correct. The parade earns its space: DJ Moore's 29.80 sets up the float, and the marching band's lunch break makes the winning margin the punchline.",
+          "total": 97
+        }
+      }
+    },
+    {
+      "roster_id": 7,
+      "name": "Krispy Kremepie",
+      "award_id": "toilet",
+      "award": "Toilet Bowl Terrorist",
+      "emoji": "🚽",
+      "blurb": "Toilet Bowl Terrorist rewards the highest score in a Toilet Bowl matchup, and Krispy Kremepie’s 184.84 was good for second across the entire week. Joe Milton led with 31.80, while Justin Herbert and Chuba Hubbard both cleared 27 as Krispy beat Connecticut Cheddarwurst by 47.64. Wes Mantooth awaits in the Toilet Bowl final. For the trophy presentation, send a plumber out in white gloves to lift the winning box score from a porcelain pedestal with a pair of pastry tongs.",
+      "receipts": [
+        {
+          "label": "Margin",
+          "value": "47.64"
+        },
+        {
+          "label": "Week points",
+          "value": "184.84"
+        },
+        {
+          "label": "Opponent points",
+          "value": "137.20"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "f3825eb1599e9b111de9d45b2dab42e8b1812e9b54473b6991624a82c50990e0",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 7,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 17,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The 184.84 led the four Toilet Bowl teams and ranked second among all 10 scorers; the margin, player scores, and final opponent check out. The plumber and pastry tongs belong in the same joke because they tie the bracket and the manager name together.",
+          "total": 96
+        }
+      }
+    },
+    {
+      "roster_id": 2,
+      "name": "The Chavenators",
+      "award_id": "choke",
+      "award": "Choke Artist",
+      "emoji": "🪦",
+      "blurb": "Choke Artist takes a championship-track loss, not a collapse. The Chavenators finished second in regular-season scoring and got 30.29 from Dak Prescott in the quarterfinal, but their 169.49 ran into bingbongtinydong’s 233.57. That 64.08-point loss ended the title run. For the fifth-place game against The fighting greeks, have the commissioner wheel out the championship podium, open the janitor’s closet underneath it, and announce that the winner gets the good mop.",
+      "receipts": [
+        {
+          "label": "Margin",
+          "value": "64.08"
+        },
+        {
+          "label": "Week points",
+          "value": "169.49"
+        },
+        {
+          "label": "Opponent points",
+          "value": "233.57"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "c7e7480b4280d868597f638924b68a5a3363a180936175b71628ab6aed460a09",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 2,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 23,
+            "humor": 17,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass (94/100). The blurb correctly frames Choke Artist as an award for a championship-track loss, not a diagnosis of why the team lost. Every receipt checks out, including the 64.08-point margin and the fifth-place matchup. It could sharpen the award context by noting that The Chavenators were one of just two eligible quarterfinal losers. The podium-to-mop reveal is a distinct punchline that lands because it turns the drop from title contention to fifth place into a concrete gag.",
+          "total": 94
+        }
+      }
+    },
+    {
+      "roster_id": 6,
+      "name": "Lamar hit it, Cam came  ",
+      "award_id": "bye",
+      "award": "Bye Week Bandit",
+      "emoji": "🏖️",
+      "blurb": "Bye Week Bandit rewards the higher score on a confirmed championship bye, not a head-to-head win. Lamar hit it, Cam came scored 166.06, sixth for the week and better than the other bye team, after banking 2,234.13 regular-season points. Bryce Young and Fernando Mendoza supplied 80.71 between them before the semifinal against 4whoresman. Put both quarterbacks in the tollbooth on a closed highway and make the league audit the cash drawer: after 80.71 points of work, all they collected was a moth.",
+      "receipts": [
+        {
+          "label": "Week points",
+          "value": "166.06"
+        },
+        {
+          "label": "Scoring rank",
+          "value": "#6"
+        },
+        {
+          "label": "Regular-season points",
+          "value": "2,234.13"
+        }
+      ],
+      "award_editorial": {
+        "version": "awardz-2.0",
+        "fact_hash": "6cc2444e79d3e683450c8ac1dea0f3d01d5853004b19377ece68cbe62270dda9",
+        "model": "gpt-6.2-sol",
+        "approved": true,
+        "review": {
+          "roster_id": 6,
+          "scores": {
+            "accuracy": 30,
+            "award_relevance": 25,
+            "humor": 18,
+            "originality": 14,
+            "specificity": 10
+          },
+          "factual_errors": [],
+          "feedback": "Pass. The 166.06 ranks sixth overall and first among the two confirmed championship bye teams; the blurb never treats that comparison as a win. The 2,234.13 regular-season points, Young and Mendoza's combined 80.71, and the upcoming semifinal against 4whoresman all check out. The closed tollbooth turns the bye into the joke: the quarterbacks did the work, but there was nothing to collect. The audit wording lightly echoes Scoreboard Auditor, but the moth payoff is distinct.",
+          "total": 97
+        }
+      }
+    }
+  ]
+}

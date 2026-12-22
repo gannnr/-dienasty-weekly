@@ -1,0 +1,88 @@
+{
+  "season": 2026,
+  "week": 15,
+  "source": "nflverse current-season weekly player stats via nflreadpy",
+  "players": [
+    {
+      "name": "Tetairoa McMillan",
+      "team": "CAR",
+      "opponent": "CIN",
+      "espn_id": "4685472",
+      "kind": "receiving",
+      "label": "TARGET VACUUM",
+      "metrics": [
+        [
+          "TARGETS",
+          6
+        ],
+        [
+          "RECEPTIONS",
+          5
+        ],
+        [
+          "REC YARDS",
+          171
+        ],
+        [
+          "REC TD",
+          2
+        ]
+      ],
+      "story": "6 targets, 5 catches and 171 receiving yards. Certified receiving-volume takeover."
+    },
+    {
+      "name": "Jahmyr Gibbs",
+      "team": "DET",
+      "opponent": "MIN",
+      "espn_id": "4429795",
+      "kind": "rushing",
+      "label": "WORKLOAD LANDLORD",
+      "metrics": [
+        [
+          "CARRIES",
+          26
+        ],
+        [
+          "TARGETS",
+          4
+        ],
+        [
+          "RUSH YARDS",
+          133
+        ],
+        [
+          "RUSH TD",
+          2
+        ]
+      ],
+      "story": "26 carries, 4 targets and 2 rushing touchdowns. The workload department has one employee."
+    },
+    {
+      "name": "Josh Allen",
+      "team": "BUF",
+      "opponent": "CHI",
+      "espn_id": "3918298",
+      "kind": "passing",
+      "label": "AIR RAID COMMANDER",
+      "metrics": [
+        [
+          "ATTEMPTS",
+          28
+        ],
+        [
+          "COMPLETIONS",
+          17
+        ],
+        [
+          "PASS YARDS",
+          296
+        ],
+        [
+          "PASS TD",
+          4
+        ]
+      ],
+      "story": "296 passing yards and 4 passing touchdowns on 28 attempts. The box score has entered its villain era."
+    }
+  ]
+}
